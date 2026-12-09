@@ -1,6 +1,6 @@
-## FedCSE: Federated Computational Assets for Data-Driven Science and Engineering
+## Federated Computational Assets for Data-Driven Science and Engineering
 
-**FedCSE** is the open companion of the position paper *Federated computational assets as basic infrastructure for data-driven science and engineering* (A. Cunha Jr, submitted to *Data-Centric Engineering*). It contains a compact engineering application profile for computational assets, the records of six audited engineering datasets, two executable lineages from data to models and validation evidence, a three-provider federation proof of concept, and every script needed to regenerate the numbers, tables and figures of the paper with one command.
+**FederatedCSE** is the open companion of the position paper *Federated computational assets as basic infrastructure for data-driven science and engineering* (A. Cunha Jr, submitted to *Data-Centric Engineering*). It contains a compact engineering application profile for computational assets, the records of six audited engineering datasets, two executable lineages from data to models and validation evidence, a three-provider federation proof of concept, and every script needed to regenerate the numbers, tables and figures of the paper with one command.
 
 <p align="center">
 <img src="manuscript/figure1_problem_federation.png" width="85%" alt="Recorded evidence supports both reuse and justified recomputation; federation connects independently governed repositories">
