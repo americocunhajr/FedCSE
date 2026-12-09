@@ -1,0 +1,742 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "eng": "https://example.org/dce-engineering-profile#",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@graph": [
+    {
+      "@context": {
+        "schema": "https://schema.org/",
+        "dct": "http://purl.org/dc/terms/",
+        "prov": "http://www.w3.org/ns/prov#",
+        "eng": "https://example.org/dce-engineering-profile#",
+        "qk": "http://qudt.org/vocab/quantitykind/",
+        "unit": "http://qudt.org/vocab/unit/"
+      },
+      "@id": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+      "@type": [
+        "schema:Dataset",
+        "prov:Entity"
+      ],
+      "eng:profileTarget": "urn:dce:engineering-asset-profile:0.6",
+      "eng:validationStatus": "incomplete-example",
+      "schema:name": "JHTDB channel flow",
+      "eng:assetType": "dataset",
+      "eng:identity": {
+        "eng:mode": "proxy-publication",
+        "eng:assetUri": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+        "eng:proxyPublication": "https://doi.org/10.1080/14685248.2015.1088656",
+        "eng:strength": "proxy"
+      },
+      "eng:integrity": {
+        "eng:status": "institutional-host-no-checksum",
+        "eng:reference": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+        "eng:custodian": "Johns Hopkins Turbulence Database",
+        "eng:note": "Legacy asset is hosted by JHTDB, but no immutable dataset checksum was identified for the version represented by the proxy publication."
+      },
+      "eng:steward": [
+        {
+          "schema:name": "Johns Hopkins Turbulence Database"
+        },
+        {
+          "schema:name": "UT Austin and Johns Hopkins University channel-flow collaboration"
+        }
+      ],
+      "eng:accessAndTerms": {
+        "eng:visibility": "public",
+        "eng:termsStatus": "explicit-license",
+        "eng:license": "https://opendatacommons.org/licenses/by/1-0/",
+        "eng:source": "https://turbulence.pha.jhu.edu/citing.aspx",
+        "eng:note": "JHTDB states that its data are made available under the Open Data Commons Attribution License (ODC-By). Attribution and license conditions apply; specific ML-output obligations are not adjudicated.",
+        "eng:trainingUse": "undetermined",
+        "eng:redistribution": "restricted"
+      },
+      "eng:versionLifecycle": {
+        "eng:status": "legacy-unversioned",
+        "eng:legacyProxy": "https://doi.org/10.1080/14685248.2015.1088656"
+      },
+      "eng:domainContext": {
+        "eng:physicalSystem": "https://example.org/dce-engineering-profile#PlaneChannelFlow",
+        "eng:governingModel": "https://example.org/dce-engineering-profile#IncompressibleNavierStokes",
+        "eng:spatialDomain": {
+          "eng:coordinateSystem": "https://example.org/dce-engineering-profile#CartesianCoordinateSystem",
+          "eng:normalizationReference": {
+            "@id": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow#h",
+            "eng:symbol": "h",
+            "eng:physicalQuantityKind": "http://qudt.org/vocab/quantitykind/Length",
+            "eng:solverNormalization": {
+              "eng:value": 1.0,
+              "eng:unit": "http://qudt.org/vocab/unit/UNITLESS"
+            },
+            "eng:definitionalTerm": "https://example.org/dce-engineering-profile#ChannelHalfHeight",
+            "eng:label": "channel half-height used as the solver reference length",
+            "eng:source": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL.pdf"
+          },
+          "eng:normalizedExtent": {
+            "x": {
+              "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Ratio",
+              "eng:valueBasis": "normalized-ratio",
+              "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+              "eng:representations": [
+                {
+                  "eng:form": "symbolic",
+                  "eng:expression": "8*pi",
+                  "eng:evaluation": 25.1327412287,
+                  "eng:decimalPlaces": 10,
+                  "eng:expressionSyntax": "ascii-math-constants-v0.1",
+                  "eng:source": "https://doi.org/10.1080/14685248.2015.1088656"
+                }
+              ]
+            },
+            "y": {
+              "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Ratio",
+              "eng:valueBasis": "normalized-ratio",
+              "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+              "eng:representations": [
+                {
+                  "eng:form": "exact",
+                  "eng:value": 2.0,
+                  "eng:source": "https://doi.org/10.1080/14685248.2015.1088656"
+                }
+              ]
+            },
+            "z": {
+              "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Ratio",
+              "eng:valueBasis": "normalized-ratio",
+              "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+              "eng:representations": [
+                {
+                  "eng:form": "symbolic",
+                  "eng:expression": "3*pi",
+                  "eng:evaluation": 9.4247779608,
+                  "eng:decimalPlaces": 10,
+                  "eng:expressionSyntax": "ascii-math-constants-v0.1",
+                  "eng:source": "https://doi.org/10.1080/14685248.2015.1088656"
+                }
+              ]
+            }
+          }
+        },
+        "eng:referenceQuantities": {
+          "eng:channelHalfHeight": {
+            "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Length",
+            "eng:valueBasis": "solver-normalized",
+            "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+            "eng:representations": [
+              {
+                "eng:form": "exact",
+                "eng:value": 1.0,
+                "eng:source": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL.pdf"
+              }
+            ],
+            "@id": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow#h"
+          },
+          "eng:frictionVelocity": {
+            "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Velocity",
+            "eng:valueBasis": "solver-normalized",
+            "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+            "eng:representations": [
+              {
+                "eng:form": "approximate",
+                "eng:value": 0.049968,
+                "eng:source": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL.pdf",
+                "eng:note": "Solver-normalized friction velocity; the UNITLESS unit describes the nondimensional numerical representation, not the physical dimension."
+              }
+            ],
+            "@id": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow#uTau"
+          },
+          "eng:kinematicViscosity": {
+            "eng:quantityKind": "http://qudt.org/vocab/quantitykind/KinematicViscosity",
+            "eng:valueBasis": "solver-normalized",
+            "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+            "eng:representations": [
+              {
+                "eng:form": "exact",
+                "eng:value": 5e-05,
+                "eng:source": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL.pdf"
+              }
+            ],
+            "@id": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow#nu"
+          }
+        },
+        "eng:parameters": {
+          "eng:frictionReynoldsNumber": {
+            "eng:quantityKind": "http://qudt.org/vocab/quantitykind/ReynoldsNumber",
+            "eng:valueBasis": "physical-unit",
+            "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+            "eng:representations": [
+              {
+                "eng:form": "approximate",
+                "eng:value": 1000.0,
+                "eng:tolerance": 50.0,
+                "eng:source": "https://doi.org/10.1080/14685248.2015.1088656",
+                "eng:note": "1000 is the conventional nominal regime; ±50 is an illustrative discovery tolerance, not physical uncertainty."
+              },
+              {
+                "eng:form": "time-series-reference",
+                "eng:reference": "https://turbulence.pha.jhu.edu/docs/channel/re-tau.txt",
+                "eng:serialization": "text/plain; whitespace-delimited two-column table",
+                "eng:timeAxis": {
+                  "eng:name": "time",
+                  "eng:columnIndex": 0,
+                  "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Time",
+                  "eng:unit": "http://qudt.org/vocab/unit/UNITLESS"
+                },
+                "eng:valueAxis": {
+                  "eng:name": "Re_tau",
+                  "eng:columnIndex": 1,
+                  "eng:quantityKind": "http://qudt.org/vocab/quantitykind/ReynoldsNumber",
+                  "eng:unit": "http://qudt.org/vocab/unit/UNITLESS"
+                },
+                "eng:sampleCount": 800,
+                "eng:timeRange": {
+                  "eng:lowerBound": 0.0325,
+                  "eng:upperBound": 26.0
+                },
+                "eng:source": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+                "eng:fixity": {
+                  "eng:status": "checksum-verified",
+                  "eng:reference": "https://turbulence.pha.jhu.edu/docs/channel/re-tau.txt",
+                  "eng:checksumAlgorithm": "SHA-256",
+                  "eng:checksumValue": "caf9b78f7cfcfb84cde95328cbf1e8964b062aa24ab4884b6c2c35bbf3a27045",
+                  "eng:localFile": "audit/sources/jhtdb_re_tau.txt",
+                  "eng:note": "Digest recomputed from retrieved bytes; applies only to this file, not the entire repository."
+                },
+                "eng:summary": {
+                  "eng:lowerBound": 997.7561,
+                  "eng:upperBound": 1000.669,
+                  "eng:sampleCount": 800,
+                  "eng:source": "https://turbulence.pha.jhu.edu/docs/channel/re-tau.txt"
+                }
+              }
+            ],
+            "eng:scaleDefinition": {
+              "eng:characteristicVelocityRef": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow#uTau",
+              "eng:characteristicLengthRef": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow#h",
+              "eng:kinematicViscosityRef": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow#nu"
+            }
+          }
+        }
+      },
+      "eng:numericalFidelity": {
+        "eng:grid": {
+          "eng:nx": 2048,
+          "eng:ny": 512,
+          "eng:nz": 1536
+        },
+        "eng:methods": [
+          {
+            "eng:role": "wall-parallel-discretization",
+            "eng:method": "https://example.org/dce-engineering-profile#PseudoSpectralFourierGalerkin",
+            "eng:label": "pseudo-spectral Fourier-Galerkin"
+          },
+          {
+            "eng:role": "wall-normal-discretization",
+            "eng:method": "https://example.org/dce-engineering-profile#SeventhOrderBSplineCollocation",
+            "eng:label": "7th-order B-spline collocation"
+          }
+        ],
+        "eng:fidelityClass": "DNS"
+      },
+      "eng:executionEvidence": {
+        "eng:status": "no-evidence",
+        "eng:note": "No resolvable generating-run identifier or public code/environment sufficient to replay or reconstruct the historical DNS execution was identified."
+      },
+      "schema:url": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+      "eng:dataOrigin": "simulation",
+      "dct:conformsTo": "urn:dce:engineering-asset-profile:0.6",
+      "eng:macro": {
+        "eng:dataOrigin": "simulation",
+        "eng:system": "Wall-bounded turbulent channel flow; numerical Navier-Stokes system",
+        "eng:domainOfDefinition": "8πh × 2h × 3πh, stored t=0..25.9935 in solver units; h=1",
+        "eng:discretizationOrSampling": "stored grid 2048×512×1536, 4000 frames, dt=.0065; dealiased collocation 3072×512×2304",
+        "eng:forcing": "periodic x/z; no-slip y walls; bulk-flux equilibration followed by fixed mean pressure forcing",
+        "eng:quantities": "velocity components and pressure/density in solver normalization; Re_tau=u_tau h/nu",
+        "eng:fidelityUncertainty": "DNS Fourier/B-spline/RK3, 3/2 dealiasing; independent convergence/UQ not assessed",
+        "eng:validityRegime": "friction Reynolds number approximately 1000",
+        "eng:volumeFormat": "4000 service-accessed velocity/pressure frames; 800-row ASCII Re_tau metadata series; production field checksum absent",
+        "eng:intendedTasks": "turbulence statistics; surrogate training; validation"
+      },
+      "eng:domainExtension": {
+        "eng:namespace": "urn:dce:domain-extension:turbulence:0.1",
+        "eng:version": "0.1",
+        "eng:community": "turbulence domain specialists (proposed namespace; no official governance established)",
+        "eng:fields": {
+          "frictionReynoldsNumberDefinition": "u_tau h / nu; distinct from Re_b=U_b(2h)/nu",
+          "wallUnits": "u_tau and h solver normalization described",
+          "statisticsConvergence": "Unverified in example; see primary article",
+          "boundaryConditions": {
+            "x": "periodic",
+            "z": "periodic",
+            "walls": "no-slip"
+          },
+          "solverTimeStep": 0.0013,
+          "storedTimeStep": 0.0065,
+          "storedTimeRange": [
+            0,
+            25.9935
+          ],
+          "collocationGrid": [
+            3072,
+            512,
+            2304
+          ],
+          "storedGrid": [
+            2048,
+            512,
+            1536
+          ],
+          "dealiasing": "3/2 rule",
+          "timeIntegrator": "low-storage third-order Runge–Kutta",
+          "pressure": "pressure divided by density; recovered by Poisson solve at output",
+          "frameTransformation": "moving solver frame Uframe=.45; database velocities in stationary-wall frame; June 1 2014 corrective patch documented",
+          "publishedAverageReTau": 999.35,
+          "observedSeriesStatistics": {
+            "source": "https://turbulence.pha.jhu.edu/docs/channel/re-tau.txt",
+            "sha256": "caf9b78f7cfcfb84cde95328cbf1e8964b062aa24ab4884b6c2c35bbf3a27045",
+            "sampleCount": 800,
+            "minimum": 997.7561,
+            "maximum": 1000.669,
+            "mean": 999.353655525,
+            "median": 999.4351549999999,
+            "sampleStandardDeviation": 0.6832013687435345,
+            "populationStandardDeviation": 0.6827742343668387,
+            "timeStart": 0.0325,
+            "timeEnd": 26.0,
+            "timeStep": 0.0325,
+            "timeBasis": "solver time normalized by h and reference velocity, not seconds",
+            "summaryMeaning": "sample statistics of all published observations; extrema are not a physical uncertainty interval and do not establish unsampled values or statistical convergence"
+          },
+          "scientificLimitations": [
+            "finite time window; full statistical-convergence assessment not performed",
+            "API derivative/interpolation error differs from spectral solver",
+            "series sample extrema do not bound unsampled dynamics"
+          ]
+        }
+      },
+      "eng:externalAssets": [
+        {
+          "eng:role": "friction-Reynolds-series",
+          "eng:reference": "https://turbulence.pha.jhu.edu/docs/channel/re-tau.txt",
+          "eng:fixity": {
+            "eng:status": "checksum-verified",
+            "eng:reference": "https://turbulence.pha.jhu.edu/docs/channel/re-tau.txt",
+            "eng:checksumAlgorithm": "SHA-256",
+            "eng:checksumValue": "caf9b78f7cfcfb84cde95328cbf1e8964b062aa24ab4884b6c2c35bbf3a27045",
+            "eng:localFile": "audit/sources/jhtdb_re_tau.txt",
+            "eng:note": "Digest recomputed from retrieved bytes; applies only to this file, not the entire repository."
+          }
+        }
+      ],
+      "eng:readinessEvidence": {
+        "eng:dataOrigin": {
+          "status": "S",
+          "reason": "Official channel documentation identifies DNS simulation.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "eng:system": {
+          "status": "S",
+          "reason": "Navier–Stokes channel system and solver are documented.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "eng:domainOfDefinition": {
+          "status": "S",
+          "reason": "Geometry and finite stored time window are documented in solver units.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "eng:discretizationOrSampling": {
+          "status": "S",
+          "reason": "Stored/wavemode and collocation grids, solver/store time steps are distinguished.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "eng:forcing": {
+          "status": "S",
+          "reason": "Periodic directions, no-slip walls and pressure forcing are documented.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "eng:quantities": {
+          "status": "S",
+          "reason": "Velocity and pressure/density, normalized references and Re_tau definition are documented.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "eng:fidelityUncertainty": {
+          "status": "P",
+          "reason": "Numerical method documented; independent convergence, extraction error and uncertainty remain unassessed.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "eng:validityRegime": {
+          "status": "S",
+          "reason": "Nominal friction regime and complete 800-sample metadata series are verified; no extrapolation claim.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "eng:volumeFormat": {
+          "status": "P",
+          "reason": "Series bytes verified; production fields were not retrieved or assigned immutable fixity.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "eng:intendedTasks": {
+          "status": "S",
+          "reason": "Turbulence statistics and validation are documented intended tasks; adequacy remains task-specific.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "Identity": {
+          "status": "P",
+          "reason": "Institutional service URL and publication proxy, not an immutable asset release PID.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "Version": {
+          "status": "P",
+          "reason": "Legacy service and documented patch; no frozen production-field release.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "Terms stated": {
+          "status": "S",
+          "reason": "ODC-By 1.0 stated by JHTDB.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "Training permitted": {
+          "status": "A",
+          "reason": "No affirmative use-specific model-training grant adjudicated; absence is not prohibition.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "Redistribution permitted": {
+          "status": "P",
+          "reason": "ODC-By offers conditional redistribution; intended-copy obligations require review.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "Domain extension": {
+          "status": "P",
+          "reason": "Source-grounded turbulence extension; community governance and convergence remain incomplete.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "Relations": {
+          "status": "A",
+          "reason": "No controlled relation edge to independently identified generating run, model or validation record.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "Fixity": {
+          "status": "P",
+          "reason": "SHA256 verified for the metadata series only, not the production fields.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        },
+        "Execution evidence": {
+          "status": "P",
+          "reason": "Solver/method documentation is precursor context, not a replayable or persistently identified historical run.",
+          "sources": [
+            "audit/sources/jhtdb_readme.pdf pp.1–3",
+            "audit/sources/jhtdb_terms.html",
+            "results/jhtdb_statistics.json"
+          ]
+        }
+      }
+    },
+    {
+      "@context": {
+        "schema": "https://schema.org/",
+        "dct": "http://purl.org/dc/terms/",
+        "prov": "http://www.w3.org/ns/prov#",
+        "eng": "https://example.org/dce-engineering-profile#",
+        "qk": "http://qudt.org/vocab/quantitykind/",
+        "unit": "http://qudt.org/vocab/unit/"
+      },
+      "@id": "https://turbulence.pha.jhu.edu/Channel5200.aspx",
+      "@type": [
+        "schema:Dataset",
+        "prov:Entity"
+      ],
+      "eng:profileTarget": "urn:dce:engineering-asset-profile:0.6",
+      "eng:validationStatus": "incomplete-example",
+      "schema:name": "JHTDB separate channel-flow DNS at Re_tau ≈5185.897",
+      "eng:assetType": "dataset",
+      "eng:identity": {
+        "eng:mode": "proxy-publication",
+        "eng:assetUri": "https://turbulence.pha.jhu.edu/Channel5200.aspx",
+        "eng:proxyPublication": "https://doi.org/10.1017/jfm.2015.268",
+        "eng:strength": "proxy"
+      },
+      "eng:integrity": {
+        "eng:status": "institutional-host-no-checksum",
+        "eng:reference": "https://turbulence.pha.jhu.edu/Channel5200.aspx",
+        "eng:custodian": "Johns Hopkins Turbulence Database",
+        "eng:note": "No production-field checksum independently verified."
+      },
+      "eng:steward": [
+        {
+          "schema:name": "Johns Hopkins Turbulence Database"
+        },
+        {
+          "schema:name": "UT Austin and Johns Hopkins University channel-flow collaboration"
+        }
+      ],
+      "eng:accessAndTerms": {
+        "eng:visibility": "public",
+        "eng:termsStatus": "explicit-license",
+        "eng:license": "https://opendatacommons.org/licenses/by/1-0/",
+        "eng:source": "https://turbulence.pha.jhu.edu/citing.aspx",
+        "eng:note": "JHTDB states that its data are made available under the Open Data Commons Attribution License (ODC-By). Attribution and license conditions apply; specific ML-output obligations are not adjudicated.",
+        "eng:trainingUse": "undetermined",
+        "eng:redistribution": "restricted"
+      },
+      "eng:versionLifecycle": {
+        "eng:status": "legacy-unversioned",
+        "eng:legacyProxy": "https://doi.org/10.1017/jfm.2015.268"
+      },
+      "eng:domainContext": {
+        "eng:physicalSystem": "https://example.org/dce-engineering-profile#PlaneChannelFlow",
+        "eng:governingModel": "https://example.org/dce-engineering-profile#IncompressibleNavierStokes",
+        "eng:spatialDomain": {
+          "eng:coordinateSystem": "https://example.org/dce-engineering-profile#CartesianCoordinateSystem",
+          "eng:normalizationReference": {
+            "@id": "https://turbulence.pha.jhu.edu/Channel5200.aspx#h",
+            "eng:symbol": "h",
+            "eng:physicalQuantityKind": "http://qudt.org/vocab/quantitykind/Length",
+            "eng:solverNormalization": {
+              "eng:value": 1.0,
+              "eng:unit": "http://qudt.org/vocab/unit/UNITLESS"
+            },
+            "eng:definitionalTerm": "https://example.org/dce-engineering-profile#ChannelHalfHeight",
+            "eng:label": "channel half-height used as the solver reference length",
+            "eng:source": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL5200.pdf"
+          },
+          "eng:normalizedExtent": {
+            "x": {
+              "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Ratio",
+              "eng:valueBasis": "normalized-ratio",
+              "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+              "eng:representations": [
+                {
+                  "eng:form": "symbolic",
+                  "eng:expression": "8*pi",
+                  "eng:evaluation": 25.1327412287,
+                  "eng:decimalPlaces": 10,
+                  "eng:expressionSyntax": "ascii-math-constants-v0.1",
+                  "eng:source": "https://doi.org/10.1080/14685248.2015.1088656"
+                }
+              ]
+            },
+            "y": {
+              "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Ratio",
+              "eng:valueBasis": "normalized-ratio",
+              "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+              "eng:representations": [
+                {
+                  "eng:form": "exact",
+                  "eng:value": 2.0,
+                  "eng:source": "https://doi.org/10.1080/14685248.2015.1088656"
+                }
+              ]
+            },
+            "z": {
+              "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Ratio",
+              "eng:valueBasis": "normalized-ratio",
+              "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+              "eng:representations": [
+                {
+                  "eng:form": "symbolic",
+                  "eng:expression": "3*pi",
+                  "eng:evaluation": 9.4247779608,
+                  "eng:decimalPlaces": 10,
+                  "eng:expressionSyntax": "ascii-math-constants-v0.1",
+                  "eng:source": "https://doi.org/10.1080/14685248.2015.1088656"
+                }
+              ]
+            }
+          }
+        },
+        "eng:referenceQuantities": {
+          "eng:channelHalfHeight": {
+            "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Length",
+            "eng:valueBasis": "solver-normalized",
+            "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+            "eng:representations": [
+              {
+                "eng:form": "exact",
+                "eng:value": 1.0,
+                "eng:source": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL5200.pdf"
+              }
+            ],
+            "@id": "https://turbulence.pha.jhu.edu/Channel5200.aspx#h"
+          },
+          "eng:frictionVelocity": {
+            "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Velocity",
+            "eng:valueBasis": "solver-normalized",
+            "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+            "eng:representations": [
+              {
+                "eng:form": "approximate",
+                "eng:value": 0.0414872,
+                "eng:source": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL5200.pdf",
+                "eng:note": "Solver-normalized friction velocity; the UNITLESS unit describes the nondimensional numerical representation, not the physical dimension."
+              }
+            ],
+            "@id": "https://turbulence.pha.jhu.edu/Channel5200.aspx#uTau"
+          },
+          "eng:kinematicViscosity": {
+            "eng:quantityKind": "http://qudt.org/vocab/quantitykind/KinematicViscosity",
+            "eng:valueBasis": "solver-normalized",
+            "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+            "eng:representations": [
+              {
+                "eng:form": "exact",
+                "eng:value": 8e-06,
+                "eng:source": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL5200.pdf"
+              }
+            ],
+            "@id": "https://turbulence.pha.jhu.edu/Channel5200.aspx#nu"
+          }
+        },
+        "eng:parameters": {
+          "eng:frictionReynoldsNumber": {
+            "eng:quantityKind": "http://qudt.org/vocab/quantitykind/ReynoldsNumber",
+            "eng:valueBasis": "physical-unit",
+            "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+            "eng:representations": [
+              {
+                "eng:form": "approximate",
+                "eng:value": 5185.897,
+                "eng:source": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL5200.pdf"
+              }
+            ],
+            "eng:scaleDefinition": {
+              "eng:characteristicVelocityRef": "https://turbulence.pha.jhu.edu/Channel5200.aspx#uTau",
+              "eng:characteristicLengthRef": "https://turbulence.pha.jhu.edu/Channel5200.aspx#h",
+              "eng:kinematicViscosityRef": "https://turbulence.pha.jhu.edu/Channel5200.aspx#nu"
+            }
+          }
+        }
+      },
+      "eng:numericalFidelity": {
+        "eng:grid": {
+          "eng:nx": 10240,
+          "eng:ny": 1536,
+          "eng:nz": 7680
+        },
+        "eng:methods": [
+          {
+            "eng:role": "wall-parallel-discretization",
+            "eng:method": "https://example.org/dce-engineering-profile#PseudoSpectralFourierGalerkin",
+            "eng:label": "pseudo-spectral Fourier-Galerkin"
+          },
+          {
+            "eng:role": "wall-normal-discretization",
+            "eng:method": "https://example.org/dce-engineering-profile#SeventhOrderBSplineCollocation",
+            "eng:label": "7th-order B-spline collocation"
+          }
+        ],
+        "eng:fidelityClass": "DNS"
+      },
+      "eng:executionEvidence": {
+        "eng:status": "no-evidence",
+        "eng:note": "No resolvable generating-run identifier or public code/environment sufficient to replay or reconstruct the historical DNS execution was identified."
+      },
+      "schema:url": "https://turbulence.pha.jhu.edu/Channel5200.aspx",
+      "eng:dataOrigin": "simulation",
+      "dct:conformsTo": "urn:dce:engineering-asset-profile:0.6",
+      "eng:macro": {
+        "eng:dataOrigin": "simulation",
+        "eng:system": "Wall-bounded turbulent channel flow; numerical Navier-Stokes system",
+        "eng:domainOfDefinition": "8πh × 2h × 3πh; high-Re domain",
+        "eng:discretizationOrSampling": "10240×1536×7680 stored grid; separate high-Re case",
+        "eng:forcing": "periodic x/z; no-slip walls; time-varying uniform pressure gradient maintains constant mass flux (high-Re README p.1)",
+        "eng:quantities": "velocity components and pressure/density in solver normalization; Re_tau=u_tau h/nu",
+        "eng:fidelityUncertainty": "DNS Fourier/B-spline/RK3, 3/2 dealiasing; independent convergence/UQ not assessed",
+        "eng:validityRegime": "Re_tau≈5185.897 (distinct high-Re simulation)",
+        "eng:volumeFormat": "Service-accessed high-Re fields; full metadata not assessed here",
+        "eng:intendedTasks": "turbulence statistics; surrogate training; validation"
+      },
+      "eng:domainExtension": {
+        "eng:namespace": "urn:dce:domain-extension:turbulence:0.1",
+        "eng:version": "0.1",
+        "eng:community": "turbulence domain specialists (proposed namespace; no official governance established)",
+        "eng:fields": {
+          "frictionReynoldsNumberDefinition": "u_tau h/nu",
+          "publishedAverageReTau": 5185.897,
+          "storedGrid": [
+            10240,
+            1536,
+            7680
+          ],
+          "source": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL5200.pdf",
+          "scope": "Only regime and grid independently checked for the negative-control query; remaining nominal-specific metadata removed."
+        }
+      }
+    }
+  ],
+  "eng:graphStatus": "Two distinct source datasets; high-Re record is a bounded regime/grid negative control."
+}

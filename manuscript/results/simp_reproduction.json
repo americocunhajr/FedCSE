@@ -1,0 +1,733 @@
+{
+  "scope": "new deterministic illustrative SIMP cantilever, not reproduction of TOP deposited run",
+  "parameters": {
+    "nelx": 40,
+    "nely": 40,
+    "iterations": 100,
+    "volfrac": 0.5,
+    "penal": 3,
+    "rmin": 1.5,
+    "E0": 1,
+    "Emin": 1e-09,
+    "nu": 0.3,
+    "minimumDensity": 0.001,
+    "OCMoveLimit": 0.2,
+    "OCBisectionRelativeTolerance": 0.001,
+    "support": "all left-edge DOFs fixed",
+    "load": "unit downward force at right-edge midpoint"
+  },
+  "seed": "not applicable: no random operations",
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "codeSHA256": "a37ec858129b6db6024fce58230215ef0a7f9fcd3cd8d7fec8df93dbb9f8bdc2",
+  "outputSHA256": "dccc65a97784a86f0103b4c1b32487e84f57d215a940cf1087d95e6bda8807c7",
+  "history": [
+    {
+      "iteration": 1,
+      "complianceBeforeUpdate": 71.07964709915025,
+      "relativeFreeDOFResidual": 7.625325929917771e-14,
+      "volumeAfterUpdate": 0.4998350121169571,
+      "maximumDesignChange": 0.2
+    },
+    {
+      "iteration": 2,
+      "complianceBeforeUpdate": 47.088755579982326,
+      "relativeFreeDOFResidual": 7.08828660329833e-14,
+      "volumeAfterUpdate": 0.4999829433693088,
+      "maximumDesignChange": 0.20000000000000007
+    },
+    {
+      "iteration": 3,
+      "complianceBeforeUpdate": 33.749161850280444,
+      "relativeFreeDOFResidual": 9.431171311343105e-14,
+      "volumeAfterUpdate": 0.49983047072578446,
+      "maximumDesignChange": 0.20000000000000007
+    },
+    {
+      "iteration": 4,
+      "complianceBeforeUpdate": 26.348025962308547,
+      "relativeFreeDOFResidual": 1.0666380974528692e-13,
+      "volumeAfterUpdate": 0.5001837885430654,
+      "maximumDesignChange": 0.20000000000000007
+    },
+    {
+      "iteration": 5,
+      "complianceBeforeUpdate": 22.2877685578041,
+      "relativeFreeDOFResidual": 1.2320465064951478e-13,
+      "volumeAfterUpdate": 0.5000358148431667,
+      "maximumDesignChange": 0.20000000000000007
+    },
+    {
+      "iteration": 6,
+      "complianceBeforeUpdate": 19.70815967884557,
+      "relativeFreeDOFResidual": 1.1520467810068166e-13,
+      "volumeAfterUpdate": 0.5000156909388606,
+      "maximumDesignChange": 0.20000000000000007
+    },
+    {
+      "iteration": 7,
+      "complianceBeforeUpdate": 18.2313048910485,
+      "relativeFreeDOFResidual": 1.0445700856047294e-13,
+      "volumeAfterUpdate": 0.49995342026179884,
+      "maximumDesignChange": 0.20000000000000007
+    },
+    {
+      "iteration": 8,
+      "complianceBeforeUpdate": 17.31144013966174,
+      "relativeFreeDOFResidual": 9.744103478512701e-14,
+      "volumeAfterUpdate": 0.5000823891275332,
+      "maximumDesignChange": 0.20000000000000007
+    },
+    {
+      "iteration": 9,
+      "complianceBeforeUpdate": 16.719133968969896,
+      "relativeFreeDOFResidual": 9.199705339142915e-14,
+      "volumeAfterUpdate": 0.5000597809735606,
+      "maximumDesignChange": 0.1711088551623705
+    },
+    {
+      "iteration": 10,
+      "complianceBeforeUpdate": 16.29896415679115,
+      "relativeFreeDOFResidual": 9.475145703869683e-14,
+      "volumeAfterUpdate": 0.4998811084947222,
+      "maximumDesignChange": 0.20000000000000007
+    },
+    {
+      "iteration": 11,
+      "complianceBeforeUpdate": 15.992394203498787,
+      "relativeFreeDOFResidual": 8.926745566147574e-14,
+      "volumeAfterUpdate": 0.5000110667842451,
+      "maximumDesignChange": 0.1509439987705895
+    },
+    {
+      "iteration": 12,
+      "complianceBeforeUpdate": 15.756462733404582,
+      "relativeFreeDOFResidual": 8.616646592214653e-14,
+      "volumeAfterUpdate": 0.5000485751431846,
+      "maximumDesignChange": 0.14343192644273572
+    },
+    {
+      "iteration": 13,
+      "complianceBeforeUpdate": 15.595534492306403,
+      "relativeFreeDOFResidual": 8.587976092298068e-14,
+      "volumeAfterUpdate": 0.5000237443224396,
+      "maximumDesignChange": 0.12538161754914778
+    },
+    {
+      "iteration": 14,
+      "complianceBeforeUpdate": 15.494387104405416,
+      "relativeFreeDOFResidual": 9.215809221449538e-14,
+      "volumeAfterUpdate": 0.49997910526355854,
+      "maximumDesignChange": 0.10286406194711628
+    },
+    {
+      "iteration": 15,
+      "complianceBeforeUpdate": 15.423244608226309,
+      "relativeFreeDOFResidual": 9.3278246911717e-14,
+      "volumeAfterUpdate": 0.5000042821603619,
+      "maximumDesignChange": 0.07737070615620667
+    },
+    {
+      "iteration": 16,
+      "complianceBeforeUpdate": 15.363462991742535,
+      "relativeFreeDOFResidual": 8.404090879595904e-14,
+      "volumeAfterUpdate": 0.4999102199840317,
+      "maximumDesignChange": 0.0774563086963965
+    },
+    {
+      "iteration": 17,
+      "complianceBeforeUpdate": 15.314763634201755,
+      "relativeFreeDOFResidual": 8.594323887012506e-14,
+      "volumeAfterUpdate": 0.5000387003737999,
+      "maximumDesignChange": 0.07726240245720364
+    },
+    {
+      "iteration": 18,
+      "complianceBeforeUpdate": 15.262612144655737,
+      "relativeFreeDOFResidual": 8.425621479674985e-14,
+      "volumeAfterUpdate": 0.500057963455089,
+      "maximumDesignChange": 0.06623762535246058
+    },
+    {
+      "iteration": 19,
+      "complianceBeforeUpdate": 15.227561158566273,
+      "relativeFreeDOFResidual": 8.900203358156642e-14,
+      "volumeAfterUpdate": 0.49999347827076707,
+      "maximumDesignChange": 0.05907142960969536
+    },
+    {
+      "iteration": 20,
+      "complianceBeforeUpdate": 15.206129282072226,
+      "relativeFreeDOFResidual": 9.28200316397832e-14,
+      "volumeAfterUpdate": 0.49994404930999253,
+      "maximumDesignChange": 0.05592466468365026
+    },
+    {
+      "iteration": 21,
+      "complianceBeforeUpdate": 15.191107946176652,
+      "relativeFreeDOFResidual": 8.930693748520419e-14,
+      "volumeAfterUpdate": 0.49991765370354635,
+      "maximumDesignChange": 0.04800432060493012
+    },
+    {
+      "iteration": 22,
+      "complianceBeforeUpdate": 15.179750456978253,
+      "relativeFreeDOFResidual": 8.71242407425484e-14,
+      "volumeAfterUpdate": 0.5000076386666233,
+      "maximumDesignChange": 0.04113030283258101
+    },
+    {
+      "iteration": 23,
+      "complianceBeforeUpdate": 15.168669641230936,
+      "relativeFreeDOFResidual": 8.596837373759458e-14,
+      "volumeAfterUpdate": 0.5000779179280166,
+      "maximumDesignChange": 0.032294228923024415
+    },
+    {
+      "iteration": 24,
+      "complianceBeforeUpdate": 15.161817035416131,
+      "relativeFreeDOFResidual": 8.727166916499181e-14,
+      "volumeAfterUpdate": 0.4999985373055958,
+      "maximumDesignChange": 0.024685781701587528
+    },
+    {
+      "iteration": 25,
+      "complianceBeforeUpdate": 15.162595720638587,
+      "relativeFreeDOFResidual": 8.744960160623511e-14,
+      "volumeAfterUpdate": 0.49996760780228816,
+      "maximumDesignChange": 0.01755273297072335
+    },
+    {
+      "iteration": 26,
+      "complianceBeforeUpdate": 15.162212693441802,
+      "relativeFreeDOFResidual": 8.708178869017172e-14,
+      "volumeAfterUpdate": 0.49996883810879444,
+      "maximumDesignChange": 0.015325991132472128
+    },
+    {
+      "iteration": 27,
+      "complianceBeforeUpdate": 15.161404120995519,
+      "relativeFreeDOFResidual": 8.055832118928006e-14,
+      "volumeAfterUpdate": 0.49999324971133596,
+      "maximumDesignChange": 0.014118727804682929
+    },
+    {
+      "iteration": 28,
+      "complianceBeforeUpdate": 15.160267009119583,
+      "relativeFreeDOFResidual": 8.430889674784171e-14,
+      "volumeAfterUpdate": 0.500033904365344,
+      "maximumDesignChange": 0.01314874966427726
+    },
+    {
+      "iteration": 29,
+      "complianceBeforeUpdate": 15.158896621433682,
+      "relativeFreeDOFResidual": 8.471318533914607e-14,
+      "volumeAfterUpdate": 0.499918351687828,
+      "maximumDesignChange": 0.012520494709088226
+    },
+    {
+      "iteration": 30,
+      "complianceBeforeUpdate": 15.1638098567208,
+      "relativeFreeDOFResidual": 9.205490604624533e-14,
+      "volumeAfterUpdate": 0.5000316005252529,
+      "maximumDesignChange": 0.011903507453919326
+    },
+    {
+      "iteration": 31,
+      "complianceBeforeUpdate": 15.159212691437459,
+      "relativeFreeDOFResidual": 8.330585512399152e-14,
+      "volumeAfterUpdate": 0.49995460425225136,
+      "maximumDesignChange": 0.011005840294504021
+    },
+    {
+      "iteration": 32,
+      "complianceBeforeUpdate": 15.162812708299422,
+      "relativeFreeDOFResidual": 8.75653152966182e-14,
+      "volumeAfterUpdate": 0.49992975753772156,
+      "maximumDesignChange": 0.010297854938565498
+    },
+    {
+      "iteration": 33,
+      "complianceBeforeUpdate": 15.163782042156031,
+      "relativeFreeDOFResidual": 9.418769564399887e-14,
+      "volumeAfterUpdate": 0.49992005344157975,
+      "maximumDesignChange": 0.009572475415666859
+    },
+    {
+      "iteration": 34,
+      "complianceBeforeUpdate": 15.164372564925115,
+      "relativeFreeDOFResidual": 8.994555686036377e-14,
+      "volumeAfterUpdate": 0.4999251005637602,
+      "maximumDesignChange": 0.009423171692488852
+    },
+    {
+      "iteration": 35,
+      "complianceBeforeUpdate": 15.164559802951393,
+      "relativeFreeDOFResidual": 9.365596509462986e-14,
+      "volumeAfterUpdate": 0.49994160729741033,
+      "maximumDesignChange": 0.009092421118351623
+    },
+    {
+      "iteration": 36,
+      "complianceBeforeUpdate": 15.164426343308095,
+      "relativeFreeDOFResidual": 8.278189082750224e-14,
+      "volumeAfterUpdate": 0.4999667391251316,
+      "maximumDesignChange": 0.008611269081759687
+    },
+    {
+      "iteration": 37,
+      "complianceBeforeUpdate": 15.164041114940932,
+      "relativeFreeDOFResidual": 9.47356134361084e-14,
+      "volumeAfterUpdate": 0.49999792479718436,
+      "maximumDesignChange": 0.008099851894178944
+    },
+    {
+      "iteration": 38,
+      "complianceBeforeUpdate": 15.163475043164784,
+      "relativeFreeDOFResidual": 8.482981284274981e-14,
+      "volumeAfterUpdate": 0.500033255406687,
+      "maximumDesignChange": 0.007604719323708653
+    },
+    {
+      "iteration": 39,
+      "complianceBeforeUpdate": 15.162778048034356,
+      "relativeFreeDOFResidual": 9.199264324501486e-14,
+      "volumeAfterUpdate": 0.5000713228299175,
+      "maximumDesignChange": 0.007142265549825888
+    },
+    {
+      "iteration": 40,
+      "complianceBeforeUpdate": 15.161986963319574,
+      "relativeFreeDOFResidual": 8.859787401357163e-14,
+      "volumeAfterUpdate": 0.49994192199784804,
+      "maximumDesignChange": 0.006726803385279201
+    },
+    {
+      "iteration": 41,
+      "complianceBeforeUpdate": 15.167716627502259,
+      "relativeFreeDOFResidual": 8.348930145811924e-14,
+      "volumeAfterUpdate": 0.5000367038552882,
+      "maximumDesignChange": 0.006311385228952027
+    },
+    {
+      "iteration": 42,
+      "complianceBeforeUpdate": 15.163827260427222,
+      "relativeFreeDOFResidual": 8.54771184343832e-14,
+      "volumeAfterUpdate": 0.4999312970025547,
+      "maximumDesignChange": 0.005700041350269691
+    },
+    {
+      "iteration": 43,
+      "complianceBeforeUpdate": 15.16855520610747,
+      "relativeFreeDOFResidual": 8.589078213325968e-14,
+      "volumeAfterUpdate": 0.5000461534811217,
+      "maximumDesignChange": 0.005861045367275497
+    },
+    {
+      "iteration": 44,
+      "complianceBeforeUpdate": 15.163937276093703,
+      "relativeFreeDOFResidual": 8.528167316772003e-14,
+      "volumeAfterUpdate": 0.49995257875635474,
+      "maximumDesignChange": 0.005140558271073403
+    },
+    {
+      "iteration": 45,
+      "complianceBeforeUpdate": 15.168366404372108,
+      "relativeFreeDOFResidual": 8.72217795340029e-14,
+      "volumeAfterUpdate": 0.5000794206813463,
+      "maximumDesignChange": 0.005501574330308956
+    },
+    {
+      "iteration": 46,
+      "complianceBeforeUpdate": 15.16337508847486,
+      "relativeFreeDOFResidual": 9.197188938328494e-14,
+      "volumeAfterUpdate": 0.4999891564613843,
+      "maximumDesignChange": 0.004829914112993383
+    },
+    {
+      "iteration": 47,
+      "complianceBeforeUpdate": 15.16778813872594,
+      "relativeFreeDOFResidual": 8.904505499978385e-14,
+      "volumeAfterUpdate": 0.49994317698472995,
+      "maximumDesignChange": 0.004841056786066611
+    },
+    {
+      "iteration": 48,
+      "complianceBeforeUpdate": 15.169676096400671,
+      "relativeFreeDOFResidual": 8.185765770061846e-14,
+      "volumeAfterUpdate": 0.5000876200613719,
+      "maximumDesignChange": 0.005273179836728481
+    },
+    {
+      "iteration": 49,
+      "complianceBeforeUpdate": 15.16395723624645,
+      "relativeFreeDOFResidual": 8.768038285076973e-14,
+      "volumeAfterUpdate": 0.5000128066471349,
+      "maximumDesignChange": 0.004395948349880219
+    },
+    {
+      "iteration": 50,
+      "complianceBeforeUpdate": 15.16779713252703,
+      "relativeFreeDOFResidual": 8.720303650603351e-14,
+      "volumeAfterUpdate": 0.49997883334689225,
+      "maximumDesignChange": 0.0044691492166683
+    },
+    {
+      "iteration": 51,
+      "complianceBeforeUpdate": 15.169279835878315,
+      "relativeFreeDOFResidual": 8.521517410684112e-14,
+      "volumeAfterUpdate": 0.49995747372058785,
+      "maximumDesignChange": 0.004199513434206881
+    },
+    {
+      "iteration": 52,
+      "complianceBeforeUpdate": 15.170163369213503,
+      "relativeFreeDOFResidual": 9.001769012679323e-14,
+      "volumeAfterUpdate": 0.4999473999214793,
+      "maximumDesignChange": 0.004001209151881291
+    },
+    {
+      "iteration": 53,
+      "complianceBeforeUpdate": 15.170592710255574,
+      "relativeFreeDOFResidual": 9.256188475114635e-14,
+      "volumeAfterUpdate": 0.49994572564797535,
+      "maximumDesignChange": 0.003992497079506552
+    },
+    {
+      "iteration": 54,
+      "complianceBeforeUpdate": 15.170734372882793,
+      "relativeFreeDOFResidual": 8.92671920095455e-14,
+      "volumeAfterUpdate": 0.49995026795750463,
+      "maximumDesignChange": 0.003961551104680439
+    },
+    {
+      "iteration": 55,
+      "complianceBeforeUpdate": 15.170690960381487,
+      "relativeFreeDOFResidual": 8.851671837072354e-14,
+      "volumeAfterUpdate": 0.4999592963309207,
+      "maximumDesignChange": 0.003922776761943303
+    },
+    {
+      "iteration": 56,
+      "complianceBeforeUpdate": 15.170529557186288,
+      "relativeFreeDOFResidual": 9.015219675200579e-14,
+      "volumeAfterUpdate": 0.4999719697536475,
+      "maximumDesignChange": 0.0038837484994912463
+    },
+    {
+      "iteration": 57,
+      "complianceBeforeUpdate": 15.170267546170594,
+      "relativeFreeDOFResidual": 9.109918162942995e-14,
+      "volumeAfterUpdate": 0.4999875097148809,
+      "maximumDesignChange": 0.0038440267313371024
+    },
+    {
+      "iteration": 58,
+      "complianceBeforeUpdate": 15.16992386731596,
+      "relativeFreeDOFResidual": 8.78377938475526e-14,
+      "volumeAfterUpdate": 0.5000016387190339,
+      "maximumDesignChange": 0.0038037529955886606
+    },
+    {
+      "iteration": 59,
+      "complianceBeforeUpdate": 15.169749056038487,
+      "relativeFreeDOFResidual": 8.802660220274581e-14,
+      "volumeAfterUpdate": 0.5000147528825533,
+      "maximumDesignChange": 0.0037058609338532777
+    },
+    {
+      "iteration": 60,
+      "complianceBeforeUpdate": 15.169681771777267,
+      "relativeFreeDOFResidual": 9.031703023400932e-14,
+      "volumeAfterUpdate": 0.5000274977825331,
+      "maximumDesignChange": 0.0036233858147481923
+    },
+    {
+      "iteration": 61,
+      "complianceBeforeUpdate": 15.169654072037046,
+      "relativeFreeDOFResidual": 8.13636084398843e-14,
+      "volumeAfterUpdate": 0.5000404695503955,
+      "maximumDesignChange": 0.003578519932728841
+    },
+    {
+      "iteration": 62,
+      "complianceBeforeUpdate": 15.169618771492441,
+      "relativeFreeDOFResidual": 8.388432539521809e-14,
+      "volumeAfterUpdate": 0.5000537746239314,
+      "maximumDesignChange": 0.0035494302287003565
+    },
+    {
+      "iteration": 63,
+      "complianceBeforeUpdate": 15.169563417003936,
+      "relativeFreeDOFResidual": 8.781030989744988e-14,
+      "volumeAfterUpdate": 0.5000674719214766,
+      "maximumDesignChange": 0.0035298955577159896
+    },
+    {
+      "iteration": 64,
+      "complianceBeforeUpdate": 15.169482504805087,
+      "relativeFreeDOFResidual": 8.34085440626359e-14,
+      "volumeAfterUpdate": 0.50008162578162,
+      "maximumDesignChange": 0.0035154872268055026
+    },
+    {
+      "iteration": 65,
+      "complianceBeforeUpdate": 15.169372781978538,
+      "relativeFreeDOFResidual": 8.615334405313082e-14,
+      "volumeAfterUpdate": 0.4999170273729151,
+      "maximumDesignChange": 0.004345671697261633
+    },
+    {
+      "iteration": 66,
+      "complianceBeforeUpdate": 15.176370819292545,
+      "relativeFreeDOFResidual": 8.769117315304887e-14,
+      "volumeAfterUpdate": 0.49999241616322065,
+      "maximumDesignChange": 0.0037976701240937105
+    },
+    {
+      "iteration": 67,
+      "complianceBeforeUpdate": 15.172861623521127,
+      "relativeFreeDOFResidual": 8.560121177171449e-14,
+      "volumeAfterUpdate": 0.5000348213401782,
+      "maximumDesignChange": 0.0037929799470458603
+    },
+    {
+      "iteration": 68,
+      "complianceBeforeUpdate": 15.171498780321242,
+      "relativeFreeDOFResidual": 8.858783230511816e-14,
+      "volumeAfterUpdate": 0.5000727188087534,
+      "maximumDesignChange": 0.003658738993519872
+    },
+    {
+      "iteration": 69,
+      "complianceBeforeUpdate": 15.170480708635314,
+      "relativeFreeDOFResidual": 8.702102453580356e-14,
+      "volumeAfterUpdate": 0.49992542732628065,
+      "maximumDesignChange": 0.004184213340392984
+    },
+    {
+      "iteration": 70,
+      "complianceBeforeUpdate": 15.176942255970184,
+      "relativeFreeDOFResidual": 8.565990003190095e-14,
+      "volumeAfterUpdate": 0.5000169521239664,
+      "maximumDesignChange": 0.0038111076849177694
+    },
+    {
+      "iteration": 71,
+      "complianceBeforeUpdate": 15.17287693453731,
+      "relativeFreeDOFResidual": 9.38099644840508e-14,
+      "volumeAfterUpdate": 0.5000713646809022,
+      "maximumDesignChange": 0.003793935634713974
+    },
+    {
+      "iteration": 72,
+      "complianceBeforeUpdate": 15.171146227471354,
+      "relativeFreeDOFResidual": 8.525686501424308e-14,
+      "volumeAfterUpdate": 0.4999375984499385,
+      "maximumDesignChange": 0.004011669999561263
+    },
+    {
+      "iteration": 73,
+      "complianceBeforeUpdate": 15.177122843841078,
+      "relativeFreeDOFResidual": 8.614814177684355e-14,
+      "volumeAfterUpdate": 0.5000399664277704,
+      "maximumDesignChange": 0.003841551421454592
+    },
+    {
+      "iteration": 74,
+      "complianceBeforeUpdate": 15.17269724272059,
+      "relativeFreeDOFResidual": 8.920969710290696e-14,
+      "volumeAfterUpdate": 0.49991824659847994,
+      "maximumDesignChange": 0.0037369031194040003
+    },
+    {
+      "iteration": 75,
+      "complianceBeforeUpdate": 15.178136286848327,
+      "relativeFreeDOFResidual": 8.457646313582812e-14,
+      "volumeAfterUpdate": 0.5000328362996052,
+      "maximumDesignChange": 0.003903340882813078
+    },
+    {
+      "iteration": 76,
+      "complianceBeforeUpdate": 15.173238629248749,
+      "relativeFreeDOFResidual": 8.922564370970055e-14,
+      "volumeAfterUpdate": 0.4999198487176189,
+      "maximumDesignChange": 0.003636724371770206
+    },
+    {
+      "iteration": 77,
+      "complianceBeforeUpdate": 15.178389204499933,
+      "relativeFreeDOFResidual": 8.642521552733703e-14,
+      "volumeAfterUpdate": 0.5000418552317626,
+      "maximumDesignChange": 0.003906798510005638
+    },
+    {
+      "iteration": 78,
+      "complianceBeforeUpdate": 15.17324962592821,
+      "relativeFreeDOFResidual": 8.030143062930528e-14,
+      "volumeAfterUpdate": 0.49993480257365325,
+      "maximumDesignChange": 0.0037884768610925157
+    },
+    {
+      "iteration": 79,
+      "complianceBeforeUpdate": 15.178209425489676,
+      "relativeFreeDOFResidual": 8.605577099533394e-14,
+      "volumeAfterUpdate": 0.500061681842778,
+      "maximumDesignChange": 0.0040354103705446676
+    },
+    {
+      "iteration": 80,
+      "complianceBeforeUpdate": 15.172905910368579,
+      "relativeFreeDOFResidual": 8.741823831494947e-14,
+      "volumeAfterUpdate": 0.499958599597785,
+      "maximumDesignChange": 0.0039421901537410875
+    },
+    {
+      "iteration": 81,
+      "complianceBeforeUpdate": 15.177728322251214,
+      "relativeFreeDOFResidual": 8.815083992637596e-14,
+      "volumeAfterUpdate": 0.5000888656660725,
+      "maximumDesignChange": 0.004191636518582231
+    },
+    {
+      "iteration": 82,
+      "complianceBeforeUpdate": 15.172296783522349,
+      "relativeFreeDOFResidual": 8.887173898598719e-14,
+      "volumeAfterUpdate": 0.49998864166229134,
+      "maximumDesignChange": 0.0040869085307140285
+    },
+    {
+      "iteration": 83,
+      "complianceBeforeUpdate": 15.177006817768016,
+      "relativeFreeDOFResidual": 8.317768426996421e-14,
+      "volumeAfterUpdate": 0.4999377977159865,
+      "maximumDesignChange": 0.003726981475417279
+    },
+    {
+      "iteration": 84,
+      "complianceBeforeUpdate": 15.178867344896,
+      "relativeFreeDOFResidual": 8.726887067499185e-14,
+      "volumeAfterUpdate": 0.5000812136189077,
+      "maximumDesignChange": 0.004281830204531434
+    },
+    {
+      "iteration": 85,
+      "complianceBeforeUpdate": 15.172894528060864,
+      "relativeFreeDOFResidual": 9.123269738765215e-14,
+      "volumeAfterUpdate": 0.49999572733852404,
+      "maximumDesignChange": 0.004132748347844717
+    },
+    {
+      "iteration": 86,
+      "complianceBeforeUpdate": 15.177043975101059,
+      "relativeFreeDOFResidual": 8.249901104098196e-14,
+      "volumeAfterUpdate": 0.49995247015517663,
+      "maximumDesignChange": 0.003809703197209857
+    },
+    {
+      "iteration": 87,
+      "complianceBeforeUpdate": 15.178764564734573,
+      "relativeFreeDOFResidual": 9.021678771487499e-14,
+      "volumeAfterUpdate": 0.49992156312036384,
+      "maximumDesignChange": 0.0035685274046426407
+    },
+    {
+      "iteration": 88,
+      "complianceBeforeUpdate": 15.179899540059013,
+      "relativeFreeDOFResidual": 8.224039780666838e-14,
+      "volumeAfterUpdate": 0.5000811026318787,
+      "maximumDesignChange": 0.004328599417745993
+    },
+    {
+      "iteration": 89,
+      "complianceBeforeUpdate": 15.173450421582752,
+      "relativeFreeDOFResidual": 8.737851000099169e-14,
+      "volumeAfterUpdate": 0.50001081829468,
+      "maximumDesignChange": 0.004022924474794687
+    },
+    {
+      "iteration": 90,
+      "complianceBeforeUpdate": 15.177106132693579,
+      "relativeFreeDOFResidual": 8.845430428637287e-14,
+      "volumeAfterUpdate": 0.4999798823758424,
+      "maximumDesignChange": 0.0037678821204950586
+    },
+    {
+      "iteration": 91,
+      "complianceBeforeUpdate": 15.178420345169991,
+      "relativeFreeDOFResidual": 8.489298383592284e-14,
+      "volumeAfterUpdate": 0.49995842313870237,
+      "maximumDesignChange": 0.0035246745406929403
+    },
+    {
+      "iteration": 92,
+      "complianceBeforeUpdate": 15.179242540176228,
+      "relativeFreeDOFResidual": 9.135502035568368e-14,
+      "volumeAfterUpdate": 0.49994599100169906,
+      "maximumDesignChange": 0.003436953228772466
+    },
+    {
+      "iteration": 93,
+      "complianceBeforeUpdate": 15.17967281383141,
+      "relativeFreeDOFResidual": 8.397973511322046e-14,
+      "volumeAfterUpdate": 0.4999400175348413,
+      "maximumDesignChange": 0.003374478342831444
+    },
+    {
+      "iteration": 94,
+      "complianceBeforeUpdate": 15.179870614671378,
+      "relativeFreeDOFResidual": 7.914747563800368e-14,
+      "volumeAfterUpdate": 0.49993926462625893,
+      "maximumDesignChange": 0.0033304117079561157
+    },
+    {
+      "iteration": 95,
+      "complianceBeforeUpdate": 15.179896851580384,
+      "relativeFreeDOFResidual": 8.677235995269351e-14,
+      "volumeAfterUpdate": 0.4999419120750893,
+      "maximumDesignChange": 0.0032902051062365656
+    },
+    {
+      "iteration": 96,
+      "complianceBeforeUpdate": 15.179840272957357,
+      "relativeFreeDOFResidual": 8.207864446456031e-14,
+      "volumeAfterUpdate": 0.49994643205235745,
+      "maximumDesignChange": 0.0032544134853452755
+    },
+    {
+      "iteration": 97,
+      "complianceBeforeUpdate": 15.179768345208293,
+      "relativeFreeDOFResidual": 8.785756370206565e-14,
+      "volumeAfterUpdate": 0.49995237450300695,
+      "maximumDesignChange": 0.0032196219688302996
+    },
+    {
+      "iteration": 98,
+      "complianceBeforeUpdate": 15.179666922490775,
+      "relativeFreeDOFResidual": 8.593425892028466e-14,
+      "volumeAfterUpdate": 0.4999596206120989,
+      "maximumDesignChange": 0.003174668298519201
+    },
+    {
+      "iteration": 99,
+      "complianceBeforeUpdate": 15.179527546914066,
+      "relativeFreeDOFResidual": 8.77732541657648e-14,
+      "volumeAfterUpdate": 0.49996760272850194,
+      "maximumDesignChange": 0.0031265227535526297
+    },
+    {
+      "iteration": 100,
+      "complianceBeforeUpdate": 15.179370565448542,
+      "relativeFreeDOFResidual": 7.969800633240475e-14,
+      "volumeAfterUpdate": 0.4999739918961572,
+      "maximumDesignChange": 0.0030759137501424894
+    }
+  ],
+  "maximumRelativeFreeDOFResidual": 1.2320465064951478e-13,
+  "finalVolumeFraction": 0.4999739918961572,
+  "lastDesignChange": 0.0030759137501424894,
+  "caveat": "100 prescribed iterations are not a convergence certificate; history records change and equilibrium residual"
+}

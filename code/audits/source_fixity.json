@@ -1,0 +1,41 @@
+{
+  "note": "Checksums of locally retained metadata and ESM waveform; no Real Vibrations signal file retrieved.",
+  "files": [
+    {
+      "file": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "sha256": "56b6dead61829a0d4c0036a960278f85d40ebeed382ef4ab9b2825f4f59fbcd2"
+    },
+    {
+      "file": "audits/sources/esm_credits.json",
+      "sha256": "6642f0e40f3efb86c4dfc0fa16f3377f94a7ae6aeaaea54a43f45582f8203615"
+    },
+    {
+      "file": "audits/sources/esm_response_headers.txt",
+      "sha256": "2041ffabaac97a4a7b4b330052bab7dd0ff6b2e825cb73e0f2240d83ce414bda"
+    },
+    {
+      "file": "audits/sources/esm_waveform.zip",
+      "sha256": "c91c3530e3bf9055c3b708beb92df0289ee454cb689deed9177edd7f72e0fcbc"
+    },
+    {
+      "file": "audits/sources/rv_car.html",
+      "sha256": "06f5bd72b627380481aa58b79e6f06e20adc2ce360b0021778a73511f68900d7"
+    },
+    {
+      "file": "audits/sources/rv_data.html",
+      "sha256": "5b0e38f95273a032397f7676d473f3d7a46fcb8a48ccaf57b40a98680080e42c"
+    },
+    {
+      "file": "audits/sources/rv_info.html",
+      "sha256": "facfa125c836fb5212c07e86a973d415fe5afe132b4068a5fd5342016af282e2"
+    },
+    {
+      "file": "audits/sources/rv_kits.html",
+      "sha256": "71a0151767b723fbdc26bb238ed783f887acc90efbd1ecd8d7fe18ea84b7d8bc"
+    },
+    {
+      "file": "audits/sources/rv_policy.html",
+      "sha256": "1b0a04aa4279961c7688910f13f2f7217b2970cc4dbd93b902dab679be917139"
+    }
+  ]
+}

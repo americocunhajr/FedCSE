@@ -1,0 +1,16 @@
+[
+  {
+    "record": "urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP",
+    "supported": 8,
+    "partial": 2,
+    "total": 10,
+    "evidence_pointers_present": true
+  },
+  {
+    "record": "urn:fca:realvibrations:rv-000145",
+    "supported": 6,
+    "partial": 4,
+    "total": 10,
+    "evidence_pointers_present": true
+  }
+]

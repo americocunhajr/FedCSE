@@ -1,0 +1,22 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:wh:dataset",
+  "@type": "eng:dataset",
+  "dcterms:conformsTo": "urn:fca:profile:0.7.0-draft",
+  "eng:profileVersion": "0.7.0-draft",
+  "eng:title": "Wiener-Hammerstein benchmark: measured input/output",
+  "eng:relations": [],
+  "eng:dataOrigin": "experiment",
+  "eng:sourceURL": "http://www.ee.kth.se/~hjalmars/ifac_tc11_benchmarks/2009_wienerhammerstein/WienerHammerBenchMark.mat",
+  "eng:sha256": "096e6128687efb664d146d28fc17db4c5a94f247c4b3a2e451319be1efb25ae2",
+  "eng:samplingTime_s": 1.953125e-05,
+  "eng:isSyntheticDemo": false,
+  "eng:identityStatus": "partial: URL and checksum, no dataset PID"
+}

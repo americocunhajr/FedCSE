@@ -1,0 +1,1726 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:fca:schema:0.8.0",
+  "title": "Engineering asset profile 0.8.0",
+  "type": "object",
+  "required": [
+    "@context",
+    "@id",
+    "@type",
+    "eng:title",
+    "eng:profileVersion",
+    "dcterms:conformsTo",
+    "eng:relations",
+    "eng:macro",
+    "eng:steward",
+    "eng:accessAndTerms",
+    "eng:versionLifecycle",
+    "eng:identity"
+  ],
+  "properties": {
+    "@context": {
+      "type": [
+        "object",
+        "array"
+      ]
+    },
+    "@id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z][A-Za-z0-9+.\\-]*:[^\\s]+$"
+    },
+    "@type": {
+      "enum": [
+        "eng:dataset",
+        "eng:workflow-run",
+        "eng:benchmark-definition",
+        "eng:benchmark-result",
+        "eng:trained-model",
+        "eng:execution-environment",
+        "eng:validation-record"
+      ]
+    },
+    "eng:title": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "eng:profileVersion": {
+      "const": "0.8.0"
+    },
+    "dcterms:conformsTo": {
+      "const": "urn:fca:profile:0.8.0"
+    },
+    "eng:relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "eng:role",
+          "eng:target",
+          "eng:resolution"
+        ],
+        "properties": {
+          "eng:role": {
+            "enum": [
+              "generated-by",
+              "input",
+              "training-data",
+              "execution-environment",
+              "evaluation-benchmark",
+              "validation-target",
+              "derived-from",
+              "revision-of"
+            ]
+          },
+          "eng:target": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "eng:resolution": {
+            "enum": [
+              "persistent",
+              "local",
+              "unresolved"
+            ]
+          },
+          "eng:targetVersion": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "eng:macro": {
+      "type": "object",
+      "allOf": [
+        {
+          "oneOf": [
+            {
+              "required": [
+                "data_origin"
+              ]
+            },
+            {
+              "required": [
+                "eng:dataOrigin"
+              ]
+            }
+          ]
+        },
+        {
+          "oneOf": [
+            {
+              "required": [
+                "system"
+              ]
+            },
+            {
+              "required": [
+                "eng:system"
+              ]
+            }
+          ]
+        },
+        {
+          "oneOf": [
+            {
+              "required": [
+                "domain_of_definition"
+              ]
+            },
+            {
+              "required": [
+                "eng:domainOfDefinition"
+              ]
+            }
+          ]
+        },
+        {
+          "oneOf": [
+            {
+              "required": [
+                "discretization_or_sampling"
+              ]
+            },
+            {
+              "required": [
+                "eng:discretizationOrSampling"
+              ]
+            }
+          ]
+        },
+        {
+          "oneOf": [
+            {
+              "required": [
+                "forcing"
+              ]
+            },
+            {
+              "required": [
+                "eng:forcing"
+              ]
+            }
+          ]
+        },
+        {
+          "oneOf": [
+            {
+              "required": [
+                "quantities"
+              ]
+            },
+            {
+              "required": [
+                "eng:quantities"
+              ]
+            }
+          ]
+        },
+        {
+          "oneOf": [
+            {
+              "required": [
+                "fidelity_and_uncertainty"
+              ]
+            },
+            {
+              "required": [
+                "eng:fidelityUncertainty"
+              ]
+            }
+          ]
+        },
+        {
+          "oneOf": [
+            {
+              "required": [
+                "regime_and_parameter_domain"
+              ]
+            },
+            {
+              "required": [
+                "eng:validityRegime"
+              ]
+            }
+          ]
+        },
+        {
+          "oneOf": [
+            {
+              "required": [
+                "volume_and_format"
+              ]
+            },
+            {
+              "required": [
+                "eng:volumeFormat"
+              ]
+            }
+          ]
+        },
+        {
+          "oneOf": [
+            {
+              "required": [
+                "intended_tasks"
+              ]
+            },
+            {
+              "required": [
+                "eng:intendedTasks"
+              ]
+            }
+          ]
+        }
+      ],
+      "properties": {
+        "data_origin": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "eng:dataOrigin": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "system": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "eng:system": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "domain_of_definition": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "eng:domainOfDefinition": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "discretization_or_sampling": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "eng:discretizationOrSampling": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "forcing": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "eng:forcing": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "quantities": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "eng:quantities": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "fidelity_and_uncertainty": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "eng:fidelityUncertainty": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "regime_and_parameter_domain": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "eng:validityRegime": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "volume_and_format": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "eng:volumeFormat": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "intended_tasks": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "eng:intendedTasks": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "required": [
+                "status",
+                "value"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "supported",
+                    "partial",
+                    "absent",
+                    "unknown",
+                    "not-assessed"
+                  ]
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "status": {
+                        "const": "supported"
+                      }
+                    }
+                  },
+                  "then": {
+                    "required": [
+                      "evidence"
+                    ],
+                    "properties": {
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "value": {
+                        "not": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "eng:evidence": {
+      "type": "object",
+      "required": [
+        "eng:kind",
+        "eng:runIdentity",
+        "eng:reproducibility"
+      ],
+      "properties": {
+        "eng:kind": {
+          "enum": [
+            "simulation",
+            "experiment",
+            "field-monitoring"
+          ]
+        },
+        "eng:runIdentity": {
+          "enum": [
+            "resolvable",
+            "asserted",
+            "none",
+            "not-assessed"
+          ]
+        },
+        "eng:reproducibility": {
+          "type": "string"
+        }
+      }
+    },
+    "eng:accessAndTerms": {
+      "type": "object",
+      "required": [
+        "eng:visibility",
+        "eng:termsStatus",
+        "eng:trainingUse",
+        "eng:redistribution",
+        "eng:useAssessments",
+        "eng:sourceTerms"
+      ],
+      "properties": {
+        "eng:visibility": {
+          "enum": [
+            "public",
+            "authenticated",
+            "restricted",
+            "non-public"
+          ]
+        },
+        "eng:termsStatus": {
+          "enum": [
+            "explicit-license",
+            "rights-unknown",
+            "restricted-terms",
+            "non-reusable",
+            "explicit-terms"
+          ]
+        },
+        "eng:trainingUse": {
+          "enum": [
+            "explicit-permission",
+            "conditional-permission",
+            "prohibition",
+            "undetermined",
+            "not-applicable"
+          ]
+        },
+        "eng:redistribution": {
+          "enum": [
+            "explicit-permission",
+            "conditional-permission",
+            "prohibition",
+            "undetermined",
+            "not-applicable"
+          ]
+        },
+        "eng:useAssessments": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "eng:activity",
+              "eng:status",
+              "eng:interpretation"
+            ],
+            "properties": {
+              "eng:activity": {
+                "enum": [
+                  "model-training",
+                  "redistribution"
+                ]
+              },
+              "eng:status": {
+                "enum": [
+                  "explicit-permission",
+                  "conditional-permission",
+                  "prohibition",
+                  "undetermined",
+                  "not-applicable"
+                ]
+              },
+              "eng:conditions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "eng:interpretation": {
+                "type": "object",
+                "required": [
+                  "eng:status"
+                ],
+                "properties": {
+                  "eng:status": {
+                    "enum": [
+                      "source-statement",
+                      "curator-interpretation",
+                      "not-assessed"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "eng:versionLifecycle": {
+      "type": "object",
+      "required": [
+        "eng:status"
+      ],
+      "properties": {
+        "eng:status": {
+          "enum": [
+            "versioned-active",
+            "versioned-deprecated",
+            "versioned-superseded",
+            "withdrawn",
+            "legacy-unversioned",
+            "unknown"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "eng:status": {
+                "const": "legacy-unversioned"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "eng:legacyProxy"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "eng:status": {
+                "const": "versioned-active"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "eng:version"
+            ]
+          }
+        }
+      ]
+    },
+    "eng:identity": {
+      "type": "object",
+      "required": [
+        "eng:mode",
+        "eng:assetUri",
+        "eng:strength"
+      ],
+      "properties": {
+        "eng:mode": {
+          "enum": [
+            "direct-pid",
+            "proxy-publication",
+            "local-annotation"
+          ]
+        },
+        "eng:strength": {
+          "enum": [
+            "direct",
+            "proxy",
+            "annotation"
+          ]
+        },
+        "eng:assetUri": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "eng:integrity": {
+      "type": "object",
+      "required": [
+        "eng:status"
+      ],
+      "properties": {
+        "eng:status": {
+          "enum": [
+            "checksum-verified",
+            "checksum-published-not-recomputed",
+            "institutional-host-no-checksum",
+            "third-party-host-no-checksum",
+            "mutable-no-checksum",
+            "verification-failed",
+            "not-applicable",
+            "unknown"
+          ]
+        },
+        "eng:checksumAlgorithm": {
+          "enum": [
+            "SHA-256",
+            "MD5"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "eng:status": {
+                "const": "checksum-verified"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "eng:checksumAlgorithm",
+              "eng:checksumValue"
+            ]
+          }
+        }
+      ]
+    },
+    "eng:steward": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "schema:name"
+        ],
+        "properties": {
+          "schema:name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "eng:originSummary": {
+      "type": "object",
+      "required": [
+        "eng:class",
+        "eng:origins"
+      ],
+      "properties": {
+        "eng:class": {
+          "enum": [
+            "single",
+            "multiple",
+            "incomplete",
+            "unknown",
+            "not-applicable"
+          ]
+        },
+        "eng:origins": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "simulation",
+              "experiment",
+              "field-monitoring",
+              "hybrid",
+              "synthetic"
+            ]
+          }
+        }
+      }
+    },
+    "eng:dataOrigin": {
+      "enum": [
+        "simulation",
+        "experiment",
+        "field-monitoring",
+        "hybrid",
+        "synthetic"
+      ]
+    },
+    "eng:trainingEnvelope": {
+      "type": "object",
+      "required": [
+        "eng:basis",
+        "eng:status",
+        "eng:parameters"
+      ],
+      "properties": {
+        "eng:status": {
+          "enum": [
+            "complete",
+            "partial",
+            "unknown",
+            "complete-with-unknown-parameters"
+          ]
+        },
+        "eng:parameters": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "eng:status"
+            ],
+            "properties": {
+              "eng:status": {
+                "enum": [
+                  "complete",
+                  "partial",
+                  "unknown",
+                  "incompatible"
+                ]
+              },
+              "eng:min": {
+                "type": "number"
+              },
+              "eng:max": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      }
+    },
+    "eng:applicabilityDomain": {
+      "type": "object",
+      "required": [
+        "eng:band",
+        "eng:requirement",
+        "eng:evidence"
+      ],
+      "properties": {
+        "eng:evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1172 @@
+{
+  "auditDate": "2026-10-09",
+  "files": [
+    {
+      "file": "audit/sources/baseline_BLA.m",
+      "url": "https://raw.githubusercontent.com/MDCHAMP/nonlinear_baselines/main/BLA_Baselines.m",
+      "resolved_url": "https://raw.githubusercontent.com/MDCHAMP/nonlinear_baselines/main/BLA_Baselines.m",
+      "bytes": 18682,
+      "sha256": "ffd46f84bb8ca0febcec878eee93f150c6149c330faa84c0b2308e88a17ccf4a",
+      "retrieved_utc": "2026-10-09T17:22:40.356655+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/baseline_models.py",
+      "url": "https://raw.githubusercontent.com/MDCHAMP/nonlinear_baselines/main/models.py",
+      "resolved_url": "https://raw.githubusercontent.com/MDCHAMP/nonlinear_baselines/main/models.py",
+      "bytes": 6568,
+      "sha256": "7cf5200f09eadfed249ae4d57b02f02103c76c18827756840bd8f94283baf2fd",
+      "retrieved_utc": "2026-10-09T17:22:43.836625+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/baseline_readme.md",
+      "url": "https://raw.githubusercontent.com/MDCHAMP/nonlinear_baselines/main/README.md",
+      "resolved_url": "https://raw.githubusercontent.com/MDCHAMP/nonlinear_baselines/main/README.md",
+      "bytes": 645,
+      "sha256": "9108228edcaa683415a7e2139874abdb8007d40ea8e2d16e701f6a084aa6fe60",
+      "retrieved_utc": "2026-10-09T17:22:43.991331+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/baseline_requirements.txt",
+      "url": "https://raw.githubusercontent.com/MDCHAMP/nonlinear_baselines/main/requirements.txt",
+      "resolved_url": "https://raw.githubusercontent.com/MDCHAMP/nonlinear_baselines/main/requirements.txt",
+      "bytes": 139,
+      "sha256": "bca3291ffd0f96b26152d95e8377c4230d1e9bbe8721cc127c1cdb801e51a386",
+      "retrieved_utc": "2026-10-09T17:22:43.836874+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/baseline_tree.json",
+      "url": "https://api.github.com/repos/MDCHAMP/nonlinear_baselines/git/trees/main?recursive=1",
+      "resolved_url": "https://api.github.com/repos/MDCHAMP/nonlinear_baselines/git/trees/main?recursive=1",
+      "bytes": 20214,
+      "sha256": "b8975d44028780f5556ceb25106f548ea06f4689c23f180c69a38ab540ca494e",
+      "retrieved_utc": "2026-10-09T17:22:40.147202+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/americocunhajr/BistableX/a6fa3f2a53e3bbc1b38dec8dd9dc0ba47154b353/DataExperimental/DataOrganization.txt",
+      "file": "audit/sources/bistablex_DataOrganization.txt",
+      "bytes": 2065,
+      "sha256": "69f7e390a7a11efc8579a32e7873ee88c5364ad5c985a096976f6ad41eb88422",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/americocunhajr/BistableX/a6fa3f2a53e3bbc1b38dec8dd9dc0ba47154b353/DataExperimental/base_rotation_phi=0/single_freq/freq_6.3Hz/mag_vr=0_vl=0/amplitude_100mV.csv",
+      "file": "audit/sources/bistablex_amplitude_100mV.csv",
+      "bytes": 196539,
+      "sha256": "186c82b834b8effda6691cb6fb0ad11aa1914353a6d204d3615871fbd19895f3",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/americocunhajr/BistableX/a6fa3f2a53e3bbc1b38dec8dd9dc0ba47154b353/DataExperimental/base_rotation_phi=0/single_freq/freq_6.3Hz/mag_vr=0_vl=0/amplitude_100mV.mat",
+      "file": "audit/sources/bistablex_amplitude_100mV.mat",
+      "bytes": 505688,
+      "sha256": "64f1775d164815c332dab1b3e6638bcf0746b6793066bb74043dad13508fdfb2",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "file": "audit/sources/bistablex_badge.svg",
+      "url": "https://zenodo.org/badge/latestdoi/958807816",
+      "resolved_url": "https://zenodo.org/records/15174157",
+      "bytes": 87392,
+      "sha256": "267755bb23a4de41179aaf93f3dc37a0326ccd1ac7abb1ad86a2abf9fb35c5ff",
+      "retrieved_utc": "2026-10-09T17:24:25.118380+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/bistablex_crossref.json",
+      "url": "https://api.crossref.org/works/10.1007/s11071-025-11893-8",
+      "resolved_url": "https://api.crossref.org/works/10.1007/s11071-025-11893-8",
+      "bytes": 32585,
+      "sha256": "6f0d6c1428df2f4f0f2195c2c8178df66152b64b718d1b368e314aaca088ce06",
+      "retrieved_utc": "2026-10-09T17:21:02.673513+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/bistablex_datacite.json",
+      "url": "https://api.datacite.org/dois?query=BistableX&page%5Bsize%5D=10",
+      "resolved_url": "https://api.datacite.org/dois?query=BistableX&page%5Bsize%5D=10",
+      "bytes": 7489,
+      "sha256": "9002002d6c5b71461bc0e410d124fdae43eeb7f107d7d38c461ab6e27059544a",
+      "retrieved_utc": "2026-10-09T17:23:48.802798+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/bistablex_license.txt",
+      "url": "https://raw.githubusercontent.com/americocunhajr/BistableX/main/LICENSE",
+      "resolved_url": "https://raw.githubusercontent.com/americocunhajr/BistableX/main/LICENSE",
+      "bytes": 19126,
+      "sha256": "f7f28b8c7a1af76b9874ca6d040e8b1eb6768fd1043106c9d315090ea96754e7",
+      "retrieved_utc": "2026-10-09T17:20:54.347053+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/americocunhajr/BistableX/a6fa3f2a53e3bbc1b38dec8dd9dc0ba47154b353/DataExperimental/main_FRF_plot.m",
+      "file": "audit/sources/bistablex_main_FRF_plot.m",
+      "bytes": 4386,
+      "sha256": "c36fdab8e2316ba977b845d13ff8fd7e72c680b43f929a94b137fe316b5c5f2a",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/americocunhajr/BistableX/a6fa3f2a53e3bbc1b38dec8dd9dc0ba47154b353/DataExperimental/main_POWER_plot_phi0.m",
+      "file": "audit/sources/bistablex_main_POWER_plot_phi0.m",
+      "bytes": 16629,
+      "sha256": "32a96debc094844462c279fba44a3dcc8f7c7022162c12a0908092e4ab9dfe46",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/americocunhajr/BistableX/a6fa3f2a53e3bbc1b38dec8dd9dc0ba47154b353/DataExperimental/poincare_analysis/chaos_symmetric/main_results_fixed_freq.m",
+      "file": "audit/sources/bistablex_main_results_fixed_freq.m",
+      "bytes": 1783,
+      "sha256": "9697f9e0392b6bc6d877ed6a4b7c1e644486bfdc6ac503b0a557e73630cb1cef",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://link.springer.com/content/pdf/10.1007/s11071-025-11893-8.pdf",
+      "file": "audit/sources/bistablex_paper.html",
+      "bytes": 422362,
+      "sha256": "3ff04be177ee3ca7c1b14e18a77b06820b6d4864522611f08d65ab520c1e1baa",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "file": "audit/sources/bistablex_paper.txt",
+      "bytes": 25749,
+      "sha256": "68fc6e72f90fe14a3a206160f42e25f9bfc0ddfbeb05ad5065f5e36e3c310127",
+      "kind": "derived-html-text",
+      "derivedFrom": "audit/sources/bistablex_paper.html",
+      "method": "HTML text extraction; subscription preview only"
+    },
+    {
+      "file": "audit/sources/bistablex_readme.md",
+      "url": "https://raw.githubusercontent.com/americocunhajr/BistableX/main/README.md",
+      "resolved_url": "https://raw.githubusercontent.com/americocunhajr/BistableX/main/README.md",
+      "bytes": 5044,
+      "sha256": "041ce026867a316608adc710047de34a1f5cac5619c37b13f9fea324f86edf22",
+      "retrieved_utc": "2026-10-09T17:20:54.269667+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "url": "https://api.github.com/repos/americocunhajr/BistableX/git/trees/5f11d9ddb84d2995ebbf1b473af849ded09bf115?recursive=1",
+      "file": "audit/sources/bistablex_release_tree.json",
+      "bytes": 336134,
+      "sha256": "7bbeae0920a63af97df2e858c03c59298333084e1ba2d479eabdcaa3d7bb15d4",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "file": "audit/sources/bistablex_release_trial_membership.json",
+      "bytes": 426,
+      "sha256": "9de0ef5c0d0962c9b0887f2b249519106dd188dca7535ffa6f6dc730b88fd0c9",
+      "kind": "computed-report",
+      "derivedFrom": [
+        "audit/sources/bistablex_release_tree.json",
+        "audit/sources/bistablex_tree.json"
+      ],
+      "method": "compare actual Git blob identifiers by trial path"
+    },
+    {
+      "file": "audit/sources/bistablex_releases.json",
+      "url": "https://api.github.com/repos/americocunhajr/BistableX/releases",
+      "resolved_url": "https://api.github.com/repos/americocunhajr/BistableX/releases",
+      "bytes": 1942,
+      "sha256": "81f356109f1c750dedb2b4a018e26b9aa24a2a0f6cac9b21acc4e1b7a8a10c06",
+      "retrieved_utc": "2026-10-09T17:20:56.367159+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/bistablex_repo.json",
+      "url": "https://api.github.com/repos/americocunhajr/BistableX",
+      "resolved_url": "https://api.github.com/repos/americocunhajr/BistableX",
+      "bytes": 6029,
+      "sha256": "404ff63228908740c5c6b7acea0a977970952fbd8b8e13e3bc2fc8e710497f08",
+      "retrieved_utc": "2026-10-09T17:20:56.327640+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/bistablex_setup.pdf",
+      "url": "https://raw.githubusercontent.com/americocunhajr/BistableX/main/BistableX_ExperimentalSetup.pdf",
+      "resolved_url": "https://raw.githubusercontent.com/americocunhajr/BistableX/main/BistableX_ExperimentalSetup.pdf",
+      "bytes": 1670031,
+      "sha256": "4c448ffbcdadd75107bb628e5f5021c5c6070d3f3176d3588fd1561ac49f9a57",
+      "retrieved_utc": "2026-10-09T17:20:54.529126+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/bistablex_setup.txt",
+      "bytes": 4706,
+      "sha256": "5bf99b729474a3e9f2b38d8ee4bb21caa28e2c90f9bc10bdf97a4a311cf75191",
+      "kind": "derived-pdf-text",
+      "derivedFrom": "audit/sources/bistablex_setup.pdf",
+      "method": "pdftotext -layout"
+    },
+    {
+      "url": "https://api.github.com/repos/americocunhajr/BistableX/git/ref/tags/v1.0.0",
+      "file": "audit/sources/bistablex_tag.json",
+      "bytes": 349,
+      "sha256": "dbed399bec27c3cebf3b970876e50d4f46c2f281fbc03f9eebb1925570c7f9c7",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.github.com/repos/americocunhajr/BistableX/tags",
+      "file": "audit/sources/bistablex_tags.json",
+      "bytes": 429,
+      "sha256": "c2b72159ff0972f1756d2460dcda0245ef69b8e1484f3f1a7abea03e8b06f635",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "file": "audit/sources/bistablex_tree.json",
+      "url": "https://api.github.com/repos/americocunhajr/BistableX/git/trees/main?recursive=1",
+      "resolved_url": "https://api.github.com/repos/americocunhajr/BistableX/git/trees/main?recursive=1",
+      "bytes": 336134,
+      "sha256": "1d5f28dccbe8d5d524b7f7bb16747275e0e79b473a66a4c3a8178556fe7a336b",
+      "retrieved_utc": "2026-10-09T17:20:56.953115+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "url": "https://zenodo.org/records/15174157",
+      "file": "audit/sources/bistablex_zenodo.html",
+      "bytes": 87392,
+      "sha256": "267755bb23a4de41179aaf93f3dc37a0326ccd1ac7abb1ad86a2abf9fb35c5ff",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://zenodo.org/api/records/15174157",
+      "file": "audit/sources/bistablex_zenodo.json",
+      "bytes": 4540,
+      "sha256": "5754e4b9fbcd148d2684c19daf681ed47109f4752ded69b24195a83e2a1fcdf4",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "file": "audit/sources/cc_legalcode.html",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.en",
+      "resolved_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.en",
+      "bytes": 49896,
+      "sha256": "e4acba200a8b8139aebcffffca4a7fcc41b357d7a5acbe9e639b6e960cbb97cb",
+      "retrieved_utc": "2026-10-09T17:20:59.129914+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1017/dce.2021.10",
+      "file": "audit/sources/citation_Akroyd2021.json",
+      "bytes": 27240,
+      "sha256": "18cc4c252105508822b48fa0e7ad61002e544b4aacb52df3af6971ba7e25d3f8",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41597-021-00974-z",
+      "file": "audit/sources/citation_Andersen2021.json",
+      "bytes": 41129,
+      "sha256": "144e7c309b76209e8d5d2b15b8d175bde5455da32d16f9b78c5fa19b78b93c0d",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41597-022-01710-x",
+      "file": "audit/sources/citation_Barker2022.json",
+      "bytes": 12379,
+      "sha256": "bb0d6d58296d2772e85812bd45a9b9ddba192f7f8b2a8f458f5f55d874a6ef0b",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1016/j.cma.2017.03.037",
+      "file": "audit/sources/citation_Bessa2017.json",
+      "bytes": 45543,
+      "sha256": "8f0dd66141ef26b8398f1c5715ce1c48b36b620c332d0fd202d1f60dd955089e",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.15174157",
+      "file": "audit/sources/citation_BistableXRepo.json",
+      "bytes": 10505,
+      "sha256": "bc0ebbe38c5140504cd1c5cea2609393e69beb253a682411791b0ae32f7b03b2",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1146/annurev-fluid-010719-060214",
+      "file": "audit/sources/citation_Brunton2020.json",
+      "bytes": 20024,
+      "sha256": "aee58c665f92ad4993893b9092bd4aacd4c3c741b9ea787105fd5da6cd78425e",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1088/1742-6596/2909/1/012034",
+      "file": "audit/sources/citation_Cicirello2024.json",
+      "bytes": 9257,
+      "sha256": "12bcc0ec9cfa503b74f8199968cd43e212e97818fe99ed34f7a27c9040865860",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1002/aenm.202102702",
+      "file": "audit/sources/citation_Clark2022.json",
+      "bytes": 21755,
+      "sha256": "e26ea22f63ee5ac22c386cfd9d19a1b5191c60b489ffe5417dcfbff42f4cf878",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3289/HMC_publ_03",
+      "file": "audit/sources/citation_Curdt2023.json",
+      "bytes": 2353,
+      "sha256": "58fc98bf83744cf1133d0a52e87caae42619be1a6ab99f229b66306462547310",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.14454/qdd3-ps68",
+      "file": "audit/sources/citation_DataCite2026.json",
+      "bytes": 27447,
+      "sha256": "b2ac55e85b4d02d57fcccb8c51140abcca0c691ce2c06a3499e4de8d9579206f",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3390/publications8020021",
+      "file": "audit/sources/citation_DeSmedt2020.json",
+      "bytes": 12112,
+      "sha256": "dd45a054befe837f2c0c11d35b7dd047eeb0d96d218b6340948e70528d81336d",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1017/dce.2020.3",
+      "file": "audit/sources/citation_Dodds2020.json",
+      "bytes": 15380,
+      "sha256": "dbe29367eb8cde95cd96a3747fee419ee92660da96039a57d74e08cfd4b9737c",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1088/2515-7639/ab13bb",
+      "file": "audit/sources/citation_Draxl2019.json",
+      "bytes": 12109,
+      "sha256": "ffbc58d7173994e217beb0ccddceb6828ce3f27db91f08db1b21d9a5282cf308",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1146/annurev-fluid-010518-040547",
+      "file": "audit/sources/citation_Duraisamy2019.json",
+      "bytes": 11301,
+      "sha256": "dddb42118dd4e9a18cb5872f7d387d7ec82b137f1f92283b57136959b9179e10",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1016/j.cma.2021.113852",
+      "file": "audit/sources/citation_Flaschel2021.json",
+      "bytes": 20715,
+      "sha256": "2cac5665dea86b93f06eff4136485b90ed7d851ffe9df95e367587149951eb50",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3458723",
+      "file": "audit/sources/citation_Gebru2021.json",
+      "bytes": 10785,
+      "sha256": "5deef064cfbe1121d99947bb2cfe8e516bf5c58eb1c7dceebb515e78db233a14",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1080/14685248.2015.1088656",
+      "file": "audit/sources/citation_Graham2016.json",
+      "bytes": 10391,
+      "sha256": "c50947a4e8f101f0aeadc65fdd656203723492f7d0c74bf785f3f8ab5587964b",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41597-025-04786-3",
+      "file": "audit/sources/citation_Gustafsson2025.json",
+      "bytes": 32101,
+      "sha256": "e46eec6a0ced98d7e575008e82d22268ccc98a5febabf3ff42a8997b5c44316d",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1017/dce.2024.33",
+      "file": "audit/sources/citation_HaywoodAlexander2024.json",
+      "bytes": 25573,
+      "sha256": "13a402dfff2718d1234a7ada7b62969935256b0847f99b1a8a7f46ed62e15465",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1021/acs.jced.9b00739",
+      "file": "audit/sources/citation_Horsch2020Semantic.json",
+      "bytes": 22620,
+      "sha256": "3fefc8c67b48d33adeeaf70de310fb7409f38230da24beff7d1eae62a6dc03a6",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41597-023-02298-6",
+      "file": "audit/sources/citation_Huerta2023.json",
+      "bytes": 31436,
+      "sha256": "a2782834a04f483e864e1d4f0f43cc419c656e4aa75d67ee77ecf0890dbe437d",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1063/1.4812323",
+      "file": "audit/sources/citation_Jain2013.json",
+      "bytes": 16530,
+      "sha256": "f163de7536689053a03b14a9158b69962106770dac4677cbed3a85266b2013cf",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s43588-021-00069-0",
+      "file": "audit/sources/citation_Kapteyn2021.json",
+      "bytes": 14438,
+      "sha256": "ae4d3c7d79425789449a3eb59e189753a2abc6708e0e902e089c5bc01e8726b4",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1063/5.0014267",
+      "file": "audit/sources/citation_Karls2020.json",
+      "bytes": 12928,
+      "sha256": "0cd3c450bb97ebf5ab275251ed21231ccd6f6d65207b5281f9f2d221126a0541",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s42254-021-00314-5",
+      "file": "audit/sources/citation_Karniadakis2021.json",
+      "bytes": 66787,
+      "sha256": "ad24f585d9ace8722fa1dc25a9fa7cc65d4374dfa944155f77954d22df06c92d",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1016/j.cma.2016.02.001",
+      "file": "audit/sources/citation_Kirchdoerfer2016.json",
+      "bytes": 6795,
+      "sha256": "8a5218705c0ee0e743c36a042063427f39e6a8188bef0ccb1a7ac1dc5f25e49f",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1017/dce.2025.15",
+      "file": "audit/sources/citation_Koumoutsakos2025.json",
+      "bytes": 18565,
+      "sha256": "40c6c25d1548af15c527bec9371802e70327a7b113a31187a19f3d20fd93ea84",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1371/journal.pone.0309210",
+      "file": "audit/sources/citation_Leo2024.json",
+      "bytes": 40931,
+      "sha256": "1ae866964f409bc484b56ce7e8f6e9dced058f74912eb237f45b0695bb5ec6e9",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1080/14685240802376389",
+      "file": "audit/sources/citation_Li2008.json",
+      "bytes": 6870,
+      "sha256": "ae9be528ab1ef35a5dab304e53fc9dc523079dde9a6e47cba42608873cb2d216",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s42256-021-00302-5",
+      "file": "audit/sources/citation_Lu2021DeepONet.json",
+      "bytes": 20055,
+      "sha256": "bf9437181e4f001a0a132131a02a9a5e99f8ff4a45b19fb5643d2ad1e71fc755",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.13127/ESM",
+      "file": "audit/sources/citation_Luzi2016ESM.json",
+      "bytes": 36423,
+      "sha256": "bec44a00cf7a7b71456ea9b52f51a09bfda54b3839998e3599b0a0b5b5703799",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.17226/26894",
+      "file": "audit/sources/citation_NASEM2024.json",
+      "bytes": 2841,
+      "sha256": "eab0331cba67b2c491b10927485f8704917aa72dee522347a0258c26331d9524",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1177/1045389X12444488",
+      "file": "audit/sources/citation_Neri2012.json",
+      "bytes": 5959,
+      "sha256": "2615486d9585dec5fa453f7f4c2bf91f6f88badd0b83fb535cb2fd3bdbed4870",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1007/s11071-025-11893-8",
+      "file": "audit/sources/citation_Norenberg2026.json",
+      "bytes": 32585,
+      "sha256": "6f0d6c1428df2f4f0f2195c2c8178df66152b64b718d1b368e314aaca088ce06",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/1362622.1362654",
+      "file": "audit/sources/citation_Perlman2007.json",
+      "bytes": 10945,
+      "sha256": "67a5f45ff2252c931e2b976ad9dca1f6ee0333e7ee85081aac5eb9c21c827c5b",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1017/dce.2022.18",
+      "file": "audit/sources/citation_Pinto2022.json",
+      "bytes": 11384,
+      "sha256": "e73d50c2486432be2732d1e33fea1bf5d55633319bc1e5c613250680fe84cbde",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.25504/FAIRsharing.d3pqw7",
+      "file": "audit/sources/citation_QUDT2026.json",
+      "bytes": 8654,
+      "sha256": "46dbc595061a75f2d69609d4dfd3c1b5c16f25a08d5ef9bfdd64d4ae4d490739",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41597-022-01712-9",
+      "file": "audit/sources/citation_Ravi2022.json",
+      "bytes": 20191,
+      "sha256": "10f911b3b5fd5117158cd2b8f98e5a93753552d5cce5f6c40aa82456a9271814",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1017/dce.2026.10067",
+      "file": "audit/sources/citation_Schoukens2026.json",
+      "bytes": 19694,
+      "sha256": "7d16fdc5ec00c25980f243677f93962cc63bfcc8a5c6af0752d4e8b9c961f627",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3897/rio.8.e93929",
+      "file": "audit/sources/citation_Schweikert2022.json",
+      "bytes": 10602,
+      "sha256": "7a823e79cf29fbad8491779a5ebb54f0ac1998b7f6fb024d418f9f6dba865fc0",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1093/jcde/qwad072",
+      "file": "audit/sources/citation_Shin2023.json",
+      "bytes": 56413,
+      "sha256": "747b1e337ecf9d317b777c634f8f471965ee9a92a5b7e99e4aa0948bde7a9bb2",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.7717/peerj-cs.86",
+      "file": "audit/sources/citation_Smith2016.json",
+      "bytes": 15425,
+      "sha256": "87f671f3656ada878ed4897f24e579647e94c56a9ce583548607f00df23d0023",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3233/DS-210053",
+      "file": "audit/sources/citation_SoilandReyes2022.json",
+      "bytes": 25017,
+      "sha256": "81aeda9a7920d6ab7a31b2fecc3cc89e2b492cd637f2781352f4a8adc67ebd59",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1515/rnam-2019-0018",
+      "file": "audit/sources/citation_Sosnovik2019.json",
+      "bytes": 12822,
+      "sha256": "d63a96b61ea4d647f1ab3b2391befb951d0b139a72743c55d247db9d21ff6719",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.15497/RDA00031",
+      "file": "audit/sources/citation_Weigel2018.json",
+      "bytes": 12656,
+      "sha256": "672d205d6bc13f3a2c66052a60625631fc975f754358f87f5c9db64681fbe41b",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/sdata.2016.18",
+      "file": "audit/sources/citation_Wilkinson2016.json",
+      "bytes": 25378,
+      "sha256": "90e0c00912c58f02d0a1efcdbba84e8a03b419907c735799a2317668c66f2876",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41597-025-04451-9",
+      "file": "audit/sources/citation_Wilkinson2025.json",
+      "bytes": 21883,
+      "sha256": "07c7e86bffccb325c97017668d5a6665768e8cd178e9106c5a666bbdd3ce75a0",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1063/5.0217320",
+      "file": "audit/sources/citation_Yang2024.json",
+      "bytes": 20598,
+      "sha256": "c02037287218c9366313dd7f23ec9a7d1659d18d5cad438d735082bf0704b413",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://esm-db.eu/esmws/credits/1/",
+      "file": "audit/sources/esm_credits.html",
+      "bytes": 1320,
+      "sha256": "65a06367e1d0e489caf80e6ca1bf5bb779091fbffb83fe2405a5df824d82fb09",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1080/14685248.2015.1088656",
+      "file": "audit/sources/graham_crossref.json",
+      "bytes": 10391,
+      "sha256": "c50947a4e8f101f0aeadc65fdd656203723492f7d0c74bf785f3f8ab5587964b",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "file": "audit/sources/jhtdb_channel.html",
+      "url": "https://turbulence.pha.jhu.edu/Channel_Flow.aspx",
+      "resolved_url": "https://turbulence.pha.jhu.edu/Channel_Flow.aspx",
+      "bytes": 12759,
+      "sha256": "cae1ffba0fa5a4f90619835ecca271bc7c6c601c6830395d1c6db96065529600",
+      "retrieved_utc": "2026-10-09T17:20:51.246060+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/jhtdb_high_re.html",
+      "url": "https://turbulence.pha.jhu.edu/Channel_Flow_5200.aspx",
+      "status": "unavailable",
+      "error": "HTTP Error 404: Not Found",
+      "bytes": 11496,
+      "sha256": "43f03ab044885e8f5acb6d2db4f215be8aa402e92d73cb1e57c5fc9f49cb99f8",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "file": "audit/sources/jhtdb_high_readme.pdf",
+      "url": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL5200.pdf",
+      "resolved_url": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL5200.pdf",
+      "bytes": 872736,
+      "sha256": "cf5490289dd8f72e9334c30b267d7a7f7e53783609972d79c363885d946a1b2c",
+      "retrieved_utc": "2026-10-09T17:23:45.837007+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/jhtdb_high_readme.txt",
+      "bytes": 11204,
+      "sha256": "6c8366948542162c1a0ec5b51a829c98e0d5f850f3a2365477ba5445b7c2ae1b",
+      "kind": "derived-pdf-text",
+      "derivedFrom": "audit/sources/jhtdb_high_readme.pdf",
+      "method": "pdftotext -layout"
+    },
+    {
+      "file": "audit/sources/jhtdb_re_tau.txt",
+      "url": "https://turbulence.pha.jhu.edu/docs/channel/re-tau.txt",
+      "resolved_url": "https://turbulence.pha.jhu.edu/docs/channel/re-tau.txt",
+      "bytes": 26462,
+      "sha256": "caf9b78f7cfcfb84cde95328cbf1e8964b062aa24ab4884b6c2c35bbf3a27045",
+      "retrieved_utc": "2026-10-09T17:20:51.296736+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/jhtdb_readme.pdf",
+      "url": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL.pdf",
+      "resolved_url": "https://turbulence.pha.jhu.edu/docs/README-CHANNEL.pdf",
+      "bytes": 1335948,
+      "sha256": "f618277f50c8ca4dc0992b030a898bf7b4b148fe96164936694d09a44bd1dfe3",
+      "retrieved_utc": "2026-10-09T17:20:51.482068+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/jhtdb_readme.txt",
+      "bytes": 9712,
+      "sha256": "310a673b8e2b3f4ecba7877063389fc39b62f5bfae2e195ade884db8cb91ee17",
+      "kind": "derived-pdf-text",
+      "derivedFrom": "audit/sources/jhtdb_readme.pdf",
+      "method": "pdftotext -layout"
+    },
+    {
+      "file": "audit/sources/jhtdb_terms.html",
+      "url": "https://turbulence.pha.jhu.edu/citing.aspx",
+      "resolved_url": "https://turbulence.pha.jhu.edu/citing.aspx",
+      "bytes": 16185,
+      "sha256": "0443fd61103a5023affa1d7b5c7c4c0aa583a523fa806c87d39bfa9a2d55a072",
+      "retrieved_utc": "2026-10-09T17:20:51.252819+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "url": "https://www.pcb.com/products?m=352a24",
+      "file": "audit/sources/pcb_352a24.html",
+      "bytes": 192396,
+      "sha256": "457db2affa70a0536a0710d7bef785f9cdf3d5172e37fbf3a134080289a95516",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://realvibrations.nipslab.org/",
+      "file": "audit/sources/rv_home.html",
+      "bytes": 5282,
+      "sha256": "ad0502c12e5c91266ba7518bd42fb571c3010deaf36db30931afb59a03a670f5",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://realvibrations.nipslab.org/policy/",
+      "file": "audit/sources/rv_policy.html",
+      "bytes": 3064,
+      "sha256": "1b0a04aa4279961c7688910f13f2f7217b2970cc4dbd93b902dab679be917139",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1515/rnam-2019-0018",
+      "file": "audit/sources/top_crossref.json",
+      "bytes": 12822,
+      "sha256": "d63a96b61ea4d647f1ab3b2391befb951d0b139a72743c55d247db9d21ff6719",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "file": "audit/sources/top_generate_data.py",
+      "url": "https://raw.githubusercontent.com/ISosnovik/top/master/code/generate_data.py",
+      "resolved_url": "https://raw.githubusercontent.com/ISosnovik/top/master/code/generate_data.py",
+      "bytes": 1430,
+      "sha256": "94ecad6fcdc6f224b498f0bc5d41d0626b258999cce7166c897a108f01b9fa8b",
+      "retrieved_utc": "2026-10-09T17:20:49.873211+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/top_readme.md",
+      "url": "https://raw.githubusercontent.com/ISosnovik/top/master/README.md",
+      "resolved_url": "https://raw.githubusercontent.com/ISosnovik/top/master/README.md",
+      "bytes": 2525,
+      "sha256": "1a56befe74f16e950bb268f686ddf435e5e702fa090b6a8a533a772f076afd69",
+      "retrieved_utc": "2026-10-09T17:20:49.768767+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/top_repo.json",
+      "url": "https://api.github.com/repos/ISosnovik/top",
+      "resolved_url": "https://api.github.com/repos/ISosnovik/top",
+      "bytes": 4979,
+      "sha256": "c487936c7fec11deb4a7aa9749840e02d17f3148f5a279c6af3d17675fa81d77",
+      "retrieved_utc": "2026-10-09T17:20:47.312476+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/top_sampler.py",
+      "url": "https://raw.githubusercontent.com/ISosnovik/top/master/code/sampler.py",
+      "resolved_url": "https://raw.githubusercontent.com/ISosnovik/top/master/code/sampler.py",
+      "bytes": 1409,
+      "sha256": "aca9ce94955314143767ea6f9bbd34746cf1cf52be6745137f3c9983c95eec07",
+      "retrieved_utc": "2026-10-09T17:20:51.145121+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/top_tree.json",
+      "url": "https://api.github.com/repos/ISosnovik/top/git/trees/master?recursive=1",
+      "resolved_url": "https://api.github.com/repos/ISosnovik/top/git/trees/master?recursive=1",
+      "bytes": 2111,
+      "sha256": "6eb4ce608815e87cf98e6cb1587e551f28e682d009a0432e4114bd74661ad16a",
+      "retrieved_utc": "2026-10-09T17:20:47.284132+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/williamhunter/topy/3c461c4b65c0f5f0c5476a4711a26a7e1ff64e58/README.md",
+      "file": "audit/sources/topy_README.md",
+      "bytes": 4826,
+      "sha256": "6856bd86e54b8ec545f82e05a9531baeabc36a00ebac7ff861457b3950798675",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.github.com/repos/williamhunter/topy",
+      "file": "audit/sources/topy_repo.json",
+      "bytes": 5292,
+      "sha256": "50fa0c3c1b9cf5100a5a10742a03dd0a38c55cd6b6712b70ffd7b3e90205101e",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/williamhunter/topy/3c461c4b65c0f5f0c5476a4711a26a7e1ff64e58/setup.py",
+      "file": "audit/sources/topy_setup.py",
+      "bytes": 771,
+      "sha256": "436c5cc9d9e391c5d51f0eb4b47a460da38ae0306681f373f7899ef126b6cd0b",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/williamhunter/topy/3c461c4b65c0f5f0c5476a4711a26a7e1ff64e58/topy/__init__.py",
+      "file": "audit/sources/topy_topy___init__.py",
+      "bytes": 565,
+      "sha256": "ffb9b5c6a8317cb822279fbe5043311e49531c1e45a9afb6f4764a9e29be17ba",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/williamhunter/topy/3c461c4b65c0f5f0c5476a4711a26a7e1ff64e58/topy/topology.py",
+      "file": "audit/sources/topy_topy_topology.py",
+      "bytes": 26547,
+      "sha256": "b0d167af705b40cf13e9322ffd63ad9d85db8b06e8ad99af9dd3d9915efbdc36",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://api.github.com/repos/williamhunter/topy/git/trees/master?recursive=1",
+      "file": "audit/sources/topy_tree.json",
+      "bytes": 20451,
+      "sha256": "45b4d1cbe3756465c0de2381fdcf7ff7b052d904023ca1328345eeba1f2eb7c1",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "file": "audit/sources/wh_benchmarks.py",
+      "url": "https://raw.githubusercontent.com/MaartenSchoukens/nonlinear_benchmarks/master/nonlinear_benchmarks/benchmarks.py",
+      "resolved_url": "https://raw.githubusercontent.com/MaartenSchoukens/nonlinear_benchmarks/master/nonlinear_benchmarks/benchmarks.py",
+      "bytes": 30930,
+      "sha256": "cf6749f3e1c34df5686ee4a1e2ec0909ad5c04fd8efefd64c18674cc2f61ee0b",
+      "retrieved_utc": "2026-10-09T17:22:40.314857+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1017/dce.2026.10067",
+      "file": "audit/sources/wh_crossref.json",
+      "bytes": 19694,
+      "sha256": "7d16fdc5ec00c25980f243677f93962cc63bfcc8a5c6af0752d4e8b9c961f627",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "url": "https://www.ee.kth.se/~hjalmars/ifac_tc11_benchmarks/2009_wienerhammerstein/WienerHammerBenchMark.mat",
+      "file": "audit/sources/wh_data.mat",
+      "bytes": 1707601,
+      "sha256": "096e6128687efb664d146d28fc17db4c5a94f247c4b3a2e451319be1efb25ae2",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "file": "audit/sources/wh_error_metrics.py",
+      "url": "https://raw.githubusercontent.com/MaartenSchoukens/nonlinear_benchmarks/master/nonlinear_benchmarks/error_metrics.py",
+      "resolved_url": "https://raw.githubusercontent.com/MaartenSchoukens/nonlinear_benchmarks/master/nonlinear_benchmarks/error_metrics.py",
+      "bytes": 6903,
+      "sha256": "479caaaf63c1785aa5ff4cdec140abbc6d4e95e68b5ac426755da6e8251348fd",
+      "retrieved_utc": "2026-10-09T17:22:40.304650+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/wh_not_splitted_benchmarks.py",
+      "url": "https://raw.githubusercontent.com/MaartenSchoukens/nonlinear_benchmarks/master/nonlinear_benchmarks/not_splitted_benchmarks.py",
+      "resolved_url": "https://raw.githubusercontent.com/MaartenSchoukens/nonlinear_benchmarks/master/nonlinear_benchmarks/not_splitted_benchmarks.py",
+      "bytes": 6199,
+      "sha256": "51283212b4b9463b4747eb74895d6e63c3010823ab7c859a73c6eba0e6d32c53",
+      "retrieved_utc": "2026-10-09T17:22:40.364436+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/wh_paper.pdf",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/245745/1/benchmarking-for-nonlinear-system-identification-submission-platform-and-baseline-results.pdf",
+      "resolved_url": "https://eprints.whiterose.ac.uk/id/eprint/245745/1/benchmarking-for-nonlinear-system-identification-submission-platform-and-baseline-results.pdf",
+      "bytes": 1285376,
+      "sha256": "fd5628599e3da65ce9fd9f846e3dc003a9e1752e3b960a0d022cf0755496e522",
+      "retrieved_utc": "2026-10-09T17:22:42.420416+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/wh_paper.txt",
+      "bytes": 93055,
+      "sha256": "a3d1c1af1bd55b5e4c5fd7a8806b82c46f359c7382482a04a213326268ed2eda",
+      "kind": "derived-pdf-text",
+      "derivedFrom": "audit/sources/wh_paper.pdf",
+      "method": "pdftotext -layout"
+    },
+    {
+      "file": "audit/sources/wh_readme.md",
+      "url": "https://raw.githubusercontent.com/MaartenSchoukens/nonlinear_benchmarks/main/README.md",
+      "status": "unavailable",
+      "error": "HTTP Error 404: Not Found",
+      "bytes": 11845,
+      "sha256": "73b4736cba773085b022c4646bbda1cbe8641c92b3b0960b669ac3dfbb106b8f",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "file": "audit/sources/wh_repo.json",
+      "url": "https://api.github.com/repos/MaartenSchoukens/nonlinear_benchmarks",
+      "resolved_url": "https://api.github.com/repos/MaartenSchoukens/nonlinear_benchmarks",
+      "bytes": 6093,
+      "sha256": "cddd50955455d7f2e5c2267b9747a1cd974b39430a0f11933af3a552f126ee7f",
+      "retrieved_utc": "2026-10-09T17:20:56.375736+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/wh_submission.py",
+      "url": "https://raw.githubusercontent.com/MaartenSchoukens/nonlinear_benchmarks/master/submission_examples/WienerHammerBenchMark.py",
+      "resolved_url": "https://raw.githubusercontent.com/MaartenSchoukens/nonlinear_benchmarks/master/submission_examples/WienerHammerBenchMark.py",
+      "bytes": 1120,
+      "sha256": "fa1a1ae54bfdd81e559681f9eb4b3e86a8fc566558cef7deeebb76d915a2e4dc",
+      "retrieved_utc": "2026-10-09T17:22:40.301788+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    },
+    {
+      "file": "audit/sources/wh_tree.json",
+      "url": "https://api.github.com/repos/MaartenSchoukens/nonlinear_benchmarks/git/trees/main?recursive=1",
+      "status": "unavailable",
+      "error": "HTTP Error 404: Not Found",
+      "bytes": 9403,
+      "sha256": "7fb296b9ab11f6584fac54572c1929d72c89ed99506821188cb25a3cdc8ea7ac",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact time unavailable; audit date only"
+    },
+    {
+      "file": "audit/sources/wh_utilities.py",
+      "url": "https://raw.githubusercontent.com/MaartenSchoukens/nonlinear_benchmarks/master/nonlinear_benchmarks/utilities.py",
+      "resolved_url": "https://raw.githubusercontent.com/MaartenSchoukens/nonlinear_benchmarks/master/nonlinear_benchmarks/utilities.py",
+      "bytes": 10377,
+      "sha256": "3fba253aa6be5f02642706e8dc13696fdcc82e62ea8c67ca8052460dd050b3ff",
+      "retrieved_utc": "2026-10-09T17:22:40.335037+00:00",
+      "status": "retrieved",
+      "kind": "retrieved-source",
+      "retrieved_date": "2026-10-09",
+      "timestampStatus": "exact retrieval time retained"
+    }
+  ],
+  "accessFailures": [
+    {
+      "file": "jhtdb_high_re.html",
+      "url": "https://turbulence.pha.jhu.edu/Channel_Flow_5200.aspx",
+      "status": "unavailable",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "file": "wh_tree.json",
+      "url": "https://api.github.com/repos/MaartenSchoukens/nonlinear_benchmarks/git/trees/main?recursive=1",
+      "status": "unavailable",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "file": "wh_readme.md",
+      "url": "https://raw.githubusercontent.com/MaartenSchoukens/nonlinear_benchmarks/main/README.md",
+      "status": "unavailable",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "file": "wh_publication.html",
+      "url": "https://www.cambridge.org/core/journals/data-centric-engineering/article/benchmarking-for-nonlinear-system-identification-submission-platform-and-baseline-results/BD06B2C87096B4A700EE173A298A0FEC",
+      "status": "unavailable",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "file": "wh_zenodo.json",
+      "url": "https://zenodo.org/api/records/20819449",
+      "status": "unavailable",
+      "error": "The read operation timed out"
+    }
+  ],
+  "scope": "Retained source bytes and declared derivatives; checksum is computed here, not invented. Full Zenodo archive verification is a separate online receipt; no archive bytes retained."
+}

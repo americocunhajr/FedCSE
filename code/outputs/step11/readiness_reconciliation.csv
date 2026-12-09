@@ -1,0 +1,121 @@
+Column,Row,Status,Record
+JHTDB,Data origin,S,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,System,S,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Domain of definition,S,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Discretization or sampling,S,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Forcing,S,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Quantities,S,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Fidelity and uncertainty,P,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Regime and parameter domain,S,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Volume and format,P,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Intended tasks,S,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Identity,P,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Version,P,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Terms stated,S,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Training permitted,C,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Redistribution permitted,C,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Domain extension,P,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Relations,A,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Fixity,P,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Run identity,P,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+JHTDB,Reproducibility,A,https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow
+TOP,Data origin,S,https://github.com/ISosnovik/top
+TOP,System,S,https://github.com/ISosnovik/top
+TOP,Domain of definition,S,https://github.com/ISosnovik/top
+TOP,Discretization or sampling,S,https://github.com/ISosnovik/top
+TOP,Forcing,P,https://github.com/ISosnovik/top
+TOP,Quantities,P,https://github.com/ISosnovik/top
+TOP,Fidelity and uncertainty,P,https://github.com/ISosnovik/top
+TOP,Regime and parameter domain,P,https://github.com/ISosnovik/top
+TOP,Volume and format,S,https://github.com/ISosnovik/top
+TOP,Intended tasks,S,https://github.com/ISosnovik/top
+TOP,Identity,P,https://github.com/ISosnovik/top
+TOP,Version,P,https://github.com/ISosnovik/top
+TOP,Terms stated,A,https://github.com/ISosnovik/top
+TOP,Training permitted,U,https://github.com/ISosnovik/top
+TOP,Redistribution permitted,U,https://github.com/ISosnovik/top
+TOP,Domain extension,P,https://github.com/ISosnovik/top
+TOP,Relations,A,https://github.com/ISosnovik/top
+TOP,Fixity,A,https://github.com/ISosnovik/top
+TOP,Run identity,A,https://github.com/ISosnovik/top
+TOP,Reproducibility,P,https://github.com/ISosnovik/top
+BistableX,Data origin,S,https://doi.org/10.5281/zenodo.15174157
+BistableX,System,S,https://doi.org/10.5281/zenodo.15174157
+BistableX,Domain of definition,P,https://doi.org/10.5281/zenodo.15174157
+BistableX,Discretization or sampling,P,https://doi.org/10.5281/zenodo.15174157
+BistableX,Forcing,P,https://doi.org/10.5281/zenodo.15174157
+BistableX,Quantities,P,https://doi.org/10.5281/zenodo.15174157
+BistableX,Fidelity and uncertainty,P,https://doi.org/10.5281/zenodo.15174157
+BistableX,Regime and parameter domain,P,https://doi.org/10.5281/zenodo.15174157
+BistableX,Volume and format,S,https://doi.org/10.5281/zenodo.15174157
+BistableX,Intended tasks,S,https://doi.org/10.5281/zenodo.15174157
+BistableX,Identity,P,https://doi.org/10.5281/zenodo.15174157
+BistableX,Version,S,https://doi.org/10.5281/zenodo.15174157
+BistableX,Terms stated,S,https://doi.org/10.5281/zenodo.15174157
+BistableX,Training permitted,U,https://doi.org/10.5281/zenodo.15174157
+BistableX,Redistribution permitted,C,https://doi.org/10.5281/zenodo.15174157
+BistableX,Domain extension,P,https://doi.org/10.5281/zenodo.15174157
+BistableX,Relations,A,https://doi.org/10.5281/zenodo.15174157
+BistableX,Fixity,S,https://doi.org/10.5281/zenodo.15174157
+BistableX,Run identity,P,https://doi.org/10.5281/zenodo.15174157
+BistableX,Reproducibility,P,https://doi.org/10.5281/zenodo.15174157
+W–H,Data origin,S,urn:fca:wh:dataset
+W–H,System,S,urn:fca:wh:dataset
+W–H,Domain of definition,S,urn:fca:wh:dataset
+W–H,Discretization or sampling,S,urn:fca:wh:dataset
+W–H,Forcing,S,urn:fca:wh:dataset
+W–H,Quantities,S,urn:fca:wh:dataset
+W–H,Fidelity and uncertainty,P,urn:fca:wh:dataset
+W–H,Regime and parameter domain,P,urn:fca:wh:dataset
+W–H,Volume and format,S,urn:fca:wh:dataset
+W–H,Intended tasks,S,urn:fca:wh:dataset
+W–H,Identity,P,urn:fca:wh:dataset
+W–H,Version,P,urn:fca:wh:dataset
+W–H,Terms stated,A,urn:fca:wh:dataset
+W–H,Training permitted,U,urn:fca:wh:dataset
+W–H,Redistribution permitted,U,urn:fca:wh:dataset
+W–H,Domain extension,P,urn:fca:wh:dataset
+W–H,Relations,S,urn:fca:wh:dataset
+W–H,Fixity,P,urn:fca:wh:dataset
+W–H,Run identity,P,urn:fca:wh:dataset
+W–H,Reproducibility,S,urn:fca:wh:dataset
+ESM,Data origin,S,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,System,S,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Domain of definition,S,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Discretization or sampling,S,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Forcing,S,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Quantities,S,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Fidelity and uncertainty,P,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Regime and parameter domain,S,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Volume and format,S,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Intended tasks,P,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Identity,P,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Version,P,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Terms stated,S,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Training permitted,C,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Redistribution permitted,C,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Domain extension,S,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Relations,A,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Fixity,P,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Run identity,P,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+ESM,Reproducibility,P,urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP
+Real Vibrations,Data origin,S,urn:fca:realvibrations:rv-000145
+Real Vibrations,System,S,urn:fca:realvibrations:rv-000145
+Real Vibrations,Domain of definition,P,urn:fca:realvibrations:rv-000145
+Real Vibrations,Discretization or sampling,S,urn:fca:realvibrations:rv-000145
+Real Vibrations,Forcing,P,urn:fca:realvibrations:rv-000145
+Real Vibrations,Quantities,S,urn:fca:realvibrations:rv-000145
+Real Vibrations,Fidelity and uncertainty,P,urn:fca:realvibrations:rv-000145
+Real Vibrations,Regime and parameter domain,S,urn:fca:realvibrations:rv-000145
+Real Vibrations,Volume and format,S,urn:fca:realvibrations:rv-000145
+Real Vibrations,Intended tasks,P,urn:fca:realvibrations:rv-000145
+Real Vibrations,Identity,P,urn:fca:realvibrations:rv-000145
+Real Vibrations,Version,P,urn:fca:realvibrations:rv-000145
+Real Vibrations,Terms stated,S,urn:fca:realvibrations:rv-000145
+Real Vibrations,Training permitted,U,urn:fca:realvibrations:rv-000145
+Real Vibrations,Redistribution permitted,X,urn:fca:realvibrations:rv-000145
+Real Vibrations,Domain extension,S,urn:fca:realvibrations:rv-000145
+Real Vibrations,Relations,A,urn:fca:realvibrations:rv-000145
+Real Vibrations,Fixity,-,urn:fca:realvibrations:rv-000145
+Real Vibrations,Run identity,P,urn:fca:realvibrations:rv-000145
+Real Vibrations,Reproducibility,P,urn:fca:realvibrations:rv-000145

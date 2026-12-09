@@ -1,0 +1,11 @@
+\begin{table}[!t]
+\TBL{\caption{Primary agreement endpoints of the draft pilot protocol (version 0.5, not registered). At least three independent annotators per asset; census of frames below 100 assets, otherwise stratified random samples of at least 100; bootstrap of complete assets}\label{tab:pilot}}{%
+\scriptsize\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{.04\textwidth}>{\raggedright\arraybackslash}p{.20\textwidth}>{\raggedright\arraybackslash}p{.27\textwidth}>{\raggedright\arraybackslash}X@{}}\toprule
+\TCH{ID} & \TCH{Endpoint} & \TCH{Statistic and criterion} & \TCH{Denominator}\\\midrule
+E1 & Mandatory-field agreement & raw agreement $\ge$ 95\% & (asset, mandatory field) pairs; agreement when all annotators record the same presence status\\
+E2 & Conditional-field activation & Gwet's AC1, lower 95\% bound $\ge$ 0.80 & (asset, conditional field) pairs\\
+E3 & Quantity concordance & proportion concordant after unit normalization $\ge$ 95\% & (asset, quantity) pairs recorded by at least one annotator\\
+E4 & Relation-role disagreement & proportion of disagreeing pairs $\le$ 10\% & (asset, target) pairs for which at least one annotator records a typed relation, after canonicalization\\
+E5 & Query-set agreement & mean pairwise Jaccard similarity of answer sets $\ge$ 0.90 & (query, annotator pair, outcome class) triples with at least one non-empty set\\
+\botrule\end{tabularx}}
+\end{table}

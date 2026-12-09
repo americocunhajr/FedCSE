@@ -1,0 +1,7 @@
+{
+  "official_rmse_mV": 43.33,
+  "raw_prefix_rmse_mV": 43.37,
+  "test_outside_amplitude_samples": 1,
+  "test_samples": 78800,
+  "rounded_percent": 100.0
+}

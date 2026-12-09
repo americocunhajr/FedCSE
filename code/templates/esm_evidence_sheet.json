@@ -1,0 +1,135 @@
+{
+  "_instructions": [
+    "1. Download ONE processed waveform (ASCII) and its credits page from ESM.",
+    "2. Fill record_id, title and source_urls (event page, waveform URL).",
+    "3. Run step02 with --esm-ascii and --files; the header pre-fills macro items.",
+    "4. Review every item: each 'supported' needs an evidence pointer (URL, header key, page).",
+    "5. 'hint' keys are guidance and are ignored by the script."
+  ],
+  "record_id": "urn:fca:esm:waveform:REPLACE_EVENT_NET.STA.LOC.CHA",
+  "repository": "ESM",
+  "title": "ESM strong-motion waveform (replace with event and station)",
+  "asset_type": "dataset",
+  "case": "lightweight",
+  "source_urls": [
+    "https://esm-db.eu",
+    "https://doi.org/10.13127/esm"
+  ],
+  "identity": {
+    "value": null,
+    "status": "not-assessed",
+    "evidence": "",
+    "hint": "Database DOI 10.13127/esm plus the waveform identifier (event, network, station, location, channel). Supported only if the waveform itself resolves."
+  },
+  "version": {
+    "value": null,
+    "status": "not-assessed",
+    "evidence": "",
+    "hint": "ESM database version stated in the header or on the record page."
+  },
+  "rights": {
+    "license": {
+      "value": "",
+      "evidence": "",
+      "hint": "Waveform-specific licence from the ESM credits service / header field DATA_LICENSE.",
+      "status": "not-assessed"
+    },
+    "training_use": {
+      "value": "not-assessed",
+      "evidence": "",
+      "hint": "permitted | permitted-with-conditions | unclear | restricted | unknown. Use the waveform's own licence, not the portal's general terms."
+    },
+    "redistribution": {
+      "value": "not-assessed",
+      "evidence": "",
+      "hint": "same scale as training_use"
+    }
+  },
+  "macro": {
+    "data_origin": {
+      "value": "field-monitoring",
+      "status": "supported",
+      "evidence": "ESM: accelerometric records from monitoring networks (Luzi et al. 2016)",
+      "hint": "Controlled value; cite the page that states how data were obtained."
+    },
+    "system": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "What governing model or physical test setup produced it?"
+    },
+    "domain_of_definition": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Which space, time interval, parameters and dimensionality?"
+    },
+    "discretization_or_sampling": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Which mesh/time step or sampling rate, sensors and locations?"
+    },
+    "forcing": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Which initial/boundary conditions, loads or excitation signal?"
+    },
+    "quantities": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Which variables, quantity kinds and physical units?"
+    },
+    "fidelity_and_uncertainty": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Processing scheme, filter corners, baseline correction; any stated uncertainty."
+    },
+    "regime_or_validity_domain": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Which dimensionless groups or operating ranges apply?"
+    },
+    "volume_and_format": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "How large is it, and how is it represented?"
+    },
+    "intended_tasks": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Cite ESM's stated uses (e.g. ground-motion models, record selection for structural analysis)."
+    }
+  },
+  "domain_extension": {
+    "namespace": "esm",
+    "version": "0.1",
+    "status": "not-assessed",
+    "evidence": "",
+    "fields": {
+      "moment_magnitude": null,
+      "epicentral_distance_km": null,
+      "vs30_m_per_s": null,
+      "site_class_ec8": null,
+      "instrument": null,
+      "filter_low_cut_hz": null,
+      "filter_high_cut_hz": null
+    }
+  },
+  "relations": [],
+  "relations_status": "not-assessed",
+  "evidence": {
+    "kind": "experiment",
+    "run_identity": "not-assessed",
+    "reproducibility": "not-assessed",
+    "note": "",
+    "hint": "run_identity: resolvable | asserted | none; reproducibility (experiment): repeatable | described | none"
+  },
+  "published_checksums": {}
+}

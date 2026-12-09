@@ -1,0 +1,38 @@
+{
+  "records": 29,
+  "structural_semantic_errors": [],
+  "conformance": {
+    "structural": {
+      "fail": 0,
+      "incomplete": 0,
+      "passed": true
+    },
+    "semantic": {
+      "fail": 0,
+      "incomplete": 0,
+      "passed": true
+    },
+    "referential": {
+      "fail": 0,
+      "incomplete": 0,
+      "passed": true
+    },
+    "integrity": {
+      "fail": 0,
+      "incomplete": 0,
+      "passed": true
+    },
+    "scientific": {
+      "fail": 0,
+      "incomplete": 6,
+      "passed": null
+    }
+  },
+  "tests_run": 97,
+  "tests_skipped": 0,
+  "tests_passed": true,
+  "filter_strings_parsed": 32,
+  "wh_graph_check": "rerun",
+  "query_translation_verified": true,
+  "bistablex_state": "audited v1.0.0 release"
+}

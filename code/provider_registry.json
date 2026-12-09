@@ -1,0 +1,123 @@
+{
+  "profileVersion": "0.8.0",
+  "interfaceVersion": "0.6.0",
+  "scope": "local audit, not live provider registration",
+  "records": [
+    {
+      "id": "urn:fca:burgers:dataset:solver-output",
+      "path": "outputs/step05/canonical_records/burgers__dataset__solver-output.jsonld"
+    },
+    {
+      "id": "urn:fca:burgers:dataset:test",
+      "path": "outputs/step05/canonical_records/burgers__dataset__test.jsonld"
+    },
+    {
+      "id": "urn:fca:burgers:dataset:train-a",
+      "path": "outputs/step05/canonical_records/burgers__dataset__train-a.jsonld"
+    },
+    {
+      "id": "urn:fca:burgers:dataset:train-b",
+      "path": "outputs/step05/canonical_records/burgers__dataset__train-b.jsonld"
+    },
+    {
+      "id": "urn:fca:burgers:environment",
+      "path": "outputs/step05/canonical_records/burgers__environment.jsonld"
+    },
+    {
+      "id": "urn:fca:burgers:model:v1",
+      "path": "outputs/step05/canonical_records/burgers__model__v1.jsonld"
+    },
+    {
+      "id": "urn:fca:burgers:model:v2",
+      "path": "outputs/step05/canonical_records/burgers__model__v2.jsonld"
+    },
+    {
+      "id": "urn:fca:burgers:run:simulation",
+      "path": "outputs/step05/canonical_records/burgers__run__simulation.jsonld"
+    },
+    {
+      "id": "urn:fca:burgers:run:training-v1",
+      "path": "outputs/step05/canonical_records/burgers__run__training-v1.jsonld"
+    },
+    {
+      "id": "urn:fca:burgers:run:training-v2",
+      "path": "outputs/step05/canonical_records/burgers__run__training-v2.jsonld"
+    },
+    {
+      "id": "urn:fca:burgers:run:validation-v1",
+      "path": "outputs/step05/canonical_records/burgers__run__validation-v1.jsonld"
+    },
+    {
+      "id": "urn:fca:burgers:run:validation-v2",
+      "path": "outputs/step05/canonical_records/burgers__run__validation-v2.jsonld"
+    },
+    {
+      "id": "urn:fca:burgers:validation-record:v1",
+      "path": "outputs/step05/canonical_records/burgers__validation-record__v1.jsonld"
+    },
+    {
+      "id": "urn:fca:burgers:validation-record:v2",
+      "path": "outputs/step05/canonical_records/burgers__validation-record__v2.jsonld"
+    },
+    {
+      "id": "urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP",
+      "path": "outputs/step05/canonical_records/esm__IT-2012-0008__IT.NVL..HNE__ACC__MP.jsonld"
+    },
+    {
+      "id": "https://doi.org/10.5281/zenodo.15174157",
+      "path": "outputs/step05/canonical_records/https______doi.org__10.5281__zenodo.15174157.jsonld"
+    },
+    {
+      "id": "https://github.com/ISosnovik/top",
+      "path": "outputs/step05/canonical_records/https______github.com__ISosnovik__top.jsonld"
+    },
+    {
+      "id": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+      "path": "outputs/step05/canonical_records/https______turbulence.idies.jhu.edu__datasets__wallBoundedTurbulence__channelFlow.jsonld"
+    },
+    {
+      "id": "https://turbulence.pha.jhu.edu/Channel5200.aspx",
+      "path": "outputs/step05/canonical_records/https______turbulence.pha.jhu.edu__Channel5200.aspx.jsonld"
+    },
+    {
+      "id": "urn:fca:realvibrations:rv-000145",
+      "path": "outputs/step05/canonical_records/realvibrations__rv-000145.jsonld"
+    },
+    {
+      "id": "urn:fca:wh:benchmark-definition",
+      "path": "outputs/step05/canonical_records/wh__benchmark-definition.jsonld"
+    },
+    {
+      "id": "urn:fca:wh:benchmark-result",
+      "path": "outputs/step05/canonical_records/wh__benchmark-result.jsonld"
+    },
+    {
+      "id": "urn:fca:wh:benchmark-result:published",
+      "path": "outputs/step05/canonical_records/wh__benchmark-result__published.jsonld"
+    },
+    {
+      "id": "urn:fca:wh:dataset",
+      "path": "outputs/step05/canonical_records/wh__dataset.jsonld"
+    },
+    {
+      "id": "urn:fca:wh:environment",
+      "path": "outputs/step05/canonical_records/wh__environment.jsonld"
+    },
+    {
+      "id": "urn:fca:wh:run:evaluation",
+      "path": "outputs/step05/canonical_records/wh__run__evaluation.jsonld"
+    },
+    {
+      "id": "urn:fca:wh:run:published-evaluation",
+      "path": "outputs/step05/canonical_records/wh__run__published-evaluation.jsonld"
+    },
+    {
+      "id": "urn:fca:wh:run:training",
+      "path": "outputs/step05/canonical_records/wh__run__training.jsonld"
+    },
+    {
+      "id": "urn:fca:wh:trained-model",
+      "path": "outputs/step05/canonical_records/wh__trained-model.jsonld"
+    }
+  ]
+}

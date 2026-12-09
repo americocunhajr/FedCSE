@@ -1,0 +1,17 @@
+{
+  "@context": {
+    "eng": "https://w3id.org/eng-profile/terms#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:test:bistablex-trial",
+  "@type": "eng:workflow-run",
+  "dcterms:conformsTo": "https://w3id.org/eng-profile/0.7",
+  "eng:profileVersion": "0.6",
+  "eng:title": "v0.6 fixture (protocol-described)",
+  "eng:relations": [],
+  "eng:executionEvidence": "protocol-described"
+}

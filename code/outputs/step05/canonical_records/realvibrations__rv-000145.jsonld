@@ -1,0 +1,391 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:realvibrations:rv-000145",
+  "@type": "eng:dataset",
+  "dcterms:conformsTo": "urn:fca:profile:0.8.0",
+  "eng:profileVersion": "0.8.0",
+  "eng:title": "Ford Focus Diesel: hood, engine idling",
+  "eng:relations": [],
+  "eng:dataOrigin": "field-monitoring",
+  "eng:repository": "Real Vibrations",
+  "eng:sourceURL": [
+    "https://realvibrations.nipslab.org/data/car/",
+    "https://realvibrations.nipslab.org/data-acquisition-kits/",
+    "https://realvibrations.nipslab.org/info/",
+    "https://realvibrations.nipslab.org/policy/"
+  ],
+  "eng:identity": {
+    "eng:mode": "proxy-publication",
+    "eng:assetUri": "https://realvibrations.nipslab.org/data/car/",
+    "eng:proxyPublication": "https://doi.org/10.1177/1045389X12444488",
+    "eng:strength": "proxy",
+    "eng:note": "Repository record ID rv-000145; no persistence commitment stated."
+  },
+  "eng:version": {
+    "value": "Published 23/07/2010; version unstated",
+    "status": "partial",
+    "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Published"
+  },
+  "eng:rights": {
+    "license": {
+      "value": "NiPS use policy: nonprofit scientific use, attribution; modification/third-party distribution requires written authorization",
+      "status": "supported",
+      "evidence": "audits/sources/rv_policy.html: policy bullets 1–4"
+    },
+    "training_use": {
+      "value": "unclear",
+      "status": "partial",
+      "evidence": "audits/sources/rv_policy.html: nonprofit scientific use and modification restriction; no express training determination"
+    },
+    "redistribution": {
+      "value": "restricted",
+      "status": "absent",
+      "evidence": "audits/sources/rv_policy.html: prior written authorization required; none supplied for signal redistribution"
+    }
+  },
+  "eng:macro": {
+    "data_origin": {
+      "value": "field-monitoring",
+      "status": "supported",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): vehicle measurement"
+    },
+    "system": {
+      "value": {
+        "source": "Ford Focus Diesel",
+        "mounting": "hood",
+        "kit": "KIT-1",
+        "sensor": "Measurement Specialties 7132A",
+        "DAQ": "National Instruments USB-4432",
+        "PC": "ASUS Eee PC 1000H"
+      },
+      "status": "supported",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/) and audits/sources/rv_kits.html: Acquisition Kit 1"
+    },
+    "domain_of_definition": {
+      "value": {
+        "location": "hood",
+        "length_field": 30,
+        "length_unit": null,
+        "date": "23/07/2010"
+      },
+      "status": "partial",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Length field has no explicit unit; site coordinates and calibrated mounting orientation unstated"
+    },
+    "discretization_or_sampling": {
+      "value": {
+        "sampling_rate_hz": 20000,
+        "axes": [
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      "status": "supported",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Sampling rate (Hz); audits/sources/rv_info.html: four columns time/X/Y/Z"
+    },
+    "forcing": {
+      "value": "Engine at minimum regime, 700 rpm; force history unstated",
+      "status": "partial",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Status"
+    },
+    "quantities": {
+      "value": {
+        "quantity": "acceleration",
+        "unit": "g",
+        "coordinates": [
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      "status": "supported",
+      "evidence": "audits/sources/rv_info.html: acceleration units and columns, interpreted with audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/)"
+    },
+    "fidelity_and_uncertainty": {
+      "value": "Instrument chain named; calibration, noise and uncertainty not stated",
+      "status": "partial",
+      "evidence": "audits/sources/rv_kits.html: KIT-1; audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): no trial-linked calibration"
+    },
+    "volume_and_format": {
+      "value": {
+        "download_name": "car.zip",
+        "reported_size": "7.7 MB",
+        "format": "zipped tab-delimited ASCII, time/X/Y/Z"
+      },
+      "status": "supported",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Downloads; audits/sources/rv_info.html: Signal data format (declaration only)"
+    },
+    "intended_tasks": {
+      "value": "Kinetic-energy-harvesting research at repository level; record-specific task unstated",
+      "status": "partial",
+      "evidence": "audits/sources/rv_info.html: citation title; not a per-record task statement"
+    },
+    "regime_and_parameter_domain": {
+      "value": {
+        "operating_state": "engine idling",
+        "engine_speed_rpm": 700,
+        "vehicle": "Ford Focus Diesel"
+      },
+      "status": "supported",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): model and status"
+    }
+  },
+  "eng:domainExtension": {
+    "eng:namespace": "urn:dce:domain-extension:field-vibration:0.1",
+    "eng:version": "0.1",
+    "eng:status": "supported",
+    "eng:evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/) and audits/sources/rv_kits.html",
+    "eng:fields": {
+      "device": "KIT-1",
+      "sensor": "Measurement Specialties 7132A",
+      "mounting_point": "hood",
+      "source_category": "Car",
+      "sampling_rate_hz": 20000
+    },
+    "eng:sourceNamespace": "realvibrations",
+    "eng:community": "field vibration sources"
+  },
+  "eng:fixity": [],
+  "eng:evidence": {
+    "eng:kind": "field-monitoring",
+    "eng:runIdentity": "asserted",
+    "eng:reproducibility": "described",
+    "eng:note": "Record ID, vehicle and operating state named; acquisition kit described."
+  },
+  "eng:assetType": "dataset",
+  "eng:sourceEvidenceSheet": "outputs/step02/realvibrations/filled_sheet.json",
+  "eng:sourceRecordChecksum": "9e2018dbc400df87793da3347cc25682f7c0976a0daccfc3c78b48f0b2b0fc40",
+  "eng:accessAndTerms": {
+    "eng:visibility": "public",
+    "eng:termsStatus": "restricted-terms",
+    "eng:trainingUse": "undetermined",
+    "eng:redistribution": "prohibition",
+    "eng:note": "Policy: nonprofit scientific use with attribution; modification and third-party distribution require written authorization.",
+    "eng:sourceTerms": {
+      "eng:termsStatus": "restricted-terms",
+      "eng:license": null,
+      "eng:source": "http://realvibrations.nipslab.org (data policy page)",
+      "eng:archivedCopy": "code/audits/sources/rv_policy.html",
+      "eng:statement": "Policy: nonprofit scientific use with attribution; modification and third-party distribution require written authorization."
+    },
+    "eng:useAssessments": [
+      {
+        "eng:activity": "model-training",
+        "eng:status": "undetermined",
+        "eng:conditions": [
+          "nonprofit use",
+          "modification requires written authorization"
+        ],
+        "eng:interpretation": {
+          "eng:status": "curator-interpretation",
+          "eng:reason": "The policy restricts modification; whether training is modification is not settled.",
+          "eng:evidence": "code/audits/sources/rv_policy.html"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      },
+      {
+        "eng:activity": "redistribution",
+        "eng:status": "prohibition",
+        "eng:conditions": [
+          "unless written authorization from the provider"
+        ],
+        "eng:interpretation": {
+          "eng:status": "source-statement",
+          "eng:reason": "The policy requires written authorization for third-party distribution.",
+          "eng:evidence": "code/audits/sources/rv_policy.html"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      }
+    ],
+    "eng:legacyFlags": {
+      "eng:trainingUse": "permission-required",
+      "eng:redistribution": "permission-required"
+    }
+  },
+  "eng:versionLifecycle": {
+    "eng:status": "legacy-unversioned",
+    "eng:legacyProxy": "https://realvibrations.nipslab.org/data/car/",
+    "eng:note": "Published 23/07/2010; no version stated."
+  },
+  "eng:steward": [
+    {
+      "schema:name": "NiPS Laboratory (Real Vibrations database)",
+      "schema:url": "https://realvibrations.nipslab.org/"
+    }
+  ],
+  "eng:integrity": {
+    "eng:status": "unknown",
+    "eng:note": "Signal bytes not retrieved under the redistribution policy; only the metadata page was hashed."
+  },
+  "eng:readinessEvidence": {
+    "eng:dataOrigin": {
+      "status": "S",
+      "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): vehicle measurement",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:system": {
+      "status": "S",
+      "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/) and audits/sources/rv_kits.html: Acquisition Kit 1",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:domainOfDefinition": {
+      "status": "P",
+      "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Length field has no explicit unit; site coordinates and calibrated mounting orientation unstated",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:discretizationOrSampling": {
+      "status": "S",
+      "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Sampling rate (Hz); audits/sources/rv_info.html: four columns time/X/Y/Z",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:forcing": {
+      "status": "P",
+      "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Status",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:quantities": {
+      "status": "S",
+      "reason": "audits/sources/rv_info.html: acceleration units and columns, interpreted with audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/)",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "curator-extracted",
+      "evidenceOriginReason": "interpreted from two source pages"
+    },
+    "eng:fidelityUncertainty": {
+      "status": "P",
+      "reason": "audits/sources/rv_kits.html: KIT-1; audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): no trial-linked calibration",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:volumeFormat": {
+      "status": "S",
+      "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Downloads; audits/sources/rv_info.html: Signal data format (declaration only)",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:intendedTasks": {
+      "status": "P",
+      "reason": "audits/sources/rv_info.html: citation title; not a per-record task statement",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "curator-extracted",
+      "evidenceOriginReason": "not a per-record task statement"
+    },
+    "Identity": {
+      "status": "P",
+      "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Record ID; no PID or persistence commitment stated",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Version": {
+      "status": "P",
+      "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Published",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Terms stated": {
+      "status": "S",
+      "reason": "audits/sources/rv_policy.html: policy bullets 1–4",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Training permitted": {
+      "status": "A",
+      "reason": "NiPS policy: nonprofit use; modification requires written authorization",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "none",
+      "evidenceOriginReason": "no evidence supports the cell"
+    },
+    "Redistribution permitted": {
+      "status": "A",
+      "reason": "Third-party distribution requires written authorization",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "none",
+      "evidenceOriginReason": "no evidence supports the cell"
+    },
+    "Fixity": {
+      "status": "-",
+      "reason": "bytes not retrieved",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "none",
+      "evidenceOriginReason": "no evidence supports the cell"
+    },
+    "Domain extension": {
+      "status": "S",
+      "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/) and audits/sources/rv_kits.html",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Relations": {
+      "status": "A",
+      "reason": "no typed relation",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "none",
+      "evidenceOriginReason": "no evidence supports the cell"
+    },
+    "eng:regimeParameterDomain": {
+      "status": "S",
+      "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): model and status",
+      "sources": [
+        "outputs/step02/realvibrations/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    }
+  },
+  "eng:readinessRules": "governance.READINESS_RULES",
+  "eng:auditedUnit": {
+    "eng:unit": "individual recording",
+    "eng:note": "One vehicle recording (record rv-000145); site-level pages are not the unit"
+  },
+  "eng:originSummary": {
+    "eng:class": "single",
+    "eng:origins": [
+      "field-monitoring"
+    ],
+    "eng:basis": "stated for this dataset"
+  }
+}

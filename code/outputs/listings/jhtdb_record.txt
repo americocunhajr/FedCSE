@@ -1,0 +1,16 @@
+{
+ "@id": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+ "assetType": "dataset",
+ "dataOrigin": "simulation",
+ "identity": {"mode": "proxy-publication", "strength": "proxy", "proxyPublication": "https://doi.org/10.1080/14685248.2015.1088656"},
+ "versionLifecycle": {"status": "legacy-unversioned"},
+ "accessAndTerms": {"license": "https://opendatacommons.org/licenses/by/1-0/", "trainingUse": "conditional-permission", "redistribution": "conditional-permission"},
+ "frictionReynoldsNumber": [
+   {"form": "approximate", "value": 1000.0, "tolerance": 50.0},
+   {"form": "time-series-reference", "reference": "https://turbulence.pha.jhu.edu/docs/channel/re-tau.txt"},
+   {"form": "summary", "min": 997.76, "max": 1000.67, "n": 800, "kind": "range"}],
+ "fidelityStatements": [
+   {"quantity": "long-time mean of Re_tau (stationary-process mean)", "estimate": 999.35, "uncertainty": {"type": "standard uncertainty (k = 1)", "value": 0.28}, "effectiveSampleSize": 5.8, "computedBy": "this work"}],
+ "evidence": {"kind": "simulation", "runIdentity": "asserted", "reproducibility": "none"},
+ "integrity": {"status": "institutional-host-no-checksum", "partialChecksum": "friction-Reynolds metadata series only"},
+ "domainExtension": {"namespace": "urn:dce:domain-extension:turbulence:0.1"}}

@@ -1,0 +1,9 @@
+# Local environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Third-party data fetched at run time (not redistributable): the
+# Wiener-Hammerstein measurement file downloaded by verify_step01.py
+code/data/loader_cache/

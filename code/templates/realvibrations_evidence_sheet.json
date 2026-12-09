@@ -1,0 +1,133 @@
+{
+  "_instructions": [
+    "1. Pick ONE signal page; record its URL and identifier.",
+    "2. Download the signal only if the policy allows it for this audit; never redistribute it.",
+    "3. Fill the macro items by hand from the signal page; there is no header parser.",
+    "4. Each 'supported' item needs an evidence pointer.",
+    "5. Do NOT plot or publish the signal itself (no-redistribution policy)."
+  ],
+  "record_id": "urn:fca:realvibrations:signal:REPLACE_ID",
+  "repository": "Real Vibrations",
+  "title": "Real Vibrations signal (replace with the record name)",
+  "asset_type": "dataset",
+  "case": "lightweight",
+  "source_urls": [
+    "https://realvibrations.nipslab.org/",
+    "https://realvibrations.nipslab.org/policy/"
+  ],
+  "identity": {
+    "value": null,
+    "status": "not-assessed",
+    "evidence": "",
+    "hint": "Record identifier on the site; supported only if it is persistent."
+  },
+  "version": {
+    "value": null,
+    "status": "not-assessed",
+    "evidence": "",
+    "hint": "Version or upload date of the record, if stated."
+  },
+  "rights": {
+    "license": {
+      "value": "",
+      "evidence": "",
+      "hint": "Policy page: not-for-profit use; no redistribution to third parties (verify current wording).",
+      "status": "not-assessed"
+    },
+    "training_use": {
+      "value": "not-assessed",
+      "evidence": "",
+      "hint": "permitted | permitted-with-conditions | unclear | restricted | unknown. Record the policy wording as evidence; restrictive terms are still 'terms stated'."
+    },
+    "redistribution": {
+      "value": "not-assessed",
+      "evidence": "",
+      "hint": "same scale as training_use"
+    }
+  },
+  "macro": {
+    "data_origin": {
+      "value": "field-monitoring",
+      "status": "supported",
+      "evidence": "Real Vibrations: vibration signals recorded on everyday sources (NiPS Laboratory)",
+      "hint": "Controlled value; cite the page that states how data were obtained."
+    },
+    "system": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Source object (car, train, person...) and measuring device."
+    },
+    "domain_of_definition": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Which space, time interval, parameters and dimensionality?"
+    },
+    "discretization_or_sampling": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Sampling rate, record length, sensor axes."
+    },
+    "forcing": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Which initial/boundary conditions, loads or excitation signal?"
+    },
+    "quantities": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Which variables, quantity kinds and physical units?"
+    },
+    "fidelity_and_uncertainty": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Sensor type, calibration, any stated noise or uncertainty."
+    },
+    "regime_or_validity_domain": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Which dimensionless groups or operating ranges apply?"
+    },
+    "volume_and_format": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "How large is it, and how is it represented?"
+    },
+    "intended_tasks": {
+      "value": null,
+      "status": "not-assessed",
+      "evidence": "",
+      "hint": "Stated purpose: energy-harvesting design and testing."
+    }
+  },
+  "domain_extension": {
+    "namespace": "realvibrations",
+    "version": "0.1",
+    "status": "not-assessed",
+    "evidence": "",
+    "fields": {
+      "device": null,
+      "sensor": null,
+      "mounting_point": null,
+      "source_category": null,
+      "sampling_rate_hz": null
+    }
+  },
+  "relations": [],
+  "relations_status": "not-assessed",
+  "evidence": {
+    "kind": "experiment",
+    "run_identity": "not-assessed",
+    "reproducibility": "not-assessed",
+    "note": "",
+    "hint": "run_identity: resolvable | asserted | none; reproducibility (experiment): repeatable | described | none"
+  },
+  "published_checksums": {}
+}

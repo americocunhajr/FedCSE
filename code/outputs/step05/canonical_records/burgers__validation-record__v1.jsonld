@@ -1,0 +1,458 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:burgers:validation-record:v1",
+  "@type": "eng:validation-record",
+  "dcterms:conformsTo": "urn:fca:profile:0.8.0",
+  "eng:profileVersion": "0.8.0",
+  "eng:title": "Validation of surrogate v1 on the independent test split",
+  "eng:relations": [
+    {
+      "eng:role": "generated-by",
+      "eng:target": "urn:fca:burgers:run:validation-v1",
+      "eng:resolution": "local"
+    }
+  ],
+  "eng:validationEvidence": {
+    "eng:intendedTask": "screening-level prediction of u(x, 1) on 64 points from (b, phi, Re)",
+    "eng:model": {
+      "eng:id": "urn:fca:burgers:model:v1",
+      "eng:version": "1.0.0"
+    },
+    "eng:evaluationRun": "urn:fca:burgers:run:validation-v1",
+    "eng:reference": {
+      "eng:kind": "numerical reference solution",
+      "eng:dataset": "urn:fca:burgers:dataset:test",
+      "eng:solver": "Fourier pseudo-spectral, N = 1024, ETDRK4, dt = 0.001",
+      "eng:fidelity": "see the refinement statement of the test split"
+    },
+    "eng:metric": {
+      "eng:name": "relative L2 error",
+      "eng:definition": "||u_pred - u_ref||_2 / ||u_ref||_2 over 64 equispaced points",
+      "eng:normalization": "norm of the reference field of each sample"
+    },
+    "eng:evaluatedConditions": {
+      "eng:reynoldsNumber": [
+        10.045763478643325,
+        74.76425088062064
+      ],
+      "eng:modeRatio": [
+        0.0017473087790951247,
+        0.9973757963667657
+      ],
+      "eng:n": 390,
+      "eng:sampleIds": "all test-split indices 0-389"
+    },
+    "eng:summaries": {
+      "eng:insideTrainingEnvelope": {
+        "n": 89,
+        "median": 0.006786129778210246,
+        "p90": 0.02030761481936907,
+        "ci95": [
+          0.004788464661351233,
+          0.008731283840885399
+        ]
+      },
+      "eng:outsideTrainingEnvelope": {
+        "n": 301,
+        "median": 0.2935653273826285,
+        "p90": 0.5925747607583662,
+        "ci95": [
+          0.24943859771825044,
+          0.32065145726084343
+        ]
+      }
+    },
+    "eng:regimeEvaluations": [
+      {
+        "eng:parameter": "eng:reynoldsNumber",
+        "eng:band": [
+          30.0,
+          45.0
+        ],
+        "eng:n": 92,
+        "eng:sampleIds": [
+          2,
+          4,
+          6,
+          12,
+          16,
+          18,
+          22,
+          24,
+          26,
+          30,
+          37,
+          40,
+          44,
+          45,
+          57,
+          58,
+          69,
+          71,
+          72,
+          78,
+          79,
+          80,
+          82,
+          89,
+          104,
+          111,
+          112,
+          119,
+          124,
+          128,
+          132,
+          136,
+          137,
+          143,
+          144,
+          146,
+          149,
+          150,
+          157,
+          162,
+          163,
+          168,
+          171,
+          177,
+          186,
+          193,
+          198,
+          200,
+          209,
+          212,
+          213,
+          219,
+          222,
+          227,
+          229,
+          230,
+          231,
+          236,
+          239,
+          247,
+          249,
+          252,
+          253,
+          257,
+          259,
+          268,
+          271,
+          273,
+          280,
+          283,
+          287,
+          290,
+          291,
+          304,
+          311,
+          313,
+          321,
+          322,
+          327,
+          335,
+          344,
+          346,
+          353,
+          357,
+          361,
+          366,
+          368,
+          376,
+          377,
+          378,
+          379,
+          383
+        ],
+        "eng:sampleErrors": [
+          0.0776592815324878,
+          0.3456352965954006,
+          0.19706356090074612,
+          0.24943859771825044,
+          0.05394902043639529,
+          0.08145814860228184,
+          0.11746656100590831,
+          0.1645579679537519,
+          0.12313916389780542,
+          0.07605090889485938,
+          0.052258176432934,
+          0.1633389662247347,
+          0.15008848448971066,
+          0.30911136954023505,
+          0.10062721273460791,
+          0.2949826951100196,
+          0.4488565090717693,
+          0.20314878809895173,
+          0.10365021499644221,
+          0.03838724563418304,
+          0.026547984352942047,
+          0.10460009097798788,
+          0.09601337661247333,
+          0.11021755060310279,
+          0.09557990077561505,
+          0.2751378882310552,
+          0.4283916260783792,
+          0.13656946097611308,
+          0.10523493407074413,
+          0.10105216476993766,
+          0.14376467486001038,
+          0.07869463718234398,
+          0.13526364506116903,
+          0.0888247026150165,
+          0.0736757361186556,
+          0.17846659995600522,
+          0.11780270576932873,
+          0.13172906644854382,
+          0.10245216403370201,
+          0.1816923271718317,
+          0.17593838087812907,
+          0.353255257296665,
+          0.17166046429313953,
+          0.09714817756731119,
+          0.0486116482218625,
+          0.08182547859765085,
+          0.0808609403089983,
+          0.12676191721308594,
+          0.07572220443793641,
+          0.06471736889200488,
+          0.021199595910130507,
+          0.07377558296907782,
+          0.1549672110307913,
+          0.08648085001572386,
+          0.25762284181058354,
+          0.022549120499315407,
+          0.1268672615241437,
+          0.10224257967775845,
+          0.05888161603747727,
+          0.12329004634715504,
+          0.30246509712071057,
+          0.0915075410736523,
+          0.06725958815038784,
+          0.12220826372024027,
+          0.18272794811478063,
+          0.11715129931354026,
+          0.3719768296869462,
+          0.1294052446812224,
+          0.15434297025500734,
+          0.12403636801321063,
+          0.07516698695679677,
+          0.12781328557972677,
+          0.017759664099524425,
+          0.04175454987588254,
+          0.05900005568562376,
+          0.13837006618378156,
+          0.1862556276337121,
+          0.06661193541277834,
+          0.14342182902627532,
+          0.03661572180778292,
+          0.4271747762801171,
+          0.21454967185011165,
+          0.10934860421524888,
+          0.114460653875303,
+          0.24584384146053065,
+          0.15288144082893343,
+          0.16823738146587203,
+          0.1374272571403029,
+          0.11405148894574965,
+          0.41695427025306725,
+          0.10959037688290585,
+          0.021794241590040793
+        ],
+        "eng:median": 0.11763463338761852,
+        "eng:medianInterval95": [
+          0.10352350770139565,
+          0.13172906644854382
+        ],
+        "eng:p90": 0.2929982144221233,
+        "eng:max": 0.4488565090717693,
+        "eng:threshold": 0.02,
+        "eng:countWithin": 1,
+        "eng:fractionWithin": 0.010869565217391304,
+        "eng:fractionInterval95": [
+          0.001921329040091721,
+          0.05902785613062518
+        ],
+        "eng:fractionIntervalMethod": "Wilson score interval (independent test samples)"
+      }
+    ],
+    "eng:acceptance": {
+      "eng:metric": "relative L2 error",
+      "eng:threshold": 0.02,
+      "eng:requiredFraction": 0.9,
+      "eng:status": "illustrative requirement chosen for the demonstration, not an engineering standard"
+    },
+    "eng:uncertaintyScope": "Bootstrap and Wilson intervals quantify sampling uncertainty conditional on the trained model and the test-sampling procedure; they exclude retraining, hyperparameter-selection and training-design variability.",
+    "eng:guarantee": "empirical performance on a finite independent test set; no guarantee for future predictions",
+    "eng:limitations": [
+      "one model class and one kernel width",
+      "64-point output grid",
+      "test parameters drawn from the same design distribution",
+      "reference fields carry the discretization error of the solver"
+    ]
+  },
+  "eng:fidelityStatements": [
+    {
+      "eng:quantity": "relative L2 prediction error of u(x, 1) on 64 points",
+      "eng:statistic": "median",
+      "eng:estimate": 0.006786129778210246,
+      "eng:uncertainty": {
+        "eng:type": "95% bootstrap interval of the median",
+        "eng:lower": 0.004788464661351233,
+        "eng:upper": 0.008731283840885399
+      },
+      "eng:method": "independent test split; 2000 bootstrap resamples",
+      "eng:sampleSize": 89,
+      "eng:scope": "test samples inside the training envelope",
+      "eng:computedBy": "this work"
+    },
+    {
+      "eng:quantity": "relative L2 prediction error of u(x, 1) on 64 points",
+      "eng:statistic": "median",
+      "eng:estimate": 0.2935653273826285,
+      "eng:uncertainty": {
+        "eng:type": "95% bootstrap interval of the median",
+        "eng:lower": 0.24943859771825044,
+        "eng:upper": 0.32065145726084343
+      },
+      "eng:method": "independent test split; 2000 bootstrap resamples",
+      "eng:sampleSize": 301,
+      "eng:scope": "test samples outside the training envelope",
+      "eng:computedBy": "this work"
+    },
+    {
+      "eng:quantity": "relative L2 prediction error",
+      "eng:statistic": "fraction of samples with error <= 2 %",
+      "eng:estimate": 0.010869565217391304,
+      "eng:uncertainty": {
+        "eng:type": "95% Wilson interval",
+        "eng:lower": 0.001921329040091721,
+        "eng:upper": 0.05902785613062518
+      },
+      "eng:method": "independent test split",
+      "eng:sampleSize": 92,
+      "eng:scope": "test samples with 30 <= Re <= 45",
+      "eng:computedBy": "this work"
+    }
+  ],
+  "eng:assetType": "validation-record",
+  "eng:macro": {
+    "data_origin": {
+      "status": "unknown",
+      "value": null
+    },
+    "system": {
+      "status": "unknown",
+      "value": null
+    },
+    "domain_of_definition": {
+      "status": "unknown",
+      "value": null
+    },
+    "discretization_or_sampling": {
+      "status": "unknown",
+      "value": null
+    },
+    "forcing": {
+      "status": "unknown",
+      "value": null
+    },
+    "quantities": {
+      "status": "unknown",
+      "value": null
+    },
+    "fidelity_and_uncertainty": {
+      "status": "unknown",
+      "value": null
+    },
+    "regime_and_parameter_domain": {
+      "status": "unknown",
+      "value": null
+    },
+    "volume_and_format": {
+      "status": "unknown",
+      "value": null
+    },
+    "intended_tasks": {
+      "status": "unknown",
+      "value": null
+    }
+  },
+  "eng:steward": [
+    {
+      "schema:name": "Americo Cunha Jr",
+      "schema:identifier": "https://orcid.org/0000-0002-8342-0363"
+    }
+  ],
+  "eng:versionLifecycle": {
+    "eng:status": "versioned-active",
+    "eng:version": "1.0.0"
+  },
+  "eng:accessAndTerms": {
+    "eng:visibility": "public",
+    "eng:termsStatus": "explicit-license",
+    "eng:license": "https://creativecommons.org/licenses/by/4.0/",
+    "eng:trainingUse": "conditional-permission",
+    "eng:redistribution": "conditional-permission",
+    "eng:note": "Supplementary records, model parameters and results: CC BY 4.0; code: MIT licence.",
+    "eng:sourceTerms": {
+      "eng:termsStatus": "explicit-license",
+      "eng:license": "https://creativecommons.org/licenses/by/4.0/",
+      "eng:source": null,
+      "eng:archivedCopy": null,
+      "eng:statement": "Supplementary records, model parameters and results: CC BY 4.0; code: MIT licence."
+    },
+    "eng:useAssessments": [
+      {
+        "eng:activity": "model-training",
+        "eng:status": "conditional-permission",
+        "eng:conditions": [
+          "attribution (CC BY 4.0)"
+        ],
+        "eng:interpretation": {
+          "eng:status": "source-statement",
+          "eng:reason": "Licence of a record produced in this work.",
+          "eng:evidence": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      },
+      {
+        "eng:activity": "redistribution",
+        "eng:status": "conditional-permission",
+        "eng:conditions": [
+          "attribution (CC BY 4.0)"
+        ],
+        "eng:interpretation": {
+          "eng:status": "source-statement",
+          "eng:reason": "Licence of a record produced in this work.",
+          "eng:evidence": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      }
+    ],
+    "eng:legacyFlags": {
+      "eng:trainingUse": "permitted",
+      "eng:redistribution": "permitted"
+    }
+  },
+  "eng:identity": {
+    "eng:mode": "local-annotation",
+    "eng:assetUri": "urn:fca:burgers:validation-record:v1",
+    "eng:strength": "annotation",
+    "eng:note": "Resolves inside the supplementary package; becomes a direct PID when the package DOI is assigned."
+  },
+  "eng:originSummary": {
+    "eng:class": "single",
+    "eng:origins": [
+      "simulation"
+    ],
+    "eng:basis": "inherited from the lineage graph; the graph is authoritative"
+  },
+  "eng:dataOrigin": "simulation"
+}

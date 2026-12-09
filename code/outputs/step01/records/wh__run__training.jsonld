@@ -1,0 +1,41 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:wh:run:training",
+  "@type": "eng:workflow-run",
+  "dcterms:conformsTo": "urn:fca:profile:0.7.0-draft",
+  "eng:profileVersion": "0.7.0-draft",
+  "eng:title": "Training run: output_error, order 6",
+  "eng:relations": [
+    {
+      "eng:role": "training-data",
+      "eng:target": "urn:fca:wh:dataset",
+      "eng:resolution": "local",
+      "eng:note": "raw samples (5200, 105200)"
+    },
+    {
+      "eng:role": "execution-environment",
+      "eng:target": "urn:fca:wh:environment",
+      "eng:resolution": "local"
+    }
+  ],
+  "eng:runKind": "training",
+  "eng:seed": 0,
+  "eng:estimationSlice": [
+    5200,
+    105200
+  ],
+  "eng:detrend": "training mean removed and restored",
+  "eng:evidence": {
+    "eng:kind": "simulation",
+    "eng:runIdentity": "asserted",
+    "eng:reproducibility": "replayable",
+    "eng:note": "local URN until the supplement DOI is minted; script, environment and data checksum suffice to rerun"
+  }
+}

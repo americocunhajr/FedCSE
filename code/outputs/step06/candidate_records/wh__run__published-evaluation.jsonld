@@ -1,0 +1,156 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:wh:run:published-evaluation",
+  "@type": "eng:workflow-run",
+  "dcterms:conformsTo": "urn:fca:profile:0.8.0",
+  "eng:profileVersion": "0.8.0",
+  "eng:title": "Published LTI evaluation (MATLAB ssest, 6 states)",
+  "eng:relations": [
+    {
+      "eng:role": "evaluation-benchmark",
+      "eng:target": "urn:fca:wh:benchmark-definition",
+      "eng:resolution": "local"
+    },
+    {
+      "eng:role": "input",
+      "eng:target": "urn:fca:wh:dataset",
+      "eng:resolution": "local",
+      "eng:note": "raw samples (0, 105200)"
+    }
+  ],
+  "eng:runKind": "evaluation",
+  "eng:citation": "Schoukens et al. (2026) Data-Centric Engineering 7:e40, Table 6",
+  "eng:estimationSlice": [
+    0,
+    105200
+  ],
+  "eng:evidence": {
+    "eng:kind": "simulation",
+    "eng:runIdentity": "asserted",
+    "eng:reproducibility": "reconstructable",
+    "eng:note": "public MATLAB code; proprietary toolbox; no run identifier"
+  },
+  "eng:assetType": "workflow-run",
+  "eng:macro": {
+    "data_origin": {
+      "status": "unknown",
+      "value": null
+    },
+    "system": {
+      "status": "unknown",
+      "value": null
+    },
+    "domain_of_definition": {
+      "status": "unknown",
+      "value": null
+    },
+    "discretization_or_sampling": {
+      "status": "unknown",
+      "value": null
+    },
+    "forcing": {
+      "status": "unknown",
+      "value": null
+    },
+    "quantities": {
+      "status": "unknown",
+      "value": null
+    },
+    "fidelity_and_uncertainty": {
+      "status": "unknown",
+      "value": null
+    },
+    "regime_and_parameter_domain": {
+      "status": "unknown",
+      "value": null
+    },
+    "volume_and_format": {
+      "status": "unknown",
+      "value": null
+    },
+    "intended_tasks": {
+      "status": "unknown",
+      "value": null
+    }
+  },
+  "eng:steward": [
+    {
+      "schema:name": "M. Schoukens, M. Champneys, G. I. Beintema and T. J. Rogers (authors)"
+    }
+  ],
+  "eng:versionLifecycle": {
+    "eng:status": "legacy-unversioned",
+    "eng:legacyProxy": "https://doi.org/10.1017/dce.2026.10067"
+  },
+  "eng:accessAndTerms": {
+    "eng:visibility": "public",
+    "eng:termsStatus": "rights-unknown",
+    "eng:trainingUse": "undetermined",
+    "eng:redistribution": "undetermined",
+    "eng:note": "Reported in the cited article; reuse terms of the run artefacts were not reviewed.",
+    "eng:sourceTerms": {
+      "eng:termsStatus": "rights-unknown",
+      "eng:license": null,
+      "eng:source": null,
+      "eng:archivedCopy": null,
+      "eng:statement": "Reported in the cited article; reuse terms of the run artefacts were not reviewed."
+    },
+    "eng:useAssessments": [
+      {
+        "eng:activity": "model-training",
+        "eng:status": "undetermined",
+        "eng:conditions": [],
+        "eng:interpretation": {
+          "eng:status": "curator-interpretation",
+          "eng:reason": "No licence identified for this record.",
+          "eng:evidence": null
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      },
+      {
+        "eng:activity": "redistribution",
+        "eng:status": "undetermined",
+        "eng:conditions": [],
+        "eng:interpretation": {
+          "eng:status": "curator-interpretation",
+          "eng:reason": "No licence identified for this record.",
+          "eng:evidence": null
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      }
+    ],
+    "eng:legacyFlags": {
+      "eng:trainingUse": "undetermined",
+      "eng:redistribution": "undetermined"
+    }
+  },
+  "eng:identity": {
+    "eng:mode": "proxy-publication",
+    "eng:assetUri": "urn:fca:wh:run:published-evaluation",
+    "eng:proxyPublication": "https://doi.org/10.1017/dce.2026.10067",
+    "eng:strength": "proxy"
+  },
+  "eng:integrity": "not-applicable",
+  "eng:originSummary": {
+    "eng:class": "single",
+    "eng:origins": [
+      "experiment"
+    ],
+    "eng:basis": "inherited from the lineage graph; the graph is authoritative"
+  },
+  "eng:dataOrigin": "experiment",
+  "eng:termsStatus": "rights-unknown",
+  "eng:trainingUse": "undetermined",
+  "eng:lifecycle": "legacy-unversioned",
+  "eng:identityStrength": "proxy",
+  "eng:runIdentity": "asserted",
+  "eng:reproducibility": "reconstructable",
+  "eng:evidenceKind": "simulation"
+}

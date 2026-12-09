@@ -1,0 +1,16 @@
+{
+  "source": "https://turbulence.pha.jhu.edu/docs/channel/re-tau.txt",
+  "sha256": "caf9b78f7cfcfb84cde95328cbf1e8964b062aa24ab4884b6c2c35bbf3a27045",
+  "sampleCount": 800,
+  "minimum": 997.7561,
+  "maximum": 1000.669,
+  "mean": 999.353655525,
+  "median": 999.4351549999999,
+  "sampleStandardDeviation": 0.6832013687435345,
+  "populationStandardDeviation": 0.6827742343668387,
+  "timeStart": 0.0325,
+  "timeEnd": 26.0,
+  "timeStep": 0.0325,
+  "timeBasis": "solver time normalized by h and reference velocity, not seconds",
+  "summaryMeaning": "sample statistics of all published observations; extrema are not a physical uncertainty interval and do not establish unsampled values or statistical convergence"
+}

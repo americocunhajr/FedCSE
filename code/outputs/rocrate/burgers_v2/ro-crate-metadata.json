@@ -1,0 +1,272 @@
+{
+  "@context": [
+    "https://w3id.org/ro/crate/1.1/context",
+    {
+      "eng": "urn:fca:terms:",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.1"
+      },
+      "about": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "name": "Lineage of Burgers surrogate v2",
+      "description": "Training data, training run, model, execution environment and validation evidence of surrogate v2, exported from engineering-asset-profile 0.8 records.",
+      "license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "conformsTo": [
+        {
+          "@id": "https://w3id.org/ro/wfrun/process/0.5"
+        }
+      ],
+      "hasPart": [
+        {
+          "@id": "data/train-a.npz"
+        },
+        {
+          "@id": "data/train-b.npz"
+        },
+        {
+          "@id": "data/test.npz"
+        },
+        {
+          "@id": "models/surrogate_v1.npz"
+        },
+        {
+          "@id": "models/surrogate_v2.npz"
+        },
+        {
+          "@id": "records/validation-record-v2.jsonld"
+        },
+        {
+          "@id": "urn:fca:burgers:dataset:solver-output"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "#run-training-v2"
+        },
+        {
+          "@id": "#run-validation-v2"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/ro/wfrun/process/0.5",
+      "@type": "CreativeWork",
+      "name": "Process Run Crate",
+      "version": "0.5"
+    },
+    {
+      "@id": "#surrogate_lineage.py",
+      "@type": "SoftwareApplication",
+      "name": "surrogate_lineage.py",
+      "softwareRequirements": [
+        {
+          "@id": "#python"
+        },
+        {
+          "@id": "#numpy"
+        }
+      ]
+    },
+    {
+      "@id": "#python",
+      "@type": "SoftwareApplication",
+      "name": "python",
+      "softwareVersion": "CPython 3.13.18"
+    },
+    {
+      "@id": "#numpy",
+      "@type": "SoftwareApplication",
+      "name": "numpy",
+      "softwareVersion": "2.5.5"
+    },
+    {
+      "@id": "urn:fca:burgers:environment",
+      "@type": "SoftwareApplication",
+      "name": "Python environment of the Burgers simulation and surrogate runs",
+      "identifier": "urn:fca:burgers:environment",
+      "eng:scriptSha256": "227cd1a48d5abf8a655a959b92a5dae15925692161b7f7c00e2ea8d60965a429",
+      "eng:platform": "Linux-6.18.44-fc-v1401-x86_64-with-glibc2.39",
+      "eng:capturedAt": "2026-12-09T02:31:37+00:00"
+    },
+    {
+      "@id": "urn:fca:burgers:dataset:solver-output",
+      "@type": "Dataset",
+      "name": "Burgers solver output",
+      "description": "Referenced by identifier; the 1000-sample solver output is not packed in this crate.",
+      "identifier": "urn:fca:burgers:dataset:solver-output"
+    },
+    {
+      "@id": "data/train-a.npz",
+      "@type": "File",
+      "name": "Burgers training split A",
+      "identifier": "urn:fca:burgers:dataset:train-a",
+      "encodingFormat": "application/x-npz",
+      "contentSize": 215364,
+      "eng:sha256": "b8b3a497e93c09fd85c243d7a0c9dc8390c98aad6a775dc718d499db3c38b870",
+      "version": "1.0.0",
+      "isBasedOn": {
+        "@id": "urn:fca:burgers:dataset:solver-output"
+      }
+    },
+    {
+      "@id": "data/train-b.npz",
+      "@type": "File",
+      "name": "Burgers training split B",
+      "identifier": "urn:fca:burgers:dataset:train-b",
+      "encodingFormat": "application/x-npz",
+      "contentSize": 215364,
+      "eng:sha256": "73a95badda5621fc1ff6852a62397f73cb293eb8948ab3d3a624cc7dbf2e7442",
+      "version": "1.0.0",
+      "isBasedOn": {
+        "@id": "urn:fca:burgers:dataset:solver-output"
+      }
+    },
+    {
+      "@id": "data/test.npz",
+      "@type": "File",
+      "name": "Burgers test split",
+      "identifier": "urn:fca:burgers:dataset:test",
+      "encodingFormat": "application/x-npz",
+      "contentSize": 210004,
+      "eng:sha256": "947d01f52ccb5a26dc167a38d8cc0e465b467f819867caa73d8969e794dde868",
+      "version": "1.0.0",
+      "isBasedOn": {
+        "@id": "urn:fca:burgers:dataset:solver-output"
+      }
+    },
+    {
+      "@id": "models/surrogate_v1.npz",
+      "@type": "File",
+      "name": "Burgers kernel-ridge surrogate v1",
+      "identifier": "urn:fca:burgers:model:v1",
+      "encodingFormat": "application/x-npz",
+      "contentSize": 218608,
+      "eng:sha256": "f3be8483bb6f4f75daf5e189387892fbd0ece1464636e6fdeae505d15009bfdf",
+      "version": "1.0.0"
+    },
+    {
+      "@id": "models/surrogate_v2.npz",
+      "@type": "File",
+      "name": "Burgers kernel-ridge surrogate v2",
+      "identifier": "urn:fca:burgers:model:v2",
+      "encodingFormat": "application/x-npz",
+      "contentSize": 436208,
+      "eng:sha256": "20471ab44c099689469261ae1e5308b509ca03c69586497dfcde5ae38255d2e4",
+      "version": "1.0.0",
+      "prov:wasRevisionOf": {
+        "@id": "models/surrogate_v1.npz"
+      },
+      "eng:trainingEnvelope": {
+        "@id": "#training-envelope-v2"
+      }
+    },
+    {
+      "@id": "#run-training-v2",
+      "@type": "CreateAction",
+      "name": "Training run of surrogate v2",
+      "identifier": "urn:fca:burgers:run:training-v2",
+      "instrument": {
+        "@id": "#surrogate_lineage.py"
+      },
+      "object": [
+        {
+          "@id": "data/train-a.npz"
+        },
+        {
+          "@id": "data/train-b.npz"
+        }
+      ],
+      "result": [
+        {
+          "@id": "models/surrogate_v2.npz"
+        }
+      ],
+      "eng:trainingData": [
+        {
+          "@id": "data/train-a.npz"
+        },
+        {
+          "@id": "data/train-b.npz"
+        }
+      ],
+      "eng:executionEnvironment": {
+        "@id": "urn:fca:burgers:environment"
+      }
+    },
+    {
+      "@id": "#run-validation-v2",
+      "@type": "CreateAction",
+      "name": "Validation run of surrogate v2",
+      "identifier": "urn:fca:burgers:run:validation-v2",
+      "instrument": {
+        "@id": "#surrogate_lineage.py"
+      },
+      "object": [
+        {
+          "@id": "data/test.npz"
+        },
+        {
+          "@id": "models/surrogate_v2.npz"
+        }
+      ],
+      "result": [
+        {
+          "@id": "records/validation-record-v2.jsonld"
+        }
+      ],
+      "eng:validationTarget": {
+        "@id": "models/surrogate_v2.npz"
+      },
+      "eng:executionEnvironment": {
+        "@id": "urn:fca:burgers:environment"
+      }
+    },
+    {
+      "@id": "records/validation-record-v2.jsonld",
+      "@type": "File",
+      "name": "Validation of surrogate v2 on the independent test split",
+      "identifier": "urn:fca:burgers:validation-record:v2",
+      "encodingFormat": "application/ld+json",
+      "eng:sha256": "c5978467a7fbef9294f8420be15e7834e8b90ff9b8392f05357be0a570de80fd",
+      "eng:regimeEvaluation": {
+        "@id": "#regime-evaluation-v2"
+      }
+    },
+    {
+      "@id": "#regime-evaluation-v2",
+      "@type": "eng:RegimeEvaluation",
+      "eng:bandMin": 30.0,
+      "eng:bandMax": 45.0,
+      "eng:n": 92,
+      "eng:median": 0.02284374137010794,
+      "eng:p90": 0.08433545303556213,
+      "eng:max": 0.15288071776095488,
+      "eng:fractionWithin": 0.45652173913043476,
+      "eng:threshold": 0.02
+    },
+    {
+      "@id": "#training-envelope-v2",
+      "@type": "eng:TrainingEnvelope",
+      "eng:parameter": "urn:dce:domain-extension:pde-surrogate:0.2#reynoldsNumber",
+      "eng:status": "complete",
+      "eng:min": 10.057617281538382,
+      "eng:max": 49.922600450173775,
+      "eng:unit": "UNITLESS",
+      "eng:n": 800
+    }
+  ]
+}

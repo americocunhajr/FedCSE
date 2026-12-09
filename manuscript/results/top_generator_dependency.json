@@ -1,0 +1,7 @@
+{
+  "status": "not-executed-original-generator",
+  "reason": "Original ToPy not available; audited setup requires Python ~=2.7, NumPy<=1.14, pysparse. A compatible frozen original environment is an external dependency.",
+  "source": "audit/sources/topy_setup.py",
+  "originalDepositReplay": "also requires deposited per-case configurations/seeds, acceptance logs, output manifest and exact ToPy version",
+  "separateIllustration": "figure_scripts/simp.py"
+}

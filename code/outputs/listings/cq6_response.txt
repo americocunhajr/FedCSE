@@ -1,0 +1,11 @@
+{
+ "query": "CQ6",
+ "world": "open",
+ "matches": [
+   "urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP",
+   "https://github.com/ISosnovik/top",
+   "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+   "https://turbulence.pha.jhu.edu/Channel5200.aspx",
+   "urn:fca:wh:dataset"],
+ "indeterminate": [
+   {"id": "urn:fca:realvibrations:rv-000145", "reason": "eng:integrity='unknown' vs 'institutional-host-no-checksum': indeterminate", "furtherReasons": 4}]}

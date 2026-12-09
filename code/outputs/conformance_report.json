@@ -1,0 +1,76 @@
+{
+  "profileVersion": "0.8.0",
+  "records": 29,
+  "summary": {
+    "structural": {
+      "fail": 0,
+      "incomplete": 0,
+      "passed": true
+    },
+    "semantic": {
+      "fail": 0,
+      "incomplete": 0,
+      "passed": true
+    },
+    "referential": {
+      "fail": 0,
+      "incomplete": 0,
+      "passed": true
+    },
+    "integrity": {
+      "fail": 0,
+      "incomplete": 0,
+      "passed": true
+    },
+    "scientific": {
+      "fail": 0,
+      "incomplete": 6,
+      "passed": null
+    }
+  },
+  "findings": [
+    {
+      "level": "scientific",
+      "status": "incomplete",
+      "code": "curator-assessment",
+      "record": "urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP",
+      "message": "readiness judgments are curator assessments, not automated checks"
+    },
+    {
+      "level": "scientific",
+      "status": "incomplete",
+      "code": "curator-assessment",
+      "record": "https://doi.org/10.5281/zenodo.15174157",
+      "message": "readiness judgments are curator assessments, not automated checks"
+    },
+    {
+      "level": "scientific",
+      "status": "incomplete",
+      "code": "curator-assessment",
+      "record": "https://github.com/ISosnovik/top",
+      "message": "readiness judgments are curator assessments, not automated checks"
+    },
+    {
+      "level": "scientific",
+      "status": "incomplete",
+      "code": "curator-assessment",
+      "record": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+      "message": "readiness judgments are curator assessments, not automated checks"
+    },
+    {
+      "level": "scientific",
+      "status": "incomplete",
+      "code": "curator-assessment",
+      "record": "urn:fca:realvibrations:rv-000145",
+      "message": "readiness judgments are curator assessments, not automated checks"
+    },
+    {
+      "level": "scientific",
+      "status": "incomplete",
+      "code": "curator-assessment",
+      "record": "urn:fca:wh:dataset",
+      "message": "readiness judgments are curator assessments, not automated checks"
+    }
+  ],
+  "note": "Passing one category does not imply passing another; no category certifies scientific accuracy, physical validity or legal permission."
+}

@@ -1,0 +1,348 @@
+{
+ "checks": [
+  {
+   "check": "registered wh.open_rmse",
+   "text": "is 43.3~mV",
+   "ok": true
+  },
+  {
+   "check": "registered wh.published",
+   "text": "reports 43.4~mV",
+   "ok": true
+  },
+  {
+   "check": "registered wh.matlab_prefix",
+   "text": "used by that baseline gives 43.4~mV",
+   "ok": true
+  },
+  {
+   "check": "registered wh.init",
+   "text": "from the first 50 test samples, inputs and outputs",
+   "ok": true
+  },
+  {
+   "check": "registered wh.scored",
+   "text": "computed on the remaining 78,750 samples",
+   "ok": true
+  },
+  {
+   "check": "registered wh.edges",
+   "text": "verify its eight relations",
+   "ok": true
+  },
+  {
+   "check": "registered wh.edges.caption",
+   "text": "verify the eight open-workflow relations",
+   "ok": true
+  },
+  {
+   "check": "registered wh.amplitude",
+   "text": "$[-2.93,2.89]$~V",
+   "ok": true
+  },
+  {
+   "check": "registered wh.band",
+   "text": "with 99\\% of input power in 50--8750~Hz",
+   "ok": true
+  },
+  {
+   "check": "registered wh.outside",
+   "text": "one test sample lies outside",
+   "ok": true
+  },
+  {
+   "check": "registered jhtdb.extrema",
+   "text": "$[997.76,1000.67]$",
+   "ok": true
+  },
+  {
+   "check": "registered jhtdb.n",
+   "text": "the 800 samples",
+   "ok": true
+  },
+  {
+   "check": "registered jhtdb.mean",
+   "text": "time mean of 999.35 with standard uncertainty 0.28",
+   "ok": true
+  },
+  {
+   "check": "registered jhtdb.tau",
+   "text": "is 137 samples, so the window holds about 5.8 independent samples",
+   "ok": true
+  },
+  {
+   "check": "registered burgers.samples",
+   "text": "for 1,190 parameter samples",
+   "ok": true
+  },
+  {
+   "check": "registered burgers.design",
+   "text": "Split~A holds 400 samples with $Re\\in[10,25]$, split~B 400 samples with $Re\\in[25,50]$ and the test split 390 independent samples with $Re\\in[10,75]$",
+   "ok": true
+  },
+  {
+   "check": "registered burgers.refinement",
+   "text": "For eight samples per split and the 16 samples with the largest $Re$, doubling $N$, halving $\\Delta t$, or both change the stored fields by at most $6.0\\times10^{-6}$ in relative $L_2$ norm",
+   "ok": true
+  },
+  {
+   "check": "registered burgers.replay",
+   "text": "A replay of eight samples reproduces the archived fields exactly",
+   "ok": true
+  },
+  {
+   "check": "registered burgers.envelopes",
+   "text": "$Re\\in[10.06,24.96]$ for v1 and $Re\\in[10.06,49.92]$ for v2",
+   "ok": true
+  },
+  {
+   "check": "registered burgers.val.v1",
+   "text": "0.68\\% [0.48, 0.87] (95\\% bootstrap interval) inside its envelope and 29\\% [25, 32] outside",
+   "ok": true
+  },
+  {
+   "check": "registered burgers.val.v2",
+   "text": "v2 has 1.2\\% [1.0, 1.4] inside and 13\\% [11, 15] outside",
+   "ok": true
+  },
+  {
+   "check": "registered burgers.test_n",
+   "text": "on the 390 test samples",
+   "ok": true
+  },
+  {
+   "check": "registered fig4.Q4",
+   "text": "Q4, $[999,999.5]$",
+   "ok": true
+  },
+  {
+   "check": "registered cq8.band",
+   "text": "$30\\leq Re\\leq45$",
+   "ok": true
+  },
+  {
+   "check": "registered cq8.v2",
+   "text": "On the 92 test samples in the band, v2 has a median error of 2.3\\% [1.6, 2.7], a 90th percentile of 8.4\\% and a maximum of 15.3\\%, and 42 predictions (45.7\\%; Wilson 95\\% interval [35.9, 55.8]) lie within 2\\%",
+   "ok": true
+  },
+  {
+   "check": "registered cq8.v1",
+   "text": "with 1.1\\% of predictions within",
+   "ok": true
+  },
+  {
+   "check": "registered cq8.requirement",
+   "text": "at least 90\\% of the test predictions in the band must have relative error at most 2\\%",
+   "ok": true
+  },
+  {
+   "check": "registered caption.cq8n",
+   "text": "Statistics of the 92 test samples in the band",
+   "ok": true
+  },
+  {
+   "check": "registered control.band",
+   "text": "median error of 2.64\\% $\\pm$ 0.33\\% (mean $\\pm$ standard deviation over seeds; range 2.05--3.17\\%) and 41.1\\% $\\pm$ 4.7\\% of predictions within",
+   "ok": true
+  },
+  {
+   "check": "registered control.seeds",
+   "text": "Ten fits on 400 samples",
+   "ok": true
+  },
+  {
+   "check": "registered control.v1band",
+   "text": "whose band median is 11.8\\%",
+   "ok": true
+  },
+  {
+   "check": "registered burgers.records",
+   "text": "Fourteen records describe the lineage",
+   "ok": true
+  },
+  {
+   "check": "registered fig5.example",
+   "text": "$Re=41.2$",
+   "ok": true
+  },
+  {
+   "check": "registered records.conformance",
+   "text": "all 29 canonical records pass them",
+   "ok": true
+  },
+  {
+   "check": "registered records.das",
+   "text": "the 29 canonical records",
+   "ok": true
+  },
+  {
+   "check": "registered federation.two",
+   "text": "a two-provider run (464 record--query comparisons agree)",
+   "ok": true
+  },
+  {
+   "check": "registered federation.three",
+   "text": "In each of nine tested scenarios",
+   "ok": true
+  },
+  {
+   "check": "registered conformance.adversarial",
+   "text": "Twenty adversarial tests",
+   "ok": true
+  },
+  {
+   "check": "registered rocrate.extensions",
+   "text": "Six terms were carried as profile extensions",
+   "ok": true
+  },
+  {
+   "check": "registered readiness.enrichment",
+   "text": "Thirteen of the 120 cells rest on curator-computed or newly generated evidence",
+   "ok": true
+  },
+  {
+   "check": "registered pilot.version",
+   "text": "A draft protocol (version~0.5, not registered)",
+   "ok": true
+  },
+  {
+   "check": "registered pilot.annotators",
+   "text": "At least three independent",
+   "ok": true
+  },
+  {
+   "check": "registered pilot.census",
+   "text": "fewer than 100 assets is annotated in full",
+   "ok": true
+  },
+  {
+   "check": "registered pilot.minimum",
+   "text": "with at least 100 assets",
+   "ok": true
+  },
+  {
+   "check": "W-H test length",
+   "text": "78,800",
+   "ok": true
+  },
+  {
+   "check": "W-H sampling time",
+   "text": "19.53125",
+   "ok": true
+  },
+  {
+   "check": "every prose number registered or allowed",
+   "text": "-",
+   "ok": true
+  },
+  {
+   "check": "origin and system",
+   "text": "data origin and system are stated in all six",
+   "ok": true
+  },
+  {
+   "check": "fidelity partial",
+   "text": "none provides a complete quantified uncertainty characterization",
+   "ok": true
+  },
+  {
+   "check": "no resolving PID",
+   "text": "No record has a persistent identifier that resolves to the audited unit",
+   "ok": true
+  },
+  {
+   "check": "terms",
+   "text": "and two state no reuse terms",
+   "ok": true
+  },
+  {
+   "check": "training",
+   "text": "Training is conditionally permitted for two records, both on a curator's reading of a general licence, and undetermined for four",
+   "ok": true
+  },
+  {
+   "check": "redistribution",
+   "text": "Redistribution is conditionally permitted for three, undetermined for two and prohibited without written authorization for one",
+   "ok": true
+  },
+  {
+   "check": "relations",
+   "text": "The only typed relations that resolve were generated by the open W--H lineage",
+   "ok": true
+  },
+  {
+   "check": "CQ7 v2 only",
+   "text": "Surrogate~v2 therefore matches CQ7 and fails CQ8",
+   "ok": true
+  },
+  {
+   "check": "central agreement (all providers available)",
+   "text": "With all providers available, the distributed answers equal those of a central evaluation",
+   "ok": true
+  },
+  {
+   "check": "scenarios match fixed expectations",
+   "text": "the answers and diagnostics equal those fixed in advance",
+   "ok": true
+  },
+  {
+   "check": "provider down",
+   "text": "the CQ8 answer for v2 becomes indeterminate",
+   "ok": true
+  },
+  {
+   "check": "OPTIMADE filters agree with the evaluator on the canonical records",
+   "text": "return the evaluator's outcome for every record and query",
+   "ok": true
+  },
+  {
+   "check": "periodic partial envelope test",
+   "text": "an adversarial test reproduces this case",
+   "ok": true
+  },
+  {
+   "check": "pilot includes interoperability (not conducted)",
+   "text": "Interoperability is tested with the same frozen query set",
+   "ok": true
+  },
+  {
+   "check": "conformance",
+   "text": "The first four are automated, and all",
+   "ok": true
+  },
+  {
+   "check": "Q4 extrema indeterminate",
+   "text": "so it stays indeterminate",
+   "ok": true
+  },
+  {
+   "check": "Q4 declared match",
+   "text": "The same interval declared as a continuous domain makes Q4 a match",
+   "ok": true
+  },
+  {
+   "check": "nominal",
+   "text": "leaves Q2--Q4 indeterminate",
+   "ok": true
+  },
+  {
+   "check": "table files",
+   "text": "\\input{tables/tab_queries}",
+   "ok": true
+  },
+  {
+   "check": "no 'rather than'",
+   "text": "rather than",
+   "ok": true
+  },
+  {
+   "check": "no 'instead of'",
+   "text": "instead of",
+   "ok": true
+  }
+ ],
+ "open_submission_gates": [
+  "Supplement DOI placeholder: reserve a Zenodo DOI and set \\SupplementDOI"
+ ],
+ "registry": "outputs/manuscript_numbers.json"
+}

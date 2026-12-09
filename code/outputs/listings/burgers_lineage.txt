@@ -1,0 +1,18 @@
+{
+ "model": "urn:fca:burgers:model:v2",
+ "revision-of": "urn:fca:burgers:model:v1",
+ "generated-by": {
+   "run": "urn:fca:burgers:run:training-v2",
+   "training-data": ["urn:fca:burgers:dataset:train-a", "urn:fca:burgers:dataset:train-b"]},
+ "trainingEnvelope": {
+   "rule": "E1",
+   "status": "complete",
+   "Re": [10.06, 49.92]},
+ "validation": {"run": "urn:fca:burgers:run:validation-v2", "validation-target": "urn:fca:burgers:model:v2", "input": "urn:fca:burgers:dataset:test", "record": "urn:fca:burgers:validation-record:v2"},
+ "regimeEvaluation": {
+   "band": [30.0, 45.0],
+   "n": 92,
+   "median": 0.0228,
+   "p90": 0.0843,
+   "fractionWithin": 0.4565,
+   "threshold": 0.02}}

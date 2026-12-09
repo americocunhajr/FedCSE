@@ -1,0 +1,11 @@
+{
+  "url": "https://zenodo.org/api/records/15174157/files/americocunhajr/BistableX-v1.0.0.zip/content",
+  "bytes": 774544443,
+  "expectedBytes": 774544443,
+  "publishedMD5": "md5:8037b878c60e30c88ccd685411f990bf",
+  "computedMD5": "8037b878c60e30c88ccd685411f990bf",
+  "computedSHA256": "6fc82dfd09e9b90ab7ba7ce1f368f82c896e4a285d5fce2864a7fdbd9a642b80",
+  "checksumVerified": true,
+  "verifiedUTC": "2026-10-09T17:50:16.414412+00:00",
+  "method": "streamed every source byte; full archive not retained in submission"
+}

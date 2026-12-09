@@ -1,0 +1,16 @@
+{
+ "scope": "new deterministic illustrative SIMP cantilever, not reproduction of TOP deposited run",
+ "maxAbsDensityDifference": {
+  "iter1": 0.0,
+  "iter10": 0.0,
+  "iter30": 0.0,
+  "iter100": 0.0
+ },
+ "maxRelativeComplianceDifference": 0.0,
+ "finalCompliance": 15.179370565448542,
+ "tolerances": {
+  "density": 1e-06,
+  "compliance": 1e-08
+ },
+ "passed": true
+}

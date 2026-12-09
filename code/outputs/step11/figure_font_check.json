@@ -1,0 +1,32 @@
+{
+ "figure1_problem_federation.pdf": {
+  "width_mm": 144.0,
+  "height_mm": 98.0,
+  "min_text_pt": 6.0,
+  "min_script_pt": null
+ },
+ "figure2_cross_asset_contract.pdf": {
+  "width_mm": 144.0,
+  "height_mm": 75.0,
+  "min_text_pt": 6.0,
+  "min_script_pt": null
+ },
+ "figure3_metadata_readiness.pdf": {
+  "width_mm": 144.0,
+  "height_mm": 166.0,
+  "min_text_pt": 6.0,
+  "min_script_pt": 4.2
+ },
+ "figure4_three_valued_query.pdf": {
+  "width_mm": 144.0,
+  "height_mm": 86.0,
+  "min_text_pt": 6.0,
+  "min_script_pt": 4.55
+ },
+ "figure5_surrogate_lineage.pdf": {
+  "width_mm": 144.0,
+  "height_mm": 109.0,
+  "min_text_pt": 6.0,
+  "min_script_pt": 4.2
+ }
+}

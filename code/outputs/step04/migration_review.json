@@ -1,0 +1,38 @@
+[
+  {
+    "record": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+    "source": "jhtdb_channel_v0.6.jsonld",
+    "source_sha256": "ea3cc20716c55ae396a591878b59288ba80feb4509f8d1cdf0d040d9e58c3279",
+    "reviewed": true,
+    "case": "JHTDB channel DNS",
+    "identity": "asserted",
+    "reproducibility": "none"
+  },
+  {
+    "record": "https://turbulence.pha.jhu.edu/Channel5200.aspx",
+    "source": "jhtdb_channel5200_v0.6.jsonld",
+    "source_sha256": "692ae51dd4c9425c76fe4372174e64c48f66139273daa8d47e28142d4d5ea4f0",
+    "reviewed": true,
+    "case": "JHTDB channel DNS",
+    "identity": "asserted",
+    "reproducibility": "none"
+  },
+  {
+    "record": "https://github.com/ISosnovik/top",
+    "source": "topopt_v0.6.jsonld",
+    "source_sha256": "3464972ffbc8f14ed376e1903ec2a0524a304fc06a83d0190b21f1b899d6efb5",
+    "reviewed": true,
+    "case": "TOP generation",
+    "identity": "none",
+    "reproducibility": "reconstructable"
+  },
+  {
+    "record": "https://doi.org/10.5281/zenodo.15174157",
+    "source": "bistablex_v0.6.jsonld",
+    "source_sha256": "b2cf180b2d85584ccf68a20030f8dfd926cb8597023381a7f82267818ae2c2bf",
+    "reviewed": true,
+    "case": "BistableX trial",
+    "identity": "asserted",
+    "reproducibility": "described"
+  }
+]

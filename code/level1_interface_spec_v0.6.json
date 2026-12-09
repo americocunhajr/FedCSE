@@ -1,0 +1,58 @@
+{
+  "interfaceVersion": "0.6.0",
+  "profileVersion": "0.8.0",
+  "profile": "urn:fca:profile:0.8.0",
+  "operations": [
+    "GET /capabilities",
+    "GET /assets/{id}",
+    "GET /assets?filter=..."
+  ],
+  "queryLanguage": "OPTIMADE filter language",
+  "propertyPrefix": "_eng_",
+  "internalAST": "outputs/step06/frozen_queries.json; internal serialization, not a wire grammar",
+  "relationPolicy": "provider-side denormalization",
+  "supportKinds": [
+    "range",
+    "uncertain",
+    "declared",
+    "envelope-complete",
+    "envelope-partial"
+  ],
+  "clauses": [
+    "eq",
+    "gte",
+    "within",
+    "overlaps",
+    "covers",
+    "envelope_covers",
+    "accuracy",
+    "exists",
+    "and",
+    "or",
+    "not"
+  ],
+  "materializedProperties": {
+    "_eng_acc_re_30_45_rl2_0p02": "empirical fraction of test samples with 30 <= Re <= 45 and relative L2 error <= 0.02, from the sample errors of the validation record; stamped in eng:denormalizedFrom"
+  },
+  "optimadeScope": "OPTIMADE filter syntax for a subset of clauses; parsed and translated with optimade-python-tools; agreement with the reference evaluator tested; not a conformant OPTIMADE API",
+  "execution": "local CLI",
+  "defaultWorld": "open",
+  "outcomes": [
+    "match",
+    "non-match",
+    "indeterminate"
+  ],
+  "querySpecification": "outputs/step06/frozen_queries.json",
+  "canonicalRoles": [
+    "generated-by",
+    "input",
+    "training-data",
+    "execution-environment",
+    "evaluation-benchmark",
+    "validation-target",
+    "derived-from",
+    "revision-of"
+  ],
+  "numericNormalization": "Inherited quantity normalization plus representation-aware range/uncertain support; external references require summaries.",
+  "legacyInterface": "v0.3 retained in manuscript folder as v28 audit history; not the active entry point"
+}

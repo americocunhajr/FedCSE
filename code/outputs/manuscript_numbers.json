@@ -1,0 +1,489 @@
+{
+ "wh.open_rmse": {
+  "text": "is 43.3~mV",
+  "value": 43.33478189513394,
+  "source": "outputs/step01/graph_checks.json#rmse_mV"
+ },
+ "wh.published": {
+  "text": "reports 43.4~mV",
+  "value": 43.4,
+  "source": "outputs/step01/metrics.json#published_rmse_mV (value reported by the source)"
+ },
+ "wh.matlab_prefix": {
+  "text": "used by that baseline gives 43.4~mV",
+  "value": 43.37,
+  "source": "outputs/step01/metrics.json#variants"
+ },
+ "wh.dlsim": {
+  "text": null,
+  "value": 43.33478189513394,
+  "source": "outputs/step01/graph_checks.json"
+ },
+ "wh.init": {
+  "text": "from the first 50 test samples, inputs and outputs",
+  "value": 50,
+  "source": "outputs/step01/metrics.json#initialization"
+ },
+ "wh.scored": {
+  "text": "computed on the remaining 78,750 samples",
+  "value": 78750,
+  "source": "outputs/step01/metrics.json#scored_test_samples"
+ },
+ "wh.edges": {
+  "text": "verify its eight relations",
+  "value": 8,
+  "source": "outputs/step01/graph_checks.json#open_edges_checked"
+ },
+ "wh.edges.caption": {
+  "text": "verify the eight open-workflow relations",
+  "value": 8,
+  "source": "outputs/step01/graph_checks.json#open_edges_checked"
+ },
+ "wh.amplitude": {
+  "text": "$[-2.93,2.89]$~V",
+  "value": [
+   -2.9331691419065464,
+   2.88784802207374
+  ],
+  "source": "outputs/step01/metrics.json#validity_domain.input_amplitude"
+ },
+ "wh.band": {
+  "text": "with 99\\% of input power in 50--8750~Hz",
+  "value": [
+   50.0,
+   8750.0
+  ],
+  "source": "outputs/step01/metrics.json#validity_domain.input_band"
+ },
+ "wh.outside": {
+  "text": "one test sample lies outside",
+  "value": 1,
+  "source": "outputs/step01/metrics.json"
+ },
+ "jhtdb.extrema": {
+  "text": "$[997.76,1000.67]$",
+  "value": [
+   997.7561,
+   1000.669
+  ],
+  "source": "outputs/step07/retau_summary.json"
+ },
+ "jhtdb.n": {
+  "text": "the 800 samples",
+  "value": 800,
+  "source": "outputs/step07/retau_summary.json#n"
+ },
+ "jhtdb.mean": {
+  "text": "time mean of 999.35 with standard uncertainty 0.28",
+  "value": 999.353655525,
+  "source": "JHTDB record, fidelity statement"
+ },
+ "jhtdb.tau": {
+  "text": "is 137 samples, so the window holds about 5.8 independent samples",
+  "value": 137.34303986687928,
+  "source": "JHTDB record, fidelity statement"
+ },
+ "burgers.samples": {
+  "text": "for 1,190 parameter samples",
+  "value": 1190,
+  "source": "outputs/surrogate/results.json#design"
+ },
+ "burgers.design": {
+  "text": "Split~A holds 400 samples with $Re\\in[10,25]$, split~B 400 samples with $Re\\in[25,50]$ and the test split 390 independent samples with $Re\\in[10,75]$",
+  "value": {
+   "train-a": {
+    "n": 400,
+    "re": [
+     10.0,
+     25.0
+    ]
+   },
+   "train-b": {
+    "n": 400,
+    "re": [
+     25.0,
+     50.0
+    ]
+   },
+   "test": {
+    "n": 390,
+    "re": [
+     10.0,
+     75.0
+    ]
+   }
+  },
+  "source": "outputs/surrogate/results.json#design"
+ },
+ "burgers.refinement": {
+  "text": "For eight samples per split and the 16 samples with the largest $Re$, doubling $N$, halving $\\Delta t$, or both change the stored fields by at most $6.0\\times10^{-6}$ in relative $L_2$ norm",
+  "value": 6.015222909316239e-06,
+  "source": "outputs/surrogate/results.json#refinement"
+ },
+ "burgers.time": {
+  "text": null,
+  "value": 4.0418129660021416e-08,
+  "source": "outputs/surrogate/results.json#refinement.summary"
+ },
+ "burgers.replay": {
+  "text": "A replay of eight samples reproduces the archived fields exactly",
+  "value": 0.0,
+  "source": "outputs/surrogate/results.json#replay"
+ },
+ "burgers.envelopes": {
+  "text": "$Re\\in[10.06,24.96]$ for v1 and $Re\\in[10.06,49.92]$ for v2",
+  "value": [
+   [
+    10.057617281538382,
+    24.958876423662893
+   ],
+   [
+    10.057617281538382,
+    49.922600450173775
+   ]
+  ],
+  "source": "outputs/surrogate/results.json#envelope"
+ },
+ "burgers.val.v1": {
+  "text": "0.68\\% [0.48, 0.87] (95\\% bootstrap interval) inside its envelope and 29\\% [25, 32] outside",
+  "value": {
+   "inside": {
+    "n": 89,
+    "median": 0.006786129778210246,
+    "p90": 0.02030761481936907,
+    "ci95": [
+     0.004788464661351233,
+     0.008731283840885399
+    ]
+   },
+   "outside": {
+    "n": 301,
+    "median": 0.2935653273826285,
+    "p90": 0.5925747607583662,
+    "ci95": [
+     0.24943859771825044,
+     0.32065145726084343
+    ]
+   },
+   "outsideRe": [
+    10.045763478643325,
+    74.76425088062064
+   ]
+  },
+  "source": "outputs/surrogate/results.json#validation.v1"
+ },
+ "burgers.val.v2": {
+  "text": "v2 has 1.2\\% [1.0, 1.4] inside and 13\\% [11, 15] outside",
+  "value": {
+   "inside": {
+    "n": 235,
+    "median": 0.01151280934463723,
+    "p90": 0.05121461781891725,
+    "ci95": [
+     0.010114693420422486,
+     0.014383765262325
+    ]
+   },
+   "outside": {
+    "n": 155,
+    "median": 0.13394486747463552,
+    "p90": 0.29365699528773526,
+    "ci95": [
+     0.11348366613602985,
+     0.152212740587019
+    ]
+   },
+   "outsideRe": [
+    10.045763478643325,
+    74.76425088062064
+   ]
+  },
+  "source": "outputs/surrogate/results.json#validation.v2"
+ },
+ "burgers.test_n": {
+  "text": "on the 390 test samples",
+  "value": 390,
+  "source": "outputs/surrogate/results.json#validation"
+ },
+ "fig4.Q4": {
+  "text": "Q4, $[999,999.5]$",
+  "value": [
+   999.0,
+   999.5
+  ],
+  "source": "code/figures.py#BANDS"
+ },
+ "cq8.band": {
+  "text": "$30\\leq Re\\leq45$",
+  "value": [
+   30.0,
+   45.0
+  ],
+  "source": "outputs/surrogate/figure5_data.json#regime.v2.band"
+ },
+ "cq8.v2": {
+  "text": "On the 92 test samples in the band, v2 has a median error of 2.3\\% [1.6, 2.7], a 90th percentile of 8.4\\% and a maximum of 15.3\\%, and 42 predictions (45.7\\%; Wilson 95\\% interval [35.9, 55.8]) lie within 2\\%",
+  "value": {
+   "parameter": "eng:reynoldsNumber",
+   "band": [
+    30.0,
+    45.0
+   ],
+   "n": 92,
+   "median": 0.02284374137010794,
+   "medianInterval95": [
+    0.016320009697464596,
+    0.027093060883261896
+   ],
+   "p90": 0.08433545303556213,
+   "max": 0.15288071776095488,
+   "threshold": 0.02,
+   "countWithin": 42,
+   "fractionWithin": 0.45652173913043476,
+   "fractionInterval95": [
+    0.35852667216525175,
+    0.5580021442943673
+   ],
+   "fractionIntervalMethod": "Wilson score interval (independent test samples)"
+  },
+  "source": "outputs/surrogate/figure5_data.json#regime.v2"
+ },
+ "cq8.v1": {
+  "text": "with 1.1\\% of predictions within",
+  "value": 0.010869565217391304,
+  "source": "outputs/surrogate/figure5_data.json#regime.v1"
+ },
+ "cq8.requirement": {
+  "text": "at least 90\\% of the test predictions in the band must have relative error at most 2\\%",
+  "value": {
+   "threshold": 0.02,
+   "fraction": 0.9
+  },
+  "source": "outputs/surrogate/figure5_data.json#requirement"
+ },
+ "cq8.life": {
+  "text": null,
+  "value": 0.45652173913043476,
+  "source": "outputs/surrogate/figure5_data.json#regime.v2"
+ },
+ "abstract.cq8": {
+  "text": null,
+  "value": 0.45652173913043476,
+  "source": "outputs/surrogate/figure5_data.json#regime.v2"
+ },
+ "caption.cq8n": {
+  "text": "Statistics of the 92 test samples in the band",
+  "value": 92,
+  "source": "outputs/surrogate/figure5_data.json#regime.v2.n"
+ },
+ "control.band": {
+  "text": "median error of 2.64\\% $\\pm$ 0.33\\% (mean $\\pm$ standard deviation over seeds; range 2.05--3.17\\%) and 41.1\\% $\\pm$ 4.7\\% of predictions within",
+  "value": {
+   "median_cq7_band": {
+    "mean": 0.026368799582368818,
+    "sd": 0.0032796243384811386,
+    "min": 0.02049464555913855,
+    "max": 0.03169379203470872
+   },
+   "p90_cq7_band": {
+    "mean": 0.09363123420231653,
+    "sd": 0.013371170868910088,
+    "min": 0.07131434403062338,
+    "max": 0.12351632300156698
+   },
+   "fraction_within_cq7_band": {
+    "mean": 0.4108695652173913,
+    "sd": 0.04690594879038336,
+    "min": 0.34782608695652173,
+    "max": 0.4891304347826087
+   },
+   "median_re_10_25": {
+    "mean": 0.010465977784155343,
+    "sd": 0.0010617879757371044,
+    "min": 0.008318763937051533,
+    "max": 0.012082047504811583
+   }
+  },
+  "source": "outputs/surrogate/results.json#control.summary"
+ },
+ "control.seeds": {
+  "text": "Ten fits on 400 samples",
+  "value": 10,
+  "source": "outputs/surrogate/results.json#control"
+ },
+ "control.v1band": {
+  "text": "whose band median is 11.8\\%",
+  "value": 0.11763463338761852,
+  "source": "outputs/surrogate/figure5_data.json#regime.v1.median"
+ },
+ "control.v2band": {
+  "text": null,
+  "value": 0.02284374137010794,
+  "source": "outputs/surrogate/figure5_data.json#regime.v2.median"
+ },
+ "control.low": {
+  "text": null,
+  "value": {
+   "mean": 0.010465977784155343,
+   "sd": 0.0010617879757371044,
+   "min": 0.008318763937051533,
+   "max": 0.012082047504811583
+  },
+  "source": "outputs/surrogate/results.json#control.summary.median_re_10_25"
+ },
+ "burgers.records": {
+  "text": "Fourteen records describe the lineage",
+  "value": 14,
+  "source": "outputs/surrogate/results.json#records"
+ },
+ "fig5.example": {
+  "text": "$Re=41.2$",
+  "value": 41.24171075468297,
+  "source": "outputs/surrogate/figure5_data.json#example"
+ },
+ "records.conformance": {
+  "text": "all 29 canonical records pass them",
+  "value": 29,
+  "source": "outputs/step06/query_results.json#record_count"
+ },
+ "records.das": {
+  "text": "the 29 canonical records",
+  "value": 29,
+  "source": "outputs/step06/query_results.json#record_count"
+ },
+ "federation.two": {
+  "text": "a two-provider run (464 record--query comparisons agree)",
+  "value": 464,
+  "source": "outputs/step06/federation_check.json"
+ },
+ "federation.three": {
+  "text": "In each of nine tested scenarios",
+  "value": 9,
+  "source": "outputs/federation/lineage_federation.json#scenarios"
+ },
+ "conformance.adversarial": {
+  "text": "Twenty adversarial tests",
+  "value": 20,
+  "source": "tests/test_adversarial.py"
+ },
+ "rocrate.extensions": {
+  "text": "Six terms were carried as profile extensions",
+  "value": 6,
+  "source": "outputs/rocrate/check.json#extensions"
+ },
+ "readiness.enrichment": {
+  "text": "Thirteen of the 120 cells rest on curator-computed or newly generated evidence",
+  "value": [
+   13,
+   120
+  ],
+  "source": "outputs/step11/readiness_from_records.json#enrichment"
+ },
+ "pilot.version": {
+  "text": "A draft protocol (version~0.5, not registered)",
+  "value": "0.5",
+  "source": "manuscript/pilot_statistics_plan.json#version"
+ },
+ "pilot.annotators": {
+  "text": "At least three independent",
+  "value": 3,
+  "source": "manuscript/pilot_statistics_plan.json#design"
+ },
+ "pilot.census": {
+  "text": "fewer than 100 assets is annotated in full",
+  "value": 100,
+  "source": "manuscript/pilot_statistics_plan.json#design.censusBelow"
+ },
+ "pilot.minimum": {
+  "text": "with at least 100 assets",
+  "value": 100,
+  "source": "manuscript/pilot_statistics_plan.json#design.stratifiedMinimum"
+ },
+ "pilot.rare": {
+  "text": null,
+  "value": 10,
+  "source": "manuscript/pilot_statistics_plan.json#E2"
+ },
+ "tests.count": {
+  "text": null,
+  "value": 97,
+  "source": "outputs/validation.json#tests_run"
+ },
+ "queries.CQ1": {
+  "text": null,
+  "value": {
+   "match": 1,
+   "indeterminate": 0,
+   "non-match": 28
+  },
+  "source": "outputs/step06/query_results.json"
+ },
+ "queries.CQ2": {
+  "text": null,
+  "value": {
+   "match": 5,
+   "indeterminate": 0,
+   "non-match": 24
+  },
+  "source": "outputs/step06/query_results.json"
+ },
+ "queries.CQ3": {
+  "text": null,
+  "value": {
+   "match": 4,
+   "indeterminate": 0,
+   "non-match": 25
+  },
+  "source": "outputs/step06/query_results.json"
+ },
+ "queries.CQ4": {
+  "text": null,
+  "value": {
+   "match": 0,
+   "indeterminate": 0,
+   "non-match": 29
+  },
+  "source": "outputs/step06/query_results.json"
+ },
+ "queries.CQ5": {
+  "text": null,
+  "value": {
+   "match": 0,
+   "indeterminate": 0,
+   "non-match": 29
+  },
+  "source": "outputs/step06/query_results.json"
+ },
+ "queries.CQ6": {
+  "text": null,
+  "value": {
+   "match": 5,
+   "indeterminate": 1,
+   "non-match": 23
+  },
+  "source": "outputs/step06/query_results.json"
+ },
+ "queries.CQ7": {
+  "text": null,
+  "value": {
+   "match": 1,
+   "indeterminate": 0,
+   "non-match": 28
+  },
+  "source": "outputs/step06/query_results.json"
+ },
+ "queries.CQ8": {
+  "text": null,
+  "value": {
+   "match": 0,
+   "indeterminate": 0,
+   "non-match": 29
+  },
+  "source": "outputs/step06/query_results.json"
+ },
+ "federation.two.agree": {
+  "text": null,
+  "value": true,
+  "source": "outputs/step06/federation_check.json#all_agree"
+ }
+}

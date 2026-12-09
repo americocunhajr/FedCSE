@@ -1,0 +1,15 @@
+{
+ "version": "0.1",
+ "community": "turbulence databases",
+ "parameters": {
+  "frictionReynoldsNumber": {
+   "label": "friction Reynolds number Re_tau",
+   "quantityKind": "qk:ReynoldsNumber",
+   "definition": "Re_tau = u_tau h / nu, with h the channel half-height",
+   "unit": "UNITLESS",
+   "kind": "interval"
+  }
+ },
+ "namespace": "urn:dce:domain-extension:turbulence:0.1",
+ "name": "turbulence"
+}

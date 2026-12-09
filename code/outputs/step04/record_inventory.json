@@ -1,0 +1,9 @@
+{
+  "records": 29,
+  "validationErrors": [],
+  "canonicalization": [
+    "C3 urn:fca:burgers:validation-record:v1 --validates--> urn:fca:burgers:model:v1  moved to run urn:fca:burgers:run:validation-v1",
+    "C3 urn:fca:burgers:validation-record:v2 --validates--> urn:fca:burgers:model:v2  moved to run urn:fca:burgers:run:validation-v2"
+  ],
+  "isSyntheticDemo": false
+}

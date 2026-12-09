@@ -1,0 +1,7 @@
+{
+ "version": "0.1",
+ "community": "strong-motion seismology",
+ "parameters": {},
+ "namespace": "urn:dce:domain-extension:strong-motion-seismology:0.1",
+ "name": "strong-motion-seismology"
+}

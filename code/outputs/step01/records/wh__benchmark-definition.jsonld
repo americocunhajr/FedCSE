@@ -1,0 +1,29 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:wh:benchmark-definition",
+  "@type": "eng:benchmark-definition",
+  "dcterms:conformsTo": "urn:fca:profile:0.7.0-draft",
+  "eng:profileVersion": "0.7.0-draft",
+  "eng:title": "W-H benchmark: official split and free-run RMSE",
+  "eng:relations": [],
+  "eng:split": {
+    "estimation": [
+      5200,
+      105200
+    ],
+    "test": [
+      105200,
+      184000
+    ],
+    "indexing": "raw samples, half-open [start, end)"
+  },
+  "eng:metric": "free-run RMSE; first 50 test samples initialise the state",
+  "eng:loader": "nonlinear_benchmarks 1.0.1"
+}

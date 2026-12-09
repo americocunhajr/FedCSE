@@ -1,0 +1,152 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:wh:benchmark-result",
+  "@type": "eng:benchmark-result",
+  "dcterms:conformsTo": "urn:fca:profile:0.8.0",
+  "eng:profileVersion": "0.8.0",
+  "eng:title": "Test RMSE of the open LTI model",
+  "eng:relations": [
+    {
+      "eng:role": "generated-by",
+      "eng:target": "urn:fca:wh:run:evaluation",
+      "eng:resolution": "local"
+    }
+  ],
+  "eng:value": 43.3,
+  "eng:unit": "unit:MilliV",
+  "eng:isSyntheticDemo": false,
+  "eng:assetType": "benchmark-result",
+  "eng:macro": {
+    "data_origin": {
+      "status": "unknown",
+      "value": null
+    },
+    "system": {
+      "status": "unknown",
+      "value": null
+    },
+    "domain_of_definition": {
+      "status": "unknown",
+      "value": null
+    },
+    "discretization_or_sampling": {
+      "status": "unknown",
+      "value": null
+    },
+    "forcing": {
+      "status": "unknown",
+      "value": null
+    },
+    "quantities": {
+      "status": "unknown",
+      "value": null
+    },
+    "fidelity_and_uncertainty": {
+      "status": "unknown",
+      "value": null
+    },
+    "regime_and_parameter_domain": {
+      "status": "unknown",
+      "value": null
+    },
+    "volume_and_format": {
+      "status": "unknown",
+      "value": null
+    },
+    "intended_tasks": {
+      "status": "unknown",
+      "value": null
+    }
+  },
+  "eng:steward": [
+    {
+      "schema:name": "Americo Cunha Jr",
+      "schema:identifier": "https://orcid.org/0000-0002-8342-0363"
+    }
+  ],
+  "eng:versionLifecycle": {
+    "eng:status": "versioned-active",
+    "eng:version": "1.0.0"
+  },
+  "eng:accessAndTerms": {
+    "eng:visibility": "public",
+    "eng:termsStatus": "explicit-license",
+    "eng:license": "https://creativecommons.org/licenses/by/4.0/",
+    "eng:trainingUse": "conditional-permission",
+    "eng:redistribution": "conditional-permission",
+    "eng:note": "Supplementary records, model parameters and results: CC BY 4.0; code: MIT licence.",
+    "eng:sourceTerms": {
+      "eng:termsStatus": "explicit-license",
+      "eng:license": "https://creativecommons.org/licenses/by/4.0/",
+      "eng:source": null,
+      "eng:archivedCopy": null,
+      "eng:statement": "Supplementary records, model parameters and results: CC BY 4.0; code: MIT licence."
+    },
+    "eng:useAssessments": [
+      {
+        "eng:activity": "model-training",
+        "eng:status": "conditional-permission",
+        "eng:conditions": [
+          "attribution (CC BY 4.0)"
+        ],
+        "eng:interpretation": {
+          "eng:status": "source-statement",
+          "eng:reason": "Licence of a record produced in this work.",
+          "eng:evidence": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      },
+      {
+        "eng:activity": "redistribution",
+        "eng:status": "conditional-permission",
+        "eng:conditions": [
+          "attribution (CC BY 4.0)"
+        ],
+        "eng:interpretation": {
+          "eng:status": "source-statement",
+          "eng:reason": "Licence of a record produced in this work.",
+          "eng:evidence": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      }
+    ],
+    "eng:legacyFlags": {
+      "eng:trainingUse": "permitted",
+      "eng:redistribution": "permitted"
+    }
+  },
+  "eng:identity": {
+    "eng:mode": "local-annotation",
+    "eng:assetUri": "urn:fca:wh:benchmark-result",
+    "eng:strength": "annotation",
+    "eng:note": "Resolves inside the supplementary package; becomes a direct PID when the package DOI is assigned."
+  },
+  "eng:originSummary": {
+    "eng:class": "single",
+    "eng:origins": [
+      "experiment"
+    ],
+    "eng:basis": "inherited from the lineage graph; the graph is authoritative"
+  },
+  "eng:dataOrigin": "experiment",
+  "eng:termsStatus": "explicit-license",
+  "eng:trainingUse": "conditional-permission",
+  "eng:lifecycle": "versioned-active",
+  "eng:identityStrength": "annotation",
+  "eng:generatingResolution": "local",
+  "eng:benchmarkResolution": "local",
+  "eng:denormalizedFrom": [
+    {
+      "eng:property": "eng:benchmarkResolution",
+      "eng:source": "urn:fca:wh:run:evaluation",
+      "eng:sourceVersion": "1.0.0"
+    }
+  ]
+}

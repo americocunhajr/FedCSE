@@ -1,0 +1,22 @@
+{
+  "dataset": [
+    "https://www.nonlinearbenchmark.org/benchmarks/wiener-hammerstein"
+  ],
+  "benchmarkDefinition": "urn:dce:worked-example:wh-definition",
+  "evaluationActivity": "urn:dce:worked-example:wh-evaluation-2026",
+  "result": "urn:dce:worked-example:wh-baseline-lti-ss",
+  "traceableLocalGraph": true,
+  "sourcePublication": "https://doi.org/10.1017/dce.2026.10067",
+  "sourceValueExtraction": "recomputed from retrieved publication, not expected-output JSON",
+  "sourceRunPIDVerified": false,
+  "baselineComputationallyReproduced": false,
+  "limitations": [
+    "MATLAB training indices 1:105200 include 5200 initial samples discarded by official loader; full-sequence lsim before scoring test. No unqualified comparability claim.",
+    "MATLAB ssest / System Identification Toolbox unavailable; local graph URNs are annotation identities, not externally registered source-run identifiers"
+  ],
+  "metricSmokeCheck": {
+    "method": "zero-output predictor only; not the 43.4 mV baseline",
+    "RMSE_mV": 247.20421454468377,
+    "modifiedOnlyInitializationRMSE_V": 0.0
+  }
+}

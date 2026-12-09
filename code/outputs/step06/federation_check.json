@@ -1,0 +1,139 @@
+{
+  "providers": {
+    "A (simulation, flat rows)": 17,
+    "B (laboratory and field, nested documents)": 12
+  },
+  "outcome_comparisons": 464,
+  "all_agree": true,
+  "checks": [
+    {
+      "world": "open",
+      "query": "CQ1",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 1,
+      "indeterminate": 0
+    },
+    {
+      "world": "open",
+      "query": "CQ2",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 5,
+      "indeterminate": 0
+    },
+    {
+      "world": "open",
+      "query": "CQ3",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 4,
+      "indeterminate": 0
+    },
+    {
+      "world": "open",
+      "query": "CQ4",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 0,
+      "indeterminate": 0
+    },
+    {
+      "world": "open",
+      "query": "CQ5",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 0,
+      "indeterminate": 0
+    },
+    {
+      "world": "open",
+      "query": "CQ6",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 5,
+      "indeterminate": 1
+    },
+    {
+      "world": "open",
+      "query": "CQ7",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 1,
+      "indeterminate": 0
+    },
+    {
+      "world": "open",
+      "query": "CQ8",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 0,
+      "indeterminate": 0
+    },
+    {
+      "world": "closed",
+      "query": "CQ1",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 1,
+      "indeterminate": 0
+    },
+    {
+      "world": "closed",
+      "query": "CQ2",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 5,
+      "indeterminate": 0
+    },
+    {
+      "world": "closed",
+      "query": "CQ3",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 4,
+      "indeterminate": 0
+    },
+    {
+      "world": "closed",
+      "query": "CQ4",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 0,
+      "indeterminate": 0
+    },
+    {
+      "world": "closed",
+      "query": "CQ5",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 0,
+      "indeterminate": 0
+    },
+    {
+      "world": "closed",
+      "query": "CQ6",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 5,
+      "indeterminate": 1
+    },
+    {
+      "world": "closed",
+      "query": "CQ7",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 1,
+      "indeterminate": 0
+    },
+    {
+      "world": "closed",
+      "query": "CQ8",
+      "disagreements": [],
+      "match_set_jaccard": 1.0,
+      "matches": 0,
+      "indeterminate": 0
+    }
+  ],
+  "scope": "two providers with different local formats and separate adapters and backends, on one machine; adapters written by one author; no cross-provider relation"
+}

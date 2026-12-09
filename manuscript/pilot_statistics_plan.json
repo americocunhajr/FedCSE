@@ -1,0 +1,97 @@
+{
+  "version": "0.5",
+  "status": "draft protocol; not registered",
+  "draftDate": "2026-12-07",
+  "freeze": {
+    "rule": "Profile, interface, competency queries, sampling frame and analysis rules are frozen at registration, before the first independent annotation.",
+    "freezeDate": null,
+    "artifacts": {
+      "profile": "0.8.0",
+      "interface": "0.6.0",
+      "querySet": "cq-v0.6",
+      "queryFile": "code/competency_queries_cq-v0.6.json",
+      "queryFileSha256": "a6e3402261325ad9a5e1388d509c33a9ed5752d64918248d0b509324cd3998c9"
+    }
+  },
+  "registration": {
+    "targetRegistry": "OSF Registries",
+    "status": "not registered",
+    "registrationDate": null,
+    "persistentUrl": null
+  },
+  "questions": {
+    "agreement": "Do independent annotators produce the same records and query answers before adjudication?",
+    "interoperability": "Do independently written adapters, operated by different institutions, return the same answers and diagnostics as a central evaluation of the same records?",
+    "correctness": "Do annotations agree with reference annotations adjudicated from source evidence?",
+    "utility": "Does profile-assisted discovery improve reuse decisions over conventional repository search?",
+    "curationCost": "What effort does annotation require? Untested in this paper."
+  },
+  "design": {
+    "annotatorsPerAsset": 3,
+    "annotatorEligibility": "Research or engineering experience in the CSE domain of the asset.",
+    "annotatorExclusion": "Contributors to the profile, schema, competency queries or reference annotations.",
+    "independence": "No communication between annotators about assets; asset order randomized per annotator.",
+    "samplingUnit": "the record of one asset",
+    "frame": "Frozen inventory of eligible public assets exposed by the participating repositories of one domain.",
+    "censusBelow": 100,
+    "stratifiedMinimum": 100,
+    "strata": ["repository maturity", "data origin"],
+    "sampleSizeRule": "For frames of at least 100 assets, the final sample size is justified before registration by simulation targeting a 95% interval half-width of at most 0.10 for Gwet's AC1 of conditional-field activation; minimum 100 assets.",
+    "replacement": "Only assets found ineligible under the pre-specified eligibility rules are replaced; every replacement is documented."
+  },
+  "primaryEndpoints": [
+    {"id": "E1", "name": "Mandatory-field agreement", "statistic": "raw agreement", "threshold": 0.95, "direction": ">=",
+     "denominator": "(asset, mandatory field) pairs; agreement when all annotators record the same presence status"},
+    {"id": "E2", "name": "Conditional-field activation", "statistic": "Gwet's AC1, lower 95% bound", "threshold": 0.80, "direction": ">=",
+     "denominator": "(asset, conditional field) pairs",
+     "complementary": ["Fleiss' kappa", "Brennan-Prediger coefficient"],
+     "rareActivation": "Fields activated in fewer than 10 pairs are reported descriptively with their prevalence and excluded from the acceptance decision."},
+    {"id": "E3", "name": "Quantity concordance", "statistic": "proportion concordant after unit normalization", "threshold": 0.95, "direction": ">=",
+     "denominator": "(asset, quantity) pairs recorded by at least one annotator",
+     "tolerances": {"exact": "relative difference <= 1e-9 after unit normalization",
+                    "approximate": "difference within the declared precision of the source",
+                    "interval": "both bounds within relative 1e-6; closure identical",
+                    "value-with-uncertainty": "values within relative 1e-6 and identical uncertainty type"}},
+    {"id": "E4", "name": "Relation-role disagreement", "statistic": "proportion of disagreeing pairs", "threshold": 0.10, "direction": "<=",
+     "denominator": "(asset, target) pairs for which at least one annotator records a typed relation, after canonicalization"},
+    {"id": "E5", "name": "Query-set agreement", "statistic": "mean pairwise Jaccard similarity of answer sets", "threshold": 0.90, "direction": ">=",
+     "denominator": "(query, annotator pair, outcome class) triples with at least one non-empty set",
+     "emptyEmpty": "Pairs in which both answer sets are empty are excluded from the mean and reported separately as counts.",
+     "outcomeClasses": ["match", "non-match", "indeterminate"]}
+  ],
+  "inference": {
+    "resampling": "Bootstrap of complete assets within strata (10,000 replicates, percentile intervals).",
+    "clustering": "Sensitivity analysis with a two-stage bootstrap: repositories, then assets within repositories.",
+    "annotatorEffects": "Leave-one-annotator-out sensitivity analysis.",
+    "dependence": "All fields of an asset are resampled together; no field-level independence is assumed."
+  },
+  "correctness": {
+    "reference": "After the primary agreement analysis, an adjudicator who did not contribute to the profile or queries builds reference annotations from source evidence.",
+    "report": "Accuracy of each annotator against the reference, separately for positive, negative and indeterminate query outcomes.",
+    "separation": "Agreement before adjudication is not evidence of correctness."
+  },
+  "interoperability": {
+    "status": "proposed design; not conducted",
+    "adapters": "At least two institutions that did not contribute to the profile each write an adapter for their own repository from the published interface specification alone and serve their records from their own infrastructure.",
+    "queries": "The frozen query set of the protocol.",
+    "comparison": "Answers and diagnostics returned through the registry are compared with a central evaluation of a snapshot of the same records, per adapter and per outcome class (match, non-match, indeterminate).",
+    "crossInstitution": "A record mirrored at several institutions must receive the same answer and diagnostic at each.",
+    "criterion": "The evaluation is deterministic: every disagreement counts as a defect and is traced to the adapter, the record or the specification before any correction.",
+    "report": "Number and proportion of disagreeing (record, query) pairs per adapter and per outcome class, with their causes."
+  },
+  "utility": {
+    "status": "proposed design",
+    "design": "Randomized crossover: each participant completes matched reuse-decision tasks with conventional repository search and with profile-assisted discovery, in counterbalanced order, on distinct task sets stratified by difficulty.",
+    "correctDecisions": "Defined from adjudicated references before any participant session.",
+    "outcomes": ["decision correctness", "time to decision", "sources consulted"]
+  },
+  "curationCost": {
+    "status": "untested research question",
+    "recordedFields": ["source-search time", "active annotation time", "sources consulted", "unresolved fields", "validation corrections", "maintenance or update effort"],
+    "note": "Compactness is a structural property of the profile, not evidence of low curation cost."
+  },
+  "changes": "Any change after the freeze creates a new protocol version and requires a complete re-run.",
+  "revisions": [
+    {"version": "0.5", "date": "2026-12-07", "change": "Interoperability added: independently written adapters at different institutions and cross-institutional consistency of answers."}
+  ]
+}

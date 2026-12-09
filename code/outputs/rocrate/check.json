@@ -1,0 +1,27 @@
+{
+  "parsedBy": "ro-crate-py",
+  "entities": 18,
+  "createActions": 2,
+  "profile": "https://w3id.org/ro/wfrun/process/0.5",
+  "problems": [],
+  "passed": true,
+  "inherited": [
+    "CreateAction",
+    "object",
+    "result",
+    "instrument",
+    "softwareRequirements",
+    "isBasedOn",
+    "conformsTo",
+    "hasPart",
+    "prov:wasRevisionOf"
+  ],
+  "extensions": [
+    "eng:trainingData",
+    "eng:validationTarget",
+    "eng:executionEnvironment",
+    "eng:trainingEnvelope",
+    "eng:regimeEvaluation",
+    "eng:sha256"
+  ]
+}

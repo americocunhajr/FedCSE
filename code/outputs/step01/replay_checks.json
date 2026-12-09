@@ -1,0 +1,32 @@
+{
+  "isSyntheticDemo": false,
+  "models": [
+    {
+      "prefix": "loader_prefix",
+      "method": "subspace",
+      "replayed_rmse_mV": 43.33526142689993,
+      "prediction_max_abs_difference_V": 6.52722320637622e-12
+    },
+    {
+      "prefix": "loader_prefix",
+      "method": "output_error",
+      "replayed_rmse_mV": 43.33478189511334,
+      "prediction_max_abs_difference_V": 2.4424906541753444e-13
+    },
+    {
+      "prefix": "matlab_prefix",
+      "method": "subspace",
+      "replayed_rmse_mV": 43.37022427065999,
+      "prediction_max_abs_difference_V": 7.1449512972776574e-12
+    },
+    {
+      "prefix": "matlab_prefix",
+      "method": "output_error",
+      "replayed_rmse_mV": 43.36726663192579,
+      "prediction_max_abs_difference_V": 9.094947017729282e-13
+    }
+  ],
+  "records_valid": true,
+  "record_count": 9,
+  "data_sha256": "096e6128687efb664d146d28fc17db4c5a94f247c4b3a2e451319be1efb25ae2"
+}

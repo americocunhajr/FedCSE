@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the paper and this repository."
+title: "FedCSE: supplement to Federated computational assets as basic infrastructure for data-driven science and engineering"
+version: 1.2.0
+license: MIT
+repository-code: "https://github.com/americocunhajr/FedCSE"
+authors:
+  - family-names: "Cunha Jr"
+    given-names: "Americo"
+    orcid: "https://orcid.org/0000-0002-8342-0363"
+    affiliation: "National Laboratory for Scientific Computing (LNCC); Rio de Janeiro State University (UERJ)"
+keywords:
+  - data-driven science and engineering
+  - federated infrastructure
+  - provenance
+  - surrogate models
+  - scientific machine learning
+# doi: add the Zenodo DOI here and in the manuscript (\SupplementDOI) once it is reserved.

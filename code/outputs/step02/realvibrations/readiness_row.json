@@ -1,0 +1,28 @@
+{
+  "repository": "Real Vibrations",
+  "record_id": "urn:fca:realvibrations:rv-000145",
+  "case": "record-audit",
+  "data_origin": "field-monitoring",
+  "cells": {
+    "identity": "partial",
+    "version": "partial",
+    "terms_stated": "supported",
+    "training_use": "partial",
+    "redistribution": "absent",
+    "domain_extension": "supported",
+    "relations": "absent",
+    "fixity": "not-assessed",
+    "run_identity": "partial",
+    "reproducibility": "partial"
+  },
+  "evidence_values": {
+    "run_identity": "asserted",
+    "reproducibility": "described"
+  },
+  "macro_coverage": {
+    "supported": 6,
+    "partial": 4,
+    "assessed": 10,
+    "total": 10
+  }
+}

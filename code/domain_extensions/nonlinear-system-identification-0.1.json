@@ -1,0 +1,28 @@
+{
+ "version": "0.1",
+ "community": "nonlinear system identification benchmarks",
+ "parameters": {
+  "inputAmplitude": {
+   "label": "input amplitude",
+   "quantityKind": "qk:Voltage",
+   "definition": "instantaneous input voltage u(t)",
+   "unit": "V",
+   "kind": "interval",
+   "conversions": {
+    "MilliV": 0.001
+   }
+  },
+  "inputBand": {
+   "label": "input frequency band",
+   "quantityKind": "qk:Frequency",
+   "definition": "band holding 99 % of the input power",
+   "unit": "HZ",
+   "kind": "interval",
+   "conversions": {
+    "KiloHZ": 1000.0
+   }
+  }
+ },
+ "namespace": "urn:dce:domain-extension:nonlinear-system-identification:0.1",
+ "name": "nonlinear-system-identification"
+}

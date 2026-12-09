@@ -1,0 +1,431 @@
+{
+  "rules": {
+    "M1": "profile version and IRI 0.8.0",
+    "M2": "macro and readiness key for regime and parameter domain",
+    "M3": "W-H validity domain becomes a training-input envelope",
+    "M4": "rights flags become use assessments; status vocabulary reviewed",
+    "M5": "origin summary from lineage; compact origin only when complete",
+    "M6": "evidence origin of every readiness judgment",
+    "M7": "audited unit of each audited record",
+    "M8": "rule-E1 training envelopes recomputed after governance",
+    "M9": "checksum-verified integrity states name their verification evidence",
+    "M10": "corrections of statements that the archived source does not support (logged)"
+  },
+  "records": [
+    {
+      "record": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "corrections": [
+        {
+          "old": "ODC-By 1.0",
+          "new": "ODC-By",
+          "occurrences": 1,
+          "evidence": "manuscript/audit/sources/jhtdb_terms.html names the Open Data Commons Attribution License (ODC-By) and links http://opendatacommons.org/licenses/by/ without a version"
+        }
+      ]
+    },
+    {
+      "record": "https://turbulence.pha.jhu.edu/Channel5200.aspx",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "https://github.com/ISosnovik/top",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "https://doi.org/10.5281/zenodo.15174157",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:wh:benchmark-definition",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:wh:benchmark-result",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:wh:benchmark-result:published",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:wh:dataset",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:wh:environment",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:wh:run:evaluation",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:wh:run:published-evaluation",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:wh:run:training",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:wh:trained-model",
+      "rules": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:realvibrations:rv-000145",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:dataset:solver-output",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:dataset:test",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:dataset:train-a",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:dataset:train-b",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:environment",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:model:v1",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:model:v2",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:run:simulation",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:run:training-v1",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:run:training-v2",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:run:validation-v1",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:run:validation-v2",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:validation-record:v1",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    },
+    {
+      "record": "urn:fca:burgers:validation-record:v2",
+      "rules": [
+        "M1",
+        "M2",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "corrections": []
+    }
+  ]
+}

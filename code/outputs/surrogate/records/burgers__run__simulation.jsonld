@@ -1,0 +1,142 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:burgers:run:simulation",
+  "@type": "eng:workflow-run",
+  "dcterms:conformsTo": "urn:fca:profile:0.8.0",
+  "eng:profileVersion": "0.8.0",
+  "eng:title": "Burgers simulation campaign",
+  "eng:relations": [
+    {
+      "eng:role": "execution-environment",
+      "eng:target": "urn:fca:burgers:environment",
+      "eng:resolution": "local"
+    }
+  ],
+  "eng:runKind": "simulation",
+  "eng:seed": 20261205,
+  "eng:replayCheck": {
+    "samples": 8,
+    "max_abs_difference": 0.0,
+    "passed": true
+  },
+  "eng:evidence": {
+    "eng:kind": "simulation",
+    "eng:runIdentity": "asserted",
+    "eng:reproducibility": "replayable",
+    "eng:note": "local URN until the supplement DOI is minted; seeds, script and environment rerun it"
+  },
+  "eng:fidelityStatements": [
+    {
+      "eng:quantity": "u(x, 1) on the stored points",
+      "eng:statistic": "maximum relative L2 difference between two resolutions",
+      "eng:estimate": 5.358719333910122e-06,
+      "eng:byVariant": {
+        "space|archive-256": 6.015222909316239e-06,
+        "space|surrogate-64": 5.355125130650006e-06,
+        "time|archive-256": 2.119260356619392e-08,
+        "time|surrogate-64": 4.0418129660021416e-08,
+        "space-time|archive-256": 6.013483157630406e-06,
+        "space-time|surrogate-64": 5.358719333910122e-06
+      },
+      "eng:uncertainty": {
+        "eng:type": "error estimate",
+        "eng:note": "two-resolution difference; estimates the error of the coarser solution and is not a bound"
+      },
+      "eng:method": "refinement in space (N = 2048), time (dt = 0.0005) and both, compared at 256 and 64 points",
+      "eng:sampleSize": 39,
+      "eng:sampleIds": [
+        19,
+        75,
+        91,
+        93,
+        126,
+        173,
+        230,
+        359,
+        430,
+        453,
+        473,
+        519,
+        621,
+        718,
+        733,
+        751,
+        825,
+        876,
+        893,
+        942,
+        948,
+        951,
+        954,
+        964,
+        969,
+        973,
+        1008,
+        1018,
+        1026,
+        1037,
+        1041,
+        1049,
+        1055,
+        1092,
+        1100,
+        1108,
+        1147,
+        1169,
+        1187
+      ],
+      "eng:scope": "checked campaign samples only (largest-Re, train-a, train-b, test); not a verification of every sample",
+      "eng:computedBy": "this work"
+    }
+  ],
+  "eng:assetType": "workflow-run",
+  "eng:macro": {
+    "data_origin": {
+      "status": "unknown",
+      "value": null
+    },
+    "system": {
+      "status": "unknown",
+      "value": null
+    },
+    "domain_of_definition": {
+      "status": "unknown",
+      "value": null
+    },
+    "discretization_or_sampling": {
+      "status": "unknown",
+      "value": null
+    },
+    "forcing": {
+      "status": "unknown",
+      "value": null
+    },
+    "quantities": {
+      "status": "unknown",
+      "value": null
+    },
+    "fidelity_and_uncertainty": {
+      "status": "unknown",
+      "value": null
+    },
+    "regime_and_parameter_domain": {
+      "status": "unknown",
+      "value": null
+    },
+    "volume_and_format": {
+      "status": "unknown",
+      "value": null
+    },
+    "intended_tasks": {
+      "status": "unknown",
+      "value": null
+    }
+  }
+}

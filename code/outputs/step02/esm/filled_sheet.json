@@ -1,0 +1,162 @@
+{
+  "record_id": "urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP",
+  "repository": "ESM",
+  "title": "Processed east-component acceleration at Novellara, event IT-2012-0008",
+  "asset_type": "dataset",
+  "case": "record-audit",
+  "source_urls": [
+    "https://esm-db.eu/esmws/eventdata/1/query?eventid=IT-2012-0008&station=NVL&format=ascii&processing-type=MP&data-type=ACC",
+    "https://esm-db.eu/esmws/credits/1/query?eventid=IT-2012-0008&network=IT&station=NVL&location=&instrument=HN&indent=true"
+  ],
+  "identity": {
+    "value": "IT-2012-0008 / IT.NVL..HNE / ACC / MP",
+    "status": "partial",
+    "evidence": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: EVENT_ID, NETWORK, STATION_CODE, STREAM; file is retrievable, no waveform-specific PID stated"
+  },
+  "version": {
+    "value": {
+      "database_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+      "export_timestamp": "20261010_145942.284"
+    },
+    "status": "partial",
+    "evidence": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: DATABASE_VERSION is empty and joined to HEADER_FORMAT; DATA_CITATION names ESM 3.0, export time is not a waveform version"
+  },
+  "rights": {
+    "license": {
+      "value": "CC-BY3_0-IT (http://creativecommons.org/licenses/by/3.0/deed.en)",
+      "status": "supported",
+      "evidence": "audits/sources/esm_credits.json:data_license,data_license_html; label suffix IT differs from linked Unported deed"
+    },
+    "training_use": {
+      "value": "unclear",
+      "status": "partial",
+      "evidence": "audits/sources/esm_credits.json supplies CC BY 3.0 terms; no training-specific assertion; jurisdiction label ambiguity requires review"
+    },
+    "redistribution": {
+      "value": "permitted-with-conditions",
+      "status": "supported",
+      "evidence": "audits/sources/esm_credits.json:data_license_html explicitly states Attribution 3.0 Unported; preserve original creator, mediator, attribution and license"
+    }
+  },
+  "macro": {
+    "data_origin": {
+      "value": "field-monitoring",
+      "status": "supported",
+      "evidence": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: EVENT_ID, event time, INSTRUMENT and original network creator"
+    },
+    "system": {
+      "value": {
+        "NETWORK": "IT",
+        "STATION_CODE": "NVL",
+        "INSTRUMENT": "sensor = MS2007+ [Syscom] | digitizer = 130-01/3 [Reftek]"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "hint": "What governing model or physical test setup produced it?"
+    },
+    "domain_of_definition": {
+      "value": {
+        "STATION_LATITUDE_DEGREE": "44.843000",
+        "STATION_LONGITUDE_DEGREE": "10.731500",
+        "DATE_TIME_FIRST_SAMPLE_YYYYMMDD_HHMMSS": "20120520_020336.000",
+        "DURATION_S": "160.200"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "hint": "Which space, time interval, parameters and dimensionality?"
+    },
+    "discretization_or_sampling": {
+      "value": {
+        "SAMPLING_INTERVAL_S": "0.005000",
+        "NDATA": "32040",
+        "STREAM": "HNE"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "hint": "Which mesh/time step or sampling rate, sensors and locations?"
+    },
+    "forcing": {
+      "value": {
+        "EVENT_ID": "IT-2012-0008",
+        "EVENT_LATITUDE_DEGREE": "44.8955",
+        "EVENT_LONGITUDE_DEGREE": "11.2635",
+        "EVENT_DEPTH_KM": "9.5",
+        "MAGNITUDE_W": "6.1"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "hint": "Which initial/boundary conditions, loads or excitation signal?"
+    },
+    "quantities": {
+      "value": {
+        "UNITS": "cm/s^2",
+        "DATA_TYPE": "ACCELERATION"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "hint": "Which variables, quantity kinds and physical units?"
+    },
+    "fidelity_and_uncertainty": {
+      "value": {
+        "PROCESSING": "manual (Paolucci et al., 2011)",
+        "BASELINE_CORRECTION": "BASELINE REMOVED",
+        "FILTER_TYPE": "BUTTERWORTH",
+        "FILTER_ORDER": "2",
+        "LOW_CUT_FREQUENCY_HZ": "0.040",
+        "HIGH_CUT_FREQUENCY_HZ": "30.000"
+      },
+      "status": "partial",
+      "evidence": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: listed processing keys; sensor calibration and quantitative uncertainty unstated"
+    },
+    "regime_or_validity_domain": {
+      "value": {
+        "MAGNITUDE_W": "6.1",
+        "EPICENTRAL_DISTANCE_KM": "42.4",
+        "VS30_M/S": "190",
+        "SITE_CLASSIFICATION_EC8": "C"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "hint": "Which dimensionless groups or operating ranges apply?"
+    },
+    "volume_and_format": {
+      "value": {
+        "NDATA": "32040",
+        "HEADER_FORMAT": "DYNA 1.2"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "hint": "How large is it, and how is it represented?"
+    },
+    "intended_tasks": {
+      "value": "Strong-motion/structural analysis; record-specific validation task unstated",
+      "status": "partial",
+      "evidence": "audits/sources/esm_credits.json:data_citation and waveform ACCELERATION representation; use is a curator inference"
+    }
+  },
+  "domain_extension": {
+    "namespace": "esm",
+    "version": "0.1",
+    "status": "supported",
+    "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+    "fields": {
+      "moment_magnitude": "6.1",
+      "epicentral_distance_km": "42.4",
+      "vs30_m_per_s": "190",
+      "site_class_ec8": "C",
+      "instrument": "sensor = MS2007+ [Syscom] | digitizer = 130-01/3 [Reftek]",
+      "filter_low_cut_hz": "0.040",
+      "filter_high_cut_hz": "30.000"
+    }
+  },
+  "relations": [],
+  "relations_status": "absent",
+  "evidence": {
+    "kind": "experiment",
+    "run_identity": "asserted",
+    "reproducibility": "described",
+    "note": "Event, station, time and processing label identify the acquisition context; no separately persistent processing/acquisition run or complete replay environment.",
+    "hint": "run_identity: resolvable | asserted | none; reproducibility (experiment): repeatable | described | none"
+  },
+  "published_checksums": {}
+}

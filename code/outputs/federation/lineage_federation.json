@@ -1,0 +1,549 @@
+{
+  "providers": {
+    "A": 5,
+    "B": 4,
+    "C": 5
+  },
+  "transport": "HTTP on 127.0.0.1",
+  "storage": {
+    "A": "SQLite rows",
+    "B": "nested documents",
+    "C": "JSON-lines file"
+  },
+  "agreesWithCentral": true,
+  "crossProviderDecision": [
+    "A",
+    "B",
+    "C"
+  ],
+  "scenarios": [
+    {
+      "scenario": "all-available",
+      "expected": [
+        "non-match",
+        "match",
+        "non-match",
+        "non-match",
+        true,
+        null
+      ],
+      "got": [
+        "non-match",
+        "match",
+        "non-match",
+        "non-match",
+        true
+      ],
+      "diagnostics": [],
+      "details": {
+        "urn:fca:burgers:model:v1": {
+          "envelope": "complete",
+          "envelopeRe": [
+            10.057617281538382,
+            24.958876423662893
+          ],
+          "accuracy": "fraction within 0.02: 0.0109 (n = 92)",
+          "fraction": 0.010869565217391304,
+          "providersUsed": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "urn:fca:burgers:model:v2": {
+          "envelope": "complete",
+          "envelopeRe": [
+            10.057617281538382,
+            49.922600450173775
+          ],
+          "accuracy": "fraction within 0.02: 0.4565 (n = 92)",
+          "fraction": 0.45652173913043476,
+          "providersUsed": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "scenario": "training-provider-down",
+      "expected": [
+        "indeterminate",
+        "indeterminate",
+        "non-match",
+        "non-match",
+        false,
+        "provider-unavailable"
+      ],
+      "got": [
+        "indeterminate",
+        "indeterminate",
+        "non-match",
+        "non-match",
+        false
+      ],
+      "diagnostics": [
+        {
+          "code": "provider-unavailable",
+          "provider": "A"
+        },
+        {
+          "code": "unresolved-provider-unavailable",
+          "record": "urn:fca:burgers:dataset:train-a",
+          "provider": "A"
+        },
+        {
+          "code": "stale-cached-envelope",
+          "record": "urn:fca:burgers:model:v1",
+          "action": "recomputed from resolved training records"
+        },
+        {
+          "code": "unresolved-provider-unavailable",
+          "record": "urn:fca:burgers:dataset:train-a",
+          "provider": "A"
+        },
+        {
+          "code": "unresolved-provider-unavailable",
+          "record": "urn:fca:burgers:dataset:train-b",
+          "provider": "A"
+        },
+        {
+          "code": "stale-cached-envelope",
+          "record": "urn:fca:burgers:model:v2",
+          "action": "recomputed from resolved training records"
+        }
+      ],
+      "details": {
+        "urn:fca:burgers:model:v1": {
+          "envelope": "unknown",
+          "envelopeRe": [
+            null,
+            null
+          ],
+          "accuracy": "fraction within 0.02: 0.0109 (n = 92)",
+          "fraction": 0.010869565217391304,
+          "providersUsed": [
+            "B",
+            "C"
+          ]
+        },
+        "urn:fca:burgers:model:v2": {
+          "envelope": "unknown",
+          "envelopeRe": [
+            null,
+            null
+          ],
+          "accuracy": "fraction within 0.02: 0.4565 (n = 92)",
+          "fraction": 0.45652173913043476,
+          "providersUsed": [
+            "B",
+            "C"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "scenario": "validation-provider-down",
+      "expected": [
+        "non-match",
+        "match",
+        "non-match",
+        "indeterminate",
+        false,
+        "provider-unavailable"
+      ],
+      "got": [
+        "non-match",
+        "match",
+        "non-match",
+        "indeterminate",
+        false
+      ],
+      "diagnostics": [
+        {
+          "code": "provider-unavailable",
+          "provider": "C"
+        }
+      ],
+      "details": {
+        "urn:fca:burgers:model:v1": {
+          "envelope": "complete",
+          "envelopeRe": [
+            10.057617281538382,
+            24.958876423662893
+          ],
+          "accuracy": "no validation evidence for the requested regime and metric",
+          "fraction": null,
+          "providersUsed": [
+            "A",
+            "B"
+          ]
+        },
+        "urn:fca:burgers:model:v2": {
+          "envelope": "complete",
+          "envelopeRe": [
+            10.057617281538382,
+            49.922600450173775
+          ],
+          "accuracy": "no validation evidence for the requested regime and metric",
+          "fraction": null,
+          "providersUsed": [
+            "A",
+            "B"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "scenario": "removed",
+      "expected": [
+        "non-match",
+        "indeterminate",
+        "non-match",
+        "non-match",
+        false,
+        "record-removed"
+      ],
+      "got": [
+        "non-match",
+        "indeterminate",
+        "non-match",
+        "non-match",
+        false
+      ],
+      "diagnostics": [
+        {
+          "code": "record-removed",
+          "record": "urn:fca:burgers:dataset:train-b",
+          "provider": "A"
+        },
+        {
+          "code": "stale-cached-envelope",
+          "record": "urn:fca:burgers:model:v2",
+          "action": "recomputed from resolved training records"
+        }
+      ],
+      "details": {
+        "urn:fca:burgers:model:v1": {
+          "envelope": "complete",
+          "envelopeRe": [
+            10.057617281538382,
+            24.958876423662893
+          ],
+          "accuracy": "fraction within 0.02: 0.0109 (n = 92)",
+          "fraction": 0.010869565217391304,
+          "providersUsed": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "urn:fca:burgers:model:v2": {
+          "envelope": "partial",
+          "envelopeRe": [
+            10.057617281538382,
+            24.958876423662893
+          ],
+          "accuracy": "fraction within 0.02: 0.4565 (n = 92)",
+          "fraction": 0.45652173913043476,
+          "providersUsed": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "scenario": "superseded",
+      "expected": [
+        "indeterminate",
+        "match",
+        "non-match",
+        "non-match",
+        false,
+        "record-superseded"
+      ],
+      "got": [
+        "indeterminate",
+        "match",
+        "non-match",
+        "non-match",
+        false
+      ],
+      "diagnostics": [
+        {
+          "code": "record-superseded",
+          "record": "urn:fca:burgers:dataset:train-a",
+          "pinned": "1.0.0",
+          "found": "1.1.0"
+        },
+        {
+          "code": "stale-cached-envelope",
+          "record": "urn:fca:burgers:model:v1",
+          "action": "recomputed from resolved training records"
+        },
+        {
+          "code": "record-superseded",
+          "record": "urn:fca:burgers:dataset:train-a",
+          "pinned": "1.0.0",
+          "found": "1.1.0"
+        },
+        {
+          "code": "stale-cached-envelope",
+          "record": "urn:fca:burgers:model:v2",
+          "action": "recomputed from resolved training records"
+        }
+      ],
+      "details": {
+        "urn:fca:burgers:model:v1": {
+          "envelope": "unknown",
+          "envelopeRe": [
+            null,
+            null
+          ],
+          "accuracy": "fraction within 0.02: 0.0109 (n = 92)",
+          "fraction": 0.010869565217391304,
+          "providersUsed": [
+            "B",
+            "C"
+          ]
+        },
+        "urn:fca:burgers:model:v2": {
+          "envelope": "partial",
+          "envelopeRe": [
+            25.005983801154315,
+            49.922600450173775
+          ],
+          "accuracy": "fraction within 0.02: 0.4565 (n = 92)",
+          "fraction": 0.45652173913043476,
+          "providersUsed": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "scenario": "stale",
+      "expected": [
+        "non-match",
+        "match",
+        "non-match",
+        "non-match",
+        true,
+        "stale-cached-envelope"
+      ],
+      "got": [
+        "non-match",
+        "match",
+        "non-match",
+        "non-match",
+        true
+      ],
+      "diagnostics": [
+        {
+          "code": "stale-cached-envelope",
+          "record": "urn:fca:burgers:model:v2",
+          "action": "recomputed from resolved training records"
+        }
+      ],
+      "details": {
+        "urn:fca:burgers:model:v1": {
+          "envelope": "complete",
+          "envelopeRe": [
+            10.057617281538382,
+            24.958876423662893
+          ],
+          "accuracy": "fraction within 0.02: 0.0109 (n = 92)",
+          "fraction": 0.010869565217391304,
+          "providersUsed": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "urn:fca:burgers:model:v2": {
+          "envelope": "complete",
+          "envelopeRe": [
+            10.057617281538382,
+            49.922600450173775
+          ],
+          "accuracy": "fraction within 0.02: 0.4565 (n = 92)",
+          "fraction": 0.45652173913043476,
+          "providersUsed": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "scenario": "conflict",
+      "expected": [
+        "indeterminate",
+        "match",
+        "non-match",
+        "non-match",
+        false,
+        "conflicting-copies"
+      ],
+      "got": [
+        "indeterminate",
+        "match",
+        "non-match",
+        "non-match",
+        false
+      ],
+      "diagnostics": [
+        {
+          "code": "conflicting-copies",
+          "record": "urn:fca:burgers:dataset:train-a"
+        },
+        {
+          "code": "stale-cached-envelope",
+          "record": "urn:fca:burgers:model:v1",
+          "action": "recomputed from resolved training records"
+        },
+        {
+          "code": "conflicting-copies",
+          "record": "urn:fca:burgers:dataset:train-a"
+        },
+        {
+          "code": "stale-cached-envelope",
+          "record": "urn:fca:burgers:model:v2",
+          "action": "recomputed from resolved training records"
+        }
+      ],
+      "details": {
+        "urn:fca:burgers:model:v1": {
+          "envelope": "unknown",
+          "envelopeRe": [
+            null,
+            null
+          ],
+          "accuracy": "fraction within 0.02: 0.0109 (n = 92)",
+          "fraction": 0.010869565217391304,
+          "providersUsed": [
+            "B",
+            "C"
+          ]
+        },
+        "urn:fca:burgers:model:v2": {
+          "envelope": "partial",
+          "envelopeRe": [
+            25.005983801154315,
+            49.922600450173775
+          ],
+          "accuracy": "fraction within 0.02: 0.4565 (n = 92)",
+          "fraction": 0.45652173913043476,
+          "providersUsed": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "scenario": "omission",
+      "expected": [
+        "non-match",
+        "match",
+        "non-match",
+        "indeterminate",
+        false,
+        "adapter-omitted-required-property"
+      ],
+      "got": [
+        "non-match",
+        "match",
+        "non-match",
+        "indeterminate",
+        false
+      ],
+      "diagnostics": [
+        {
+          "code": "adapter-omitted-required-property",
+          "record": "urn:fca:burgers:validation-record:v1",
+          "property": "eng:sampleErrors / eng:fractionWithin"
+        },
+        {
+          "code": "adapter-omitted-required-property",
+          "record": "urn:fca:burgers:validation-record:v2",
+          "property": "eng:sampleErrors / eng:fractionWithin"
+        }
+      ],
+      "details": {
+        "urn:fca:burgers:model:v1": {
+          "envelope": "complete",
+          "envelopeRe": [
+            10.057617281538382,
+            24.958876423662893
+          ],
+          "accuracy": "validation evidence uses another threshold and holds no sample errors",
+          "fraction": null,
+          "providersUsed": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "urn:fca:burgers:model:v2": {
+          "envelope": "complete",
+          "envelopeRe": [
+            10.057617281538382,
+            49.922600450173775
+          ],
+          "accuracy": "validation evidence uses another threshold and holds no sample errors",
+          "fraction": null,
+          "providersUsed": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "scenario": "profile-version",
+      "expected": [
+        null,
+        null,
+        null,
+        null,
+        false,
+        "unsupported-profile-version"
+      ],
+      "got": [
+        null,
+        null,
+        null,
+        null,
+        false
+      ],
+      "diagnostics": [
+        {
+          "code": "unsupported-profile-version",
+          "provider": "B",
+          "version": "0.6.0"
+        }
+      ],
+      "details": {},
+      "passed": true
+    }
+  ],
+  "allScenariosPassed": true,
+  "scope": "local multi-provider proof of concept; one machine, one author; not an institutional deployment"
+}

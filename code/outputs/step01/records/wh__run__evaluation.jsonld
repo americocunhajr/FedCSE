@@ -1,0 +1,44 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:wh:run:evaluation",
+  "@type": "eng:workflow-run",
+  "dcterms:conformsTo": "urn:fca:profile:0.7.0-draft",
+  "eng:profileVersion": "0.7.0-draft",
+  "eng:title": "Evaluation run: free-run simulation on the test split",
+  "eng:relations": [
+    {
+      "eng:role": "input",
+      "eng:target": "urn:fca:wh:trained-model",
+      "eng:resolution": "local"
+    },
+    {
+      "eng:role": "input",
+      "eng:target": "urn:fca:wh:dataset",
+      "eng:resolution": "local",
+      "eng:note": "test samples (105200, 184000)"
+    },
+    {
+      "eng:role": "evaluation-benchmark",
+      "eng:target": "urn:fca:wh:benchmark-definition",
+      "eng:resolution": "local"
+    },
+    {
+      "eng:role": "execution-environment",
+      "eng:target": "urn:fca:wh:environment",
+      "eng:resolution": "local"
+    }
+  ],
+  "eng:runKind": "evaluation",
+  "eng:evidence": {
+    "eng:kind": "simulation",
+    "eng:runIdentity": "asserted",
+    "eng:reproducibility": "replayable"
+  }
+}

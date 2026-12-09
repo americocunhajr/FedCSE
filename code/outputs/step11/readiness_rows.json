@@ -1,0 +1,1010 @@
+[
+  {
+    "label": "JHTDB",
+    "record": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+    "origin": "simulation",
+    "cells": {
+      "Data origin": "S",
+      "System": "S",
+      "Domain of definition": "S",
+      "Discretization or sampling": "S",
+      "Forcing": "S",
+      "Quantities": "S",
+      "Fidelity and uncertainty": "P",
+      "Regime and parameter domain": "S",
+      "Volume and format": "P",
+      "Intended tasks": "S",
+      "Identity": "P",
+      "Version": "P",
+      "Terms stated": "S",
+      "Training permitted": "C",
+      "Redistribution permitted": "C",
+      "Domain extension": "P",
+      "Relations": "A",
+      "Fixity": "P",
+      "Run identity": "P",
+      "Reproducibility": "A"
+    },
+    "this_work": [],
+    "source_cells": {},
+    "evidence_origin": {
+      "Data origin": "source-reported",
+      "System": "source-reported",
+      "Domain of definition": "source-reported",
+      "Discretization or sampling": "source-reported",
+      "Forcing": "source-reported",
+      "Quantities": "source-reported",
+      "Fidelity and uncertainty": "source-reported",
+      "Regime and parameter domain": "curator-computed",
+      "Volume and format": "curator-computed",
+      "Intended tasks": "source-reported",
+      "Identity": "source-reported",
+      "Version": "source-reported",
+      "Terms stated": "source-reported",
+      "Training permitted": "curator-extracted",
+      "Redistribution permitted": "source-reported",
+      "Domain extension": "source-reported",
+      "Relations": "none",
+      "Fixity": "curator-computed",
+      "Run identity": "source-reported",
+      "Reproducibility": "none"
+    },
+    "details": {
+      "Data origin": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Official channel documentation identifies DNS simulation."
+      },
+      "System": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Navier–Stokes channel system and solver are documented."
+      },
+      "Domain of definition": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Geometry and finite stored time window are documented in solver units."
+      },
+      "Discretization or sampling": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Stored/wavemode and collocation grids, solver/store time steps are distinguished."
+      },
+      "Forcing": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Periodic directions, no-slip walls and pressure forcing are documented."
+      },
+      "Quantities": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Velocity and pressure/density, normalized references and Re_tau definition are documented."
+      },
+      "Fidelity and uncertainty": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Numerical method documented; independent convergence, extraction error and uncertainty remain unassessed."
+      },
+      "Regime and parameter domain": {
+        "grade": "S",
+        "origin": "curator-computed",
+        "reason": "Nominal friction regime and complete 800-sample metadata series are verified; no extrapolation claim."
+      },
+      "Volume and format": {
+        "grade": "P",
+        "origin": "curator-computed",
+        "reason": "Series bytes verified; production fields were not retrieved or assigned immutable fixity."
+      },
+      "Intended tasks": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Turbulence statistics and validation are documented intended tasks; adequacy remains task-specific."
+      },
+      "Identity": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Institutional service URL and publication proxy, not an immutable asset release PID."
+      },
+      "Version": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Legacy service and documented patch; no frozen production-field release."
+      },
+      "Terms stated": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "ODC-By stated by JHTDB."
+      },
+      "Training permitted": {
+        "grade": "C",
+        "origin": "curator-extracted",
+        "reason": "licence permits reuse and adaptation but does not address training; ODC-By (jhtdb_terms.html)"
+      },
+      "Redistribution permitted": {
+        "grade": "C",
+        "origin": "source-reported",
+        "reason": "ODC-By: open to use with attribution"
+      },
+      "Domain extension": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Source-grounded turbulence extension; community governance and convergence remain incomplete."
+      },
+      "Relations": {
+        "grade": "A",
+        "origin": "none",
+        "reason": "No controlled relation edge to independently identified generating run, model or validation record."
+      },
+      "Fixity": {
+        "grade": "P",
+        "origin": "curator-computed",
+        "reason": "SHA256 verified for the metadata series only, not the production fields."
+      },
+      "Run identity": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": null
+      },
+      "Reproducibility": {
+        "grade": "A",
+        "origin": "none",
+        "reason": null
+      }
+    },
+    "use": {
+      "Training permitted": {
+        "status": "conditional-permission",
+        "interpretation": "curator-interpretation"
+      },
+      "Redistribution permitted": {
+        "status": "conditional-permission",
+        "interpretation": "source-statement"
+      }
+    },
+    "enrichment": [
+      "Fixity",
+      "Regime and parameter domain",
+      "Volume and format"
+    ]
+  },
+  {
+    "label": "TOP",
+    "record": "https://github.com/ISosnovik/top",
+    "origin": "simulation",
+    "cells": {
+      "Data origin": "S",
+      "System": "S",
+      "Domain of definition": "S",
+      "Discretization or sampling": "S",
+      "Forcing": "P",
+      "Quantities": "P",
+      "Fidelity and uncertainty": "P",
+      "Regime and parameter domain": "P",
+      "Volume and format": "S",
+      "Intended tasks": "S",
+      "Identity": "P",
+      "Version": "P",
+      "Terms stated": "A",
+      "Training permitted": "U",
+      "Redistribution permitted": "U",
+      "Domain extension": "P",
+      "Relations": "A",
+      "Fixity": "A",
+      "Run identity": "A",
+      "Reproducibility": "P"
+    },
+    "this_work": [],
+    "source_cells": {},
+    "evidence_origin": {
+      "Data origin": "curator-extracted",
+      "System": "source-reported",
+      "Domain of definition": "curator-extracted",
+      "Discretization or sampling": "curator-extracted",
+      "Forcing": "source-reported",
+      "Quantities": "source-reported",
+      "Fidelity and uncertainty": "curator-computed",
+      "Regime and parameter domain": "source-reported",
+      "Volume and format": "source-reported",
+      "Intended tasks": "source-reported",
+      "Identity": "source-reported",
+      "Version": "source-reported",
+      "Terms stated": "none",
+      "Training permitted": "none",
+      "Redistribution permitted": "none",
+      "Domain extension": "source-reported",
+      "Relations": "none",
+      "Fixity": "none",
+      "Run identity": "none",
+      "Reproducibility": "curator-computed"
+    },
+    "details": {
+      "Data origin": {
+        "grade": "S",
+        "origin": "curator-extracted",
+        "reason": "Generator is a simulation/optimization procedure."
+      },
+      "System": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Two-dimensional Q4 structural optimization system is source-documented."
+      },
+      "Domain of definition": {
+        "grade": "S",
+        "origin": "curator-extracted",
+        "reason": "40×40 design domain and sampling rules are explicit."
+      },
+      "Discretization or sampling": {
+        "grade": "S",
+        "origin": "curator-extracted",
+        "reason": "40×40 elements and 100 iterations are explicit in generation code."
+      },
+      "Forcing": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Sampling procedure verified; deposited per-problem load/support labels not inspected."
+      },
+      "Quantities": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Density histories documented; load/support labels and array-copy semantics need deposit inspection."
+      },
+      "Fidelity and uncertainty": {
+        "grade": "P",
+        "origin": "curator-computed",
+        "reason": "SIMP p=3/rmin=1.5 verified; deposited convergence/error and dependency fidelity unverified."
+      },
+      "Regime and parameter domain": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Accepted configurations may be biased by retry handling; rejection statistics unavailable."
+      },
+      "Volume and format": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "10,000 NPZ arr_0 tensors and shape documented; deposit bytes not fetched (fixity separately absent)."
+      },
+      "Intended tasks": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Continuation/surrogate task is documented; problem-level separation is needed."
+      },
+      "Identity": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "GitHub/code identity is distinct from an immutable deposited-dataset PID."
+      },
+      "Version": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Inspected generator commit frozen; original dataset release/dependencies not identified."
+      },
+      "Terms stated": {
+        "grade": "A",
+        "origin": "none",
+        "reason": "No dataset-specific license identified in audited record."
+      },
+      "Training permitted": {
+        "grade": "U",
+        "origin": "none",
+        "reason": "No affirmative training grant identified; unknown rights are not a prohibition."
+      },
+      "Redistribution permitted": {
+        "grade": "U",
+        "origin": "none",
+        "reason": "No dataset redistribution grant identified."
+      },
+      "Domain extension": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Settings verified; governance, accepted-sample distribution and exact replay incomplete."
+      },
+      "Relations": {
+        "grade": "A",
+        "origin": "none",
+        "reason": "No controlled generating-run/model/validation-record edge."
+      },
+      "Fixity": {
+        "grade": "A",
+        "origin": "none",
+        "reason": "No checksum for the deposited NPZ dataset; illustrative SIMP checksum is a separate computation."
+      },
+      "Run identity": {
+        "grade": "A",
+        "origin": "none",
+        "reason": null
+      },
+      "Reproducibility": {
+        "grade": "P",
+        "origin": "curator-computed",
+        "reason": null
+      }
+    },
+    "use": {
+      "Training permitted": {
+        "status": "undetermined",
+        "interpretation": "curator-interpretation"
+      },
+      "Redistribution permitted": {
+        "status": "undetermined",
+        "interpretation": "curator-interpretation"
+      }
+    },
+    "enrichment": [
+      "Fidelity and uncertainty",
+      "Reproducibility"
+    ]
+  },
+  {
+    "label": "BistableX",
+    "record": "https://doi.org/10.5281/zenodo.15174157",
+    "origin": "experiment",
+    "cells": {
+      "Data origin": "S",
+      "System": "S",
+      "Domain of definition": "P",
+      "Discretization or sampling": "P",
+      "Forcing": "P",
+      "Quantities": "P",
+      "Fidelity and uncertainty": "P",
+      "Regime and parameter domain": "P",
+      "Volume and format": "S",
+      "Intended tasks": "S",
+      "Identity": "P",
+      "Version": "S",
+      "Terms stated": "S",
+      "Training permitted": "U",
+      "Redistribution permitted": "C",
+      "Domain extension": "P",
+      "Relations": "A",
+      "Fixity": "S",
+      "Run identity": "P",
+      "Reproducibility": "P"
+    },
+    "this_work": [],
+    "source_cells": {},
+    "evidence_origin": {
+      "Data origin": "source-reported",
+      "System": "source-reported",
+      "Domain of definition": "source-reported",
+      "Discretization or sampling": "curator-extracted",
+      "Forcing": "curator-extracted",
+      "Quantities": "curator-extracted",
+      "Fidelity and uncertainty": "source-reported",
+      "Regime and parameter domain": "source-reported",
+      "Volume and format": "curator-computed",
+      "Intended tasks": "source-reported",
+      "Identity": "source-reported",
+      "Version": "source-reported",
+      "Terms stated": "source-reported",
+      "Training permitted": "none",
+      "Redistribution permitted": "source-reported",
+      "Domain extension": "source-reported",
+      "Relations": "none",
+      "Fixity": "curator-computed",
+      "Run identity": "source-reported",
+      "Reproducibility": "source-reported"
+    },
+    "details": {
+      "Data origin": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Audited scope is the experimental component of a mixed experimental/numerical archive."
+      },
+      "System": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Shaker, beam, patches, magnets, load and instrument chain documented."
+      },
+      "Domain of definition": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Selected trial has traceable path; magnet gap/strength and some setup dimensions remain unresolved."
+      },
+      "Discretization or sampling": {
+        "grade": "P",
+        "origin": "curator-extracted",
+        "reason": "4096 samples at 64Hz verified; anti-aliasing, synchronization and calibration unresolved."
+      },
+      "Forcing": {
+        "grade": "P",
+        "origin": "curator-extracted",
+        "reason": "6.3Hz/100mV command labels verified; calibrated base amplitude unknown."
+      },
+      "Quantities": {
+        "grade": "P",
+        "origin": "curator-extracted",
+        "reason": "Raw X1[g]/X2[V]/X3[V] verified; X3 m/s description conflicts and SI conversion unknown."
+      },
+      "Fidelity and uncertainty": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Sensor nominal specifications and metadata conflict; trial calibration/UQ unavailable."
+      },
+      "Regime and parameter domain": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Selected frequency/configuration verified; broader validity and reproducibility depend on missing setup values."
+      },
+      "Volume and format": {
+        "grade": "S",
+        "origin": "curator-computed",
+        "reason": "Version archive fixity verified; selected MAT/CSV bytes and organization inspected."
+      },
+      "Intended tasks": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Nonlinear identification and harvester validation are documented tasks, subject to calibration."
+      },
+      "Identity": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Version DOI resolves parent archive; audited experimental component/trial lacks a separate acquisition PID."
+      },
+      "Version": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Zenodo v1.0.0 and tag commit independently verified."
+      },
+      "Terms stated": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "CC BY-NC-ND 4.0 stated; unchanged."
+      },
+      "Training permitted": {
+        "grade": "U",
+        "origin": "none",
+        "reason": "No affirmative use-specific training classification established; legal interpretation remains uncertain."
+      },
+      "Redistribution permitted": {
+        "grade": "C",
+        "origin": "source-reported",
+        "reason": "Unadapted noncommercial sharing conditionally allowed; adaptation sharing restricted."
+      },
+      "Domain extension": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Selected trial verified; magnet/calibration details and official extension governance incomplete."
+      },
+      "Relations": {
+        "grade": "A",
+        "origin": "none",
+        "reason": "No typed acquisition-run, trained-model or validation-record link."
+      },
+      "Fixity": {
+        "grade": "S",
+        "origin": "curator-computed",
+        "reason": "Entire 774544443-byte archive MD5 matches published value; SHA256 recomputed; selected trial file hashes verified."
+      },
+      "Run identity": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": null
+      },
+      "Reproducibility": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": null
+      }
+    },
+    "use": {
+      "Training permitted": {
+        "status": "undetermined",
+        "interpretation": "curator-interpretation"
+      },
+      "Redistribution permitted": {
+        "status": "conditional-permission",
+        "interpretation": "source-statement"
+      }
+    },
+    "enrichment": [
+      "Fixity",
+      "Volume and format"
+    ]
+  },
+  {
+    "label": "W–H",
+    "record": "urn:fca:wh:dataset",
+    "origin": "experiment",
+    "cells": {
+      "Data origin": "S",
+      "System": "S",
+      "Domain of definition": "S",
+      "Discretization or sampling": "S",
+      "Forcing": "S",
+      "Quantities": "S",
+      "Fidelity and uncertainty": "P",
+      "Regime and parameter domain": "P",
+      "Volume and format": "S",
+      "Intended tasks": "S",
+      "Identity": "P",
+      "Version": "P",
+      "Terms stated": "A",
+      "Training permitted": "U",
+      "Redistribution permitted": "U",
+      "Domain extension": "P",
+      "Relations": "S",
+      "Fixity": "P",
+      "Run identity": "P",
+      "Reproducibility": "S"
+    },
+    "this_work": [
+      "Relations",
+      "Reproducibility"
+    ],
+    "source_cells": {
+      "Relations": "P",
+      "Reproducibility": "P"
+    },
+    "evidence_origin": {
+      "Data origin": "source-reported",
+      "System": "source-reported",
+      "Domain of definition": "source-reported",
+      "Discretization or sampling": "curator-computed",
+      "Forcing": "source-reported",
+      "Quantities": "source-reported",
+      "Fidelity and uncertainty": "source-reported",
+      "Regime and parameter domain": "source-reported",
+      "Volume and format": "curator-computed",
+      "Intended tasks": "source-reported",
+      "Identity": "source-reported",
+      "Version": "source-reported",
+      "Terms stated": "none",
+      "Training permitted": "none",
+      "Redistribution permitted": "none",
+      "Domain extension": "source-reported",
+      "Relations": "newly-generated",
+      "Fixity": "curator-computed",
+      "Run identity": "source-reported",
+      "Reproducibility": "newly-generated"
+    },
+    "details": {
+      "Data origin": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Official benchmark is measured laboratory input/output."
+      },
+      "System": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Electronic Wiener–Hammerstein circuit documented."
+      },
+      "Domain of definition": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Single-input/output system and selected time series are defined."
+      },
+      "Discretization or sampling": {
+        "grade": "S",
+        "origin": "curator-computed",
+        "reason": "Official loader slice/split and 19.53125µs sampling interval recomputed."
+      },
+      "Forcing": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Filtered Gaussian excitation class supported by official benchmark/publication."
+      },
+      "Quantities": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Input/output voltage and free-run RMSE metric are specified."
+      },
+      "Fidelity and uncertainty": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "High-SNR source description; laboratory uncertainty and 43.4mV computation not reproduced."
+      },
+      "Regime and parameter domain": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Specified source regime and split; no extrapolation or identical-baseline preprocessing assumed."
+      },
+      "Volume and format": {
+        "grade": "S",
+        "origin": "curator-computed",
+        "reason": "Actual 188000-sample MAT retrieved; checksum and loader-selected 178800 verified."
+      },
+      "Intended tasks": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "Nonlinear identification and controlled benchmark comparison documented."
+      },
+      "Identity": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Official benchmark URL, not a separately versioned dataset/run PID."
+      },
+      "Version": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Executed loader v1.0.1 frozen; source MAT has fixity, not an independent release PID."
+      },
+      "Terms stated": {
+        "grade": "A",
+        "origin": "none",
+        "reason": "Dataset-specific license unresolved; software license is not a data grant."
+      },
+      "Training permitted": {
+        "grade": "U",
+        "origin": "none",
+        "reason": "No affirmative dataset-specific training permission identified."
+      },
+      "Redistribution permitted": {
+        "grade": "U",
+        "origin": "none",
+        "reason": "Dataset-specific redistribution conditions unresolved."
+      },
+      "Domain extension": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "Loader/metric/split verified; baseline training slice differs and source run cannot be replayed here."
+      },
+      "Relations": {
+        "grade": "S",
+        "origin": "newly-generated",
+        "reason": "Four typed edges locally resolve with publication support; historical evaluation PIDs remain unresolved."
+      },
+      "Fixity": {
+        "grade": "P",
+        "origin": "curator-computed",
+        "reason": "SHA-256 computed from the retrieved MAT bytes; no published checksum"
+      },
+      "Run identity": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": null
+      },
+      "Reproducibility": {
+        "grade": "S",
+        "origin": "newly-generated",
+        "reason": null
+      }
+    },
+    "use": {
+      "Training permitted": {
+        "status": "undetermined",
+        "interpretation": "curator-interpretation"
+      },
+      "Redistribution permitted": {
+        "status": "undetermined",
+        "interpretation": "curator-interpretation"
+      }
+    },
+    "enrichment": [
+      "Discretization or sampling",
+      "Fixity",
+      "Relations",
+      "Reproducibility",
+      "Volume and format"
+    ]
+  },
+  {
+    "label": "ESM",
+    "record": "urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP",
+    "origin": "field-monitoring",
+    "cells": {
+      "Data origin": "S",
+      "System": "S",
+      "Domain of definition": "S",
+      "Discretization or sampling": "S",
+      "Forcing": "S",
+      "Quantities": "S",
+      "Fidelity and uncertainty": "P",
+      "Regime and parameter domain": "S",
+      "Volume and format": "S",
+      "Intended tasks": "P",
+      "Identity": "P",
+      "Version": "P",
+      "Terms stated": "S",
+      "Training permitted": "C",
+      "Redistribution permitted": "C",
+      "Domain extension": "S",
+      "Relations": "A",
+      "Fixity": "P",
+      "Run identity": "P",
+      "Reproducibility": "P"
+    },
+    "this_work": [],
+    "source_cells": {},
+    "evidence_origin": {
+      "Data origin": "source-reported",
+      "System": "source-reported",
+      "Domain of definition": "source-reported",
+      "Discretization or sampling": "source-reported",
+      "Forcing": "source-reported",
+      "Quantities": "source-reported",
+      "Fidelity and uncertainty": "source-reported",
+      "Regime and parameter domain": "source-reported",
+      "Volume and format": "source-reported",
+      "Intended tasks": "curator-extracted",
+      "Identity": "source-reported",
+      "Version": "source-reported",
+      "Terms stated": "source-reported",
+      "Training permitted": "curator-extracted",
+      "Redistribution permitted": "source-reported",
+      "Domain extension": "source-reported",
+      "Relations": "none",
+      "Fixity": "curator-computed",
+      "Run identity": "source-reported",
+      "Reproducibility": "source-reported"
+    },
+    "details": {
+      "Data origin": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: EVENT_ID, event time, INSTRUMENT and original network creator"
+      },
+      "System": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC"
+      },
+      "Domain of definition": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC"
+      },
+      "Discretization or sampling": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC"
+      },
+      "Forcing": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC"
+      },
+      "Quantities": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC"
+      },
+      "Fidelity and uncertainty": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: listed processing keys; sensor calibration and quantitative uncertainty unstated"
+      },
+      "Regime and parameter domain": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "ESM ASCII header keys MAGNITUDE_W, EPICENTRAL_DISTANCE_KM, VS30_M/S and SITE_CLASSIFICATION_EC8"
+      },
+      "Volume and format": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC"
+      },
+      "Intended tasks": {
+        "grade": "P",
+        "origin": "curator-extracted",
+        "reason": "audits/sources/esm_credits.json:data_citation and waveform ACCELERATION representation; use is a curator inference"
+      },
+      "Identity": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: EVENT_ID, NETWORK, STATION_CODE, STREAM; file is retrievable, no waveform-specific PID stated"
+      },
+      "Version": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: DATABASE_VERSION is empty and joined to HEADER_FORMAT; DATA_CITATION names ESM 3.0, export time is not a waveform version"
+      },
+      "Terms stated": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "audits/sources/esm_credits.json:data_license,data_license_html; label suffix IT differs from linked Unported deed"
+      },
+      "Training permitted": {
+        "grade": "C",
+        "origin": "curator-extracted",
+        "reason": "licence permits reuse and adaptation but does not address training; CC BY 3.0 credits"
+      },
+      "Redistribution permitted": {
+        "grade": "C",
+        "origin": "source-reported",
+        "reason": "CC BY 3.0: attribution only"
+      },
+      "Domain extension": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC"
+      },
+      "Relations": {
+        "grade": "A",
+        "origin": "none",
+        "reason": "no typed relation"
+      },
+      "Fixity": {
+        "grade": "P",
+        "origin": "curator-computed",
+        "reason": "checksum computed by the audit on retrieved bytes, or only part of the asset hashed"
+      },
+      "Run identity": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": null
+      },
+      "Reproducibility": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": null
+      }
+    },
+    "use": {
+      "Training permitted": {
+        "status": "conditional-permission",
+        "interpretation": "curator-interpretation"
+      },
+      "Redistribution permitted": {
+        "status": "conditional-permission",
+        "interpretation": "source-statement"
+      }
+    },
+    "enrichment": [
+      "Fixity"
+    ]
+  },
+  {
+    "label": "Real Vibrations",
+    "record": "urn:fca:realvibrations:rv-000145",
+    "origin": "field-monitoring",
+    "cells": {
+      "Data origin": "S",
+      "System": "S",
+      "Domain of definition": "P",
+      "Discretization or sampling": "S",
+      "Forcing": "P",
+      "Quantities": "S",
+      "Fidelity and uncertainty": "P",
+      "Regime and parameter domain": "S",
+      "Volume and format": "S",
+      "Intended tasks": "P",
+      "Identity": "P",
+      "Version": "P",
+      "Terms stated": "S",
+      "Training permitted": "U",
+      "Redistribution permitted": "X",
+      "Domain extension": "S",
+      "Relations": "A",
+      "Fixity": "-",
+      "Run identity": "P",
+      "Reproducibility": "P"
+    },
+    "this_work": [],
+    "source_cells": {},
+    "evidence_origin": {
+      "Data origin": "source-reported",
+      "System": "source-reported",
+      "Domain of definition": "source-reported",
+      "Discretization or sampling": "source-reported",
+      "Forcing": "source-reported",
+      "Quantities": "curator-extracted",
+      "Fidelity and uncertainty": "source-reported",
+      "Regime and parameter domain": "source-reported",
+      "Volume and format": "source-reported",
+      "Intended tasks": "curator-extracted",
+      "Identity": "source-reported",
+      "Version": "source-reported",
+      "Terms stated": "source-reported",
+      "Training permitted": "none",
+      "Redistribution permitted": "source-reported",
+      "Domain extension": "source-reported",
+      "Relations": "none",
+      "Fixity": "none",
+      "Run identity": "source-reported",
+      "Reproducibility": "source-reported"
+    },
+    "details": {
+      "Data origin": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): vehicle measurement"
+      },
+      "System": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/) and audits/sources/rv_kits.html: Acquisition Kit 1"
+      },
+      "Domain of definition": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Length field has no explicit unit; site coordinates and calibrated mounting orientation unstated"
+      },
+      "Discretization or sampling": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Sampling rate (Hz); audits/sources/rv_info.html: four columns time/X/Y/Z"
+      },
+      "Forcing": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Status"
+      },
+      "Quantities": {
+        "grade": "S",
+        "origin": "curator-extracted",
+        "reason": "audits/sources/rv_info.html: acceleration units and columns, interpreted with audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/)"
+      },
+      "Fidelity and uncertainty": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "audits/sources/rv_kits.html: KIT-1; audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): no trial-linked calibration"
+      },
+      "Regime and parameter domain": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): model and status"
+      },
+      "Volume and format": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Downloads; audits/sources/rv_info.html: Signal data format (declaration only)"
+      },
+      "Intended tasks": {
+        "grade": "P",
+        "origin": "curator-extracted",
+        "reason": "audits/sources/rv_info.html: citation title; not a per-record task statement"
+      },
+      "Identity": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Record ID; no PID or persistence commitment stated"
+      },
+      "Version": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Published"
+      },
+      "Terms stated": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "audits/sources/rv_policy.html: policy bullets 1–4"
+      },
+      "Training permitted": {
+        "grade": "U",
+        "origin": "none",
+        "reason": "NiPS policy: nonprofit use; modification requires written authorization"
+      },
+      "Redistribution permitted": {
+        "grade": "X",
+        "origin": "source-reported",
+        "reason": "Third-party distribution requires written authorization"
+      },
+      "Domain extension": {
+        "grade": "S",
+        "origin": "source-reported",
+        "reason": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/) and audits/sources/rv_kits.html"
+      },
+      "Relations": {
+        "grade": "A",
+        "origin": "none",
+        "reason": "no typed relation"
+      },
+      "Fixity": {
+        "grade": "-",
+        "origin": "none",
+        "reason": "bytes not retrieved"
+      },
+      "Run identity": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": null
+      },
+      "Reproducibility": {
+        "grade": "P",
+        "origin": "source-reported",
+        "reason": null
+      }
+    },
+    "use": {
+      "Training permitted": {
+        "status": "undetermined",
+        "interpretation": "curator-interpretation"
+      },
+      "Redistribution permitted": {
+        "status": "prohibition",
+        "interpretation": "source-statement"
+      }
+    },
+    "enrichment": []
+  }
+]

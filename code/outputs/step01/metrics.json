@@ -1,0 +1,199 @@
+{
+  "synthetic_demo": false,
+  "isSyntheticDemo": false,
+  "data_sha256": "096e6128687efb664d146d28fc17db4c5a94f247c4b3a2e451319be1efb25ae2",
+  "details": {
+    "loader_prefix": {
+      "singular_values": [
+        0.7492349737264078,
+        0.3247220130867597,
+        0.05676026912959621,
+        0.0040875177604705595,
+        0.003097521683035566,
+        0.0004930614790967176,
+        0.000162073398725431,
+        5.2528171050069585e-05,
+        2.3869052375845666e-05,
+        1.5085342237543977e-05,
+        1.1712088363201183e-05,
+        1.0682601672000105e-05
+      ],
+      "singular_value_ratios": [
+        2.307311926913394,
+        5.72093857316546,
+        13.886244037521175,
+        1.319609087115348,
+        6.28222202373259,
+        3.042211016577831,
+        3.08545672703783,
+        2.200681041834135,
+        1.5822678730112623,
+        1.288014722032101,
+        1.0963704088957504
+      ],
+      "mu_u": -0.003969072604557732,
+      "mu_y": -0.040772386672168794,
+      "subspace": {
+        "rmse_mV": 43.335261426913945,
+        "model_file": "model_loader_prefix_subspace.npz",
+        "sha256": "657251bd4aef8b5a0afbd4d8fc1623ca528c2e562610d45c399187659695dab2",
+        "spectral_radius": 0.9065975849024679,
+        "refinement": null
+      },
+      "output_error": {
+        "rmse_mV": 43.33478189511334,
+        "model_file": "model_loader_prefix_output_error.npz",
+        "sha256": "903f6ee42e7b6575d125d7ba0a7478fff2e58c2b33c95c32174d300fb3212641",
+        "spectral_radius": 0.9072687697804073,
+        "refinement": {
+          "stable": true,
+          "optimizer_success": true,
+          "nfev": 21,
+          "message": "`ftol` termination condition is satisfied.",
+          "training_skip": 200,
+          "training_cost": 90.68908047455899
+        }
+      }
+    },
+    "matlab_prefix": {
+      "singular_values": [
+        0.7376608894432692,
+        0.32514941252230145,
+        0.05894816730447903,
+        0.004494693620922592,
+        0.0031837860767259117,
+        0.0005990893922663244,
+        0.00016671314884436072,
+        6.495530045885994e-05,
+        2.650386669426136e-05,
+        1.756437825371702e-05,
+        1.0601842108628871e-05,
+        1.0240173501528893e-05
+      ],
+      "singular_value_ratios": [
+        2.2686828302132462,
+        5.5158527803390385,
+        13.115057949684939,
+        1.411744857413526,
+        5.314375647149773,
+        3.5935341418427615,
+        2.566582675573182,
+        2.4507858120537604,
+        1.5089555867798816,
+        1.6567289036894184,
+        1.0353186014910762
+      ],
+      "mu_u": -0.0040509471474822365,
+      "mu_y": -0.03910582028397567,
+      "subspace": {
+        "rmse_mV": 43.370224270638275,
+        "model_file": "model_matlab_prefix_subspace.npz",
+        "sha256": "c531a8338cbe26abc914e97e709cdad401ab3ba30f041cb83b6b5e931dbe59bf",
+        "spectral_radius": 0.9093994267362664,
+        "refinement": null
+      },
+      "output_error": {
+        "rmse_mV": 43.36726663192579,
+        "model_file": "model_matlab_prefix_output_error.npz",
+        "sha256": "a9351ce1cee15ce155b1ebb1f38eaa282f8925749adcb06cdb2e17be9e76ff83",
+        "spectral_radius": 0.9097525702673704,
+        "refinement": {
+          "stable": true,
+          "optimizer_success": true,
+          "nfev": 14,
+          "message": "`xtol` termination condition is satisfied.",
+          "training_skip": 200,
+          "training_cost": 93.86803965422905
+        }
+      }
+    }
+  },
+  "raw_samples": 188000,
+  "scored_test_samples": 78750,
+  "initialization": "Least squares from first 50 test inputs and outputs; no later test output used for fitting",
+  "order": 6,
+  "block_rows": 20,
+  "detrend": true,
+  "variants": [
+    {
+      "variant": "loader_prefix",
+      "estimation_slice": [
+        5200,
+        105200
+      ],
+      "method": "subspace",
+      "rmse_mV": 43.34,
+      "delta_vs_published_mV": -0.06
+    },
+    {
+      "variant": "loader_prefix",
+      "estimation_slice": [
+        5200,
+        105200
+      ],
+      "method": "output_error",
+      "rmse_mV": 43.33,
+      "delta_vs_published_mV": -0.07
+    },
+    {
+      "variant": "matlab_prefix",
+      "estimation_slice": [
+        0,
+        105200
+      ],
+      "method": "subspace",
+      "rmse_mV": 43.37,
+      "delta_vs_published_mV": -0.03
+    },
+    {
+      "variant": "matlab_prefix",
+      "estimation_slice": [
+        0,
+        105200
+      ],
+      "method": "output_error",
+      "rmse_mV": 43.37,
+      "delta_vs_published_mV": -0.03
+    }
+  ],
+  "published_rmse_mV": 43.4,
+  "validity_domain": {
+    "input_amplitude": {
+      "form": "interval",
+      "lower": -2.9331691419065464,
+      "upper": 2.88784802207374,
+      "unit": "unit:V"
+    },
+    "input_rms": {
+      "form": "exact",
+      "value": 0.6767948037700687,
+      "unit": "unit:V"
+    },
+    "input_band": {
+      "form": "interval",
+      "lower": 50.0,
+      "upper": 8750.0,
+      "unit": "unit:HZ",
+      "note": "band holding 99% of input power"
+    },
+    "sampling_time": {
+      "form": "exact",
+      "value": 1.953125e-05,
+      "unit": "unit:SEC"
+    },
+    "interpretation": "Observed raw-input training envelope; not a bound on prediction error. Welch band uses equal 0.5% power tails."
+  },
+  "test_inside_training_amplitude": 0.9999873096446701,
+  "environment": {
+    "python": "3.12.14",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.44-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "nonlinear_benchmarks": "1.0.1"
+    },
+    "captured_at": "2026-10-10T18:47:09+00:00"
+  }
+}

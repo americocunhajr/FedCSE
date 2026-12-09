@@ -1,0 +1,11 @@
+{
+    "data_license": "CC-BY3_0-IT (http://creativecommons.org/licenses/by/3.0/deed.en)",
+    "data_creator": "ESM working group",
+    "data_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "original_data_mediator": "Rete Accelerometrica Nazionale - RAN Download (http://www.mot1.it/randownload/)",
+    "original_data_mediator_citation": "Ufficio Rischio Sismico e Vulcanico del Dipartimento della Protezione Civile (http://www.protezionecivile.gov.it/)",
+    "original_data_creator": "network: IT (Italian Strong Motion Network (RAN)); owner: Presidency of Counsil of Ministers - Civil Protection Department (PCM - DPC)",
+    "original_data_creator_citation": "Presidency Of Counsil Of Ministers-Civil Protection Department. (1972). Italian Strong Motion Network. Presidency of Counsil of Ministers - Civil Protection Department. https://doi.org/10.7914/SN/IT http://www.fdsn.org/networks/detail/IT/",
+    "original_data_mediator_citation_long": "Servizio Monitoraggio Sismico del Territorio - Ufficio Rischio Sismico e Vulcanico del Dipartimento della Protezione Civile (http://www.protezionecivile.gov.it/)",
+    "data_license_html": "<a rel=\"license\" href=\"http://creativecommons.org/licenses/by/3.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by/3.0/88x31.png\" /></a><br /><span xmlns:dct=\"http://purl.org/dc/terms/\" property=\"dct:title\">The website RANDownlad</span> by <a xmlns:cc=\"http://creativecommons.org/ns#\" href=\"http://www.protezionecivile.it\" property=\"cc:attributionName\" rel=\"cc:attributionURL\">Italian Civil Protection Department - Presidency of the Council of Ministers</a> is licensed under a <a rel=\"license\" href=\"http://creativecommons.org/licenses/by/3.0/\">Creative Commons Attribution 3.0 Unported License</a>."
+}

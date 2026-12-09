@@ -1,0 +1,411 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP",
+  "@type": "eng:dataset",
+  "dcterms:conformsTo": "urn:fca:profile:0.8.0",
+  "eng:profileVersion": "0.8.0",
+  "eng:title": "Processed east-component acceleration at Novellara, event IT-2012-0008",
+  "eng:relations": [],
+  "eng:dataOrigin": "field-monitoring",
+  "eng:repository": "ESM",
+  "eng:sourceURL": [
+    "https://esm-db.eu/esmws/eventdata/1/query?eventid=IT-2012-0008&station=NVL&format=ascii&processing-type=MP&data-type=ACC",
+    "https://esm-db.eu/esmws/credits/1/query?eventid=IT-2012-0008&network=IT&station=NVL&location=&instrument=HN&indent=true"
+  ],
+  "eng:identity": {
+    "eng:mode": "proxy-publication",
+    "eng:assetUri": "https://esm-db.eu/esmws/eventdata/1/query?eventid=IT-2012-0008&station=NVL&format=ascii&processing-type=MP&data-type=ACC",
+    "eng:proxyPublication": "https://doi.org/10.13127/esm.3",
+    "eng:strength": "proxy",
+    "eng:note": "Waveform identified by event, network, station and stream; no waveform-level PID."
+  },
+  "eng:version": {
+    "value": {
+      "database_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+      "export_timestamp": "20261010_145942.284"
+    },
+    "status": "partial",
+    "evidence": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: DATABASE_VERSION is empty and joined to HEADER_FORMAT; DATA_CITATION names ESM 3.0, export time is not a waveform version"
+  },
+  "eng:rights": {
+    "license": {
+      "value": "CC-BY3_0-IT (http://creativecommons.org/licenses/by/3.0/deed.en)",
+      "status": "supported",
+      "evidence": "audits/sources/esm_credits.json:data_license,data_license_html; label suffix IT differs from linked Unported deed"
+    },
+    "training_use": {
+      "value": "unclear",
+      "status": "partial",
+      "evidence": "audits/sources/esm_credits.json supplies CC BY 3.0 terms; no training-specific assertion; jurisdiction label ambiguity requires review"
+    },
+    "redistribution": {
+      "value": "permitted-with-conditions",
+      "status": "supported",
+      "evidence": "audits/sources/esm_credits.json:data_license_html explicitly states Attribution 3.0 Unported; preserve original creator, mediator, attribution and license"
+    }
+  },
+  "eng:macro": {
+    "data_origin": {
+      "value": "field-monitoring",
+      "status": "supported",
+      "evidence": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: EVENT_ID, event time, INSTRUMENT and original network creator"
+    },
+    "system": {
+      "value": {
+        "NETWORK": "IT",
+        "STATION_CODE": "NVL",
+        "INSTRUMENT": "sensor = MS2007+ [Syscom] | digitizer = 130-01/3 [Reftek]"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "hint": "What governing model or physical test setup produced it?"
+    },
+    "domain_of_definition": {
+      "value": {
+        "STATION_LATITUDE_DEGREE": "44.843000",
+        "STATION_LONGITUDE_DEGREE": "10.731500",
+        "DATE_TIME_FIRST_SAMPLE_YYYYMMDD_HHMMSS": "20120520_020336.000",
+        "DURATION_S": "160.200"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "hint": "Which space, time interval, parameters and dimensionality?"
+    },
+    "discretization_or_sampling": {
+      "value": {
+        "SAMPLING_INTERVAL_S": "0.005000",
+        "NDATA": "32040",
+        "STREAM": "HNE"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "hint": "Which mesh/time step or sampling rate, sensors and locations?"
+    },
+    "forcing": {
+      "value": {
+        "EVENT_ID": "IT-2012-0008",
+        "EVENT_LATITUDE_DEGREE": "44.8955",
+        "EVENT_LONGITUDE_DEGREE": "11.2635",
+        "EVENT_DEPTH_KM": "9.5",
+        "MAGNITUDE_W": "6.1"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "hint": "Which initial/boundary conditions, loads or excitation signal?"
+    },
+    "quantities": {
+      "value": {
+        "UNITS": "cm/s^2",
+        "DATA_TYPE": "ACCELERATION"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "hint": "Which variables, quantity kinds and physical units?"
+    },
+    "fidelity_and_uncertainty": {
+      "value": {
+        "PROCESSING": "manual (Paolucci et al., 2011)",
+        "BASELINE_CORRECTION": "BASELINE REMOVED",
+        "FILTER_TYPE": "BUTTERWORTH",
+        "FILTER_ORDER": "2",
+        "LOW_CUT_FREQUENCY_HZ": "0.040",
+        "HIGH_CUT_FREQUENCY_HZ": "30.000"
+      },
+      "status": "partial",
+      "evidence": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: listed processing keys; sensor calibration and quantitative uncertainty unstated"
+    },
+    "volume_and_format": {
+      "value": {
+        "NDATA": "32040",
+        "HEADER_FORMAT": "DYNA 1.2"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "hint": "How large is it, and how is it represented?"
+    },
+    "intended_tasks": {
+      "value": "Strong-motion/structural analysis; record-specific validation task unstated",
+      "status": "partial",
+      "evidence": "audits/sources/esm_credits.json:data_citation and waveform ACCELERATION representation; use is a curator inference"
+    },
+    "regime_and_parameter_domain": {
+      "value": {
+        "MAGNITUDE_W": "6.1",
+        "EPICENTRAL_DISTANCE_KM": "42.4",
+        "VS30_M/S": "190",
+        "SITE_CLASSIFICATION_EC8": "C"
+      },
+      "status": "supported",
+      "evidence": "ESM ASCII header keys MAGNITUDE_W, EPICENTRAL_DISTANCE_KM, VS30_M/S and SITE_CLASSIFICATION_EC8",
+      "hint": "Which dimensionless groups or operating ranges apply?"
+    }
+  },
+  "eng:domainExtension": {
+    "eng:namespace": "urn:dce:domain-extension:strong-motion-seismology:0.1",
+    "eng:version": "0.1",
+    "eng:status": "supported",
+    "eng:evidence": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+    "eng:fields": {
+      "moment_magnitude": "6.1",
+      "epicentral_distance_km": "42.4",
+      "vs30_m_per_s": "190",
+      "site_class_ec8": "C",
+      "instrument": "sensor = MS2007+ [Syscom] | digitizer = 130-01/3 [Reftek]",
+      "filter_low_cut_hz": "0.040",
+      "filter_high_cut_hz": "30.000"
+    },
+    "eng:sourceNamespace": "esm",
+    "eng:community": "strong-motion seismology"
+  },
+  "eng:fixity": [
+    {
+      "file": "IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "sha256": "56b6dead61829a0d4c0036a960278f85d40ebeed382ef4ab9b2825f4f59fbcd2",
+      "published": null,
+      "match": null
+    }
+  ],
+  "eng:evidence": {
+    "eng:kind": "field-monitoring",
+    "eng:runIdentity": "asserted",
+    "eng:reproducibility": "described",
+    "eng:note": "Event, station and stream identify the recording; the processed waveform and its filter parameters are published."
+  },
+  "eng:assetType": "dataset",
+  "eng:sourceEvidenceSheet": "outputs/step02/esm/filled_sheet.json",
+  "eng:sourceRecordChecksum": "e8722f4e7c8ec7d040f8d17e105d99b74369979b1f784023b9369132f05f593f",
+  "eng:accessAndTerms": {
+    "eng:visibility": "public",
+    "eng:termsStatus": "explicit-license",
+    "eng:license": "https://creativecommons.org/licenses/by/3.0/",
+    "eng:trainingUse": "conditional-permission",
+    "eng:redistribution": "conditional-permission",
+    "eng:note": "Waveform credits state CC BY 3.0 (label CC-BY3_0-IT); attribution of the original network is required.",
+    "eng:sourceTerms": {
+      "eng:termsStatus": "explicit-license",
+      "eng:license": "https://creativecommons.org/licenses/by/3.0/",
+      "eng:source": "ESM credits web service, event IT-2012-0008, station IT.NVL",
+      "eng:archivedCopy": "code/audits/sources/esm_credits.json",
+      "eng:statement": "Waveform credits state CC BY 3.0 (label CC-BY3_0-IT); attribution of the original network is required."
+    },
+    "eng:useAssessments": [
+      {
+        "eng:activity": "model-training",
+        "eng:status": "conditional-permission",
+        "eng:conditions": [
+          "attribution (CC BY 3.0 IT)"
+        ],
+        "eng:interpretation": {
+          "eng:status": "curator-interpretation",
+          "eng:reason": "CC BY 3.0 grants reproduction and adaptation with attribution; training is read as such a use.",
+          "eng:evidence": "code/audits/sources/esm_credits.json"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      },
+      {
+        "eng:activity": "redistribution",
+        "eng:status": "conditional-permission",
+        "eng:conditions": [
+          "attribution (CC BY 3.0 IT)"
+        ],
+        "eng:interpretation": {
+          "eng:status": "source-statement",
+          "eng:reason": "ESM credits state CC BY 3.0.",
+          "eng:evidence": "code/audits/sources/esm_credits.json"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      }
+    ],
+    "eng:legacyFlags": {
+      "eng:trainingUse": "undetermined",
+      "eng:redistribution": "permitted"
+    }
+  },
+  "eng:versionLifecycle": {
+    "eng:status": "legacy-unversioned",
+    "eng:legacyProxy": "https://doi.org/10.13127/esm.3",
+    "eng:note": "Database release ESM 3.0 is citable; the waveform header leaves DATABASE_VERSION empty."
+  },
+  "eng:steward": [
+    {
+      "schema:name": "ESM database (INGV and ORFEUS Strong-Motion SMC)",
+      "schema:url": "https://esm-db.eu"
+    }
+  ],
+  "eng:integrity": {
+    "eng:status": "third-party-host-no-checksum",
+    "eng:checksumAlgorithm": "SHA-256",
+    "eng:checksumValue": "56b6dead61829a0d4c0036a960278f85d40ebeed382ef4ab9b2825f4f59fbcd2",
+    "eng:localFile": "IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+    "eng:note": "Computed by the audit on the retrieved file; ESM publishes no checksum."
+  },
+  "eng:readinessEvidence": {
+    "eng:dataOrigin": {
+      "status": "S",
+      "reason": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: EVENT_ID, event time, INSTRUMENT and original network creator",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:system": {
+      "status": "S",
+      "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:domainOfDefinition": {
+      "status": "S",
+      "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:discretizationOrSampling": {
+      "status": "S",
+      "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:forcing": {
+      "status": "S",
+      "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:quantities": {
+      "status": "S",
+      "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:fidelityUncertainty": {
+      "status": "P",
+      "reason": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: listed processing keys; sensor calibration and quantitative uncertainty unstated",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:volumeFormat": {
+      "status": "S",
+      "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:intendedTasks": {
+      "status": "P",
+      "reason": "audits/sources/esm_credits.json:data_citation and waveform ACCELERATION representation; use is a curator inference",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "curator-extracted",
+      "evidenceOriginReason": "use inferred by the curator"
+    },
+    "Identity": {
+      "status": "P",
+      "reason": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: EVENT_ID, NETWORK, STATION_CODE, STREAM; file is retrievable, no waveform-specific PID stated",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Version": {
+      "status": "P",
+      "reason": "audits/sources/IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC header: DATABASE_VERSION is empty and joined to HEADER_FORMAT; DATA_CITATION names ESM 3.0, export time is not a waveform version",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Terms stated": {
+      "status": "S",
+      "reason": "audits/sources/esm_credits.json:data_license,data_license_html; label suffix IT differs from linked Unported deed",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Training permitted": {
+      "status": "P",
+      "reason": "licence permits reuse and adaptation but does not address training; CC BY 3.0 credits",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "curator-extracted",
+      "evidenceOriginReason": "interpretation of the stated licence"
+    },
+    "Redistribution permitted": {
+      "status": "S",
+      "reason": "CC BY 3.0: attribution only",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Fixity": {
+      "status": "P",
+      "reason": "checksum computed by the audit on retrieved bytes, or only part of the asset hashed",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "curator-computed",
+      "evidenceOriginReason": "checksum computed by the audit on retrieved bytes"
+    },
+    "Domain extension": {
+      "status": "S",
+      "reason": "ESM ASCII header of IT.NVL..HNE.D.IT-2012-0008.ACC.MP.ASC",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Relations": {
+      "status": "A",
+      "reason": "no typed relation",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "none",
+      "evidenceOriginReason": "no evidence supports the cell"
+    },
+    "eng:regimeParameterDomain": {
+      "status": "S",
+      "reason": "ESM ASCII header keys MAGNITUDE_W, EPICENTRAL_DISTANCE_KM, VS30_M/S and SITE_CLASSIFICATION_EC8",
+      "sources": [
+        "outputs/step02/esm/filled_sheet.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    }
+  },
+  "eng:readinessRules": "governance.READINESS_RULES",
+  "eng:auditedUnit": {
+    "eng:unit": "individual waveform",
+    "eng:note": "One processed acceleration waveform (event IT-2012-0008, station IT.NVL, channel HNE); database-level documentation is not the unit"
+  },
+  "eng:originSummary": {
+    "eng:class": "single",
+    "eng:origins": [
+      "field-monitoring"
+    ],
+    "eng:basis": "stated for this dataset"
+  }
+}

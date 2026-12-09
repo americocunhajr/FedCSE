@@ -1,0 +1,76 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:burgers:run:validation-v2",
+  "@type": "eng:workflow-run",
+  "dcterms:conformsTo": "urn:fca:profile:0.8.0",
+  "eng:profileVersion": "0.8.0",
+  "eng:title": "Validation run of surrogate v2",
+  "eng:relations": [
+    {
+      "eng:role": "input",
+      "eng:target": "urn:fca:burgers:dataset:test",
+      "eng:resolution": "local"
+    },
+    {
+      "eng:role": "execution-environment",
+      "eng:target": "urn:fca:burgers:environment",
+      "eng:resolution": "local"
+    }
+  ],
+  "eng:runKind": "validation",
+  "eng:evidence": {
+    "eng:kind": "simulation",
+    "eng:runIdentity": "asserted",
+    "eng:reproducibility": "replayable"
+  },
+  "eng:assetType": "workflow-run",
+  "eng:macro": {
+    "data_origin": {
+      "status": "unknown",
+      "value": null
+    },
+    "system": {
+      "status": "unknown",
+      "value": null
+    },
+    "domain_of_definition": {
+      "status": "unknown",
+      "value": null
+    },
+    "discretization_or_sampling": {
+      "status": "unknown",
+      "value": null
+    },
+    "forcing": {
+      "status": "unknown",
+      "value": null
+    },
+    "quantities": {
+      "status": "unknown",
+      "value": null
+    },
+    "fidelity_and_uncertainty": {
+      "status": "unknown",
+      "value": null
+    },
+    "regime_and_parameter_domain": {
+      "status": "unknown",
+      "value": null
+    },
+    "volume_and_format": {
+      "status": "unknown",
+      "value": null
+    },
+    "intended_tasks": {
+      "status": "unknown",
+      "value": null
+    }
+  }
+}

@@ -1,0 +1,2894 @@
+{
+  "isSyntheticDemo": false,
+  "records": 29,
+  "queries": 8,
+  "outcome_comparisons": 464,
+  "all_verified": true,
+  "optimade_version": "1.5.0",
+  "mongomock_version": "4.3.0",
+  "scope": "official parser and Mongo transformer, local mongomock execution; no remote provider",
+  "checks": [
+    {
+      "world": "open",
+      "query": "CQ1",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "dataset"
+              }
+            },
+            {
+              "_eng_data_origin": {
+                "$eq": "simulation"
+              }
+            },
+            {
+              "$and": [
+                {
+                  "$or": [
+                    {
+                      "$and": [
+                        {
+                          "_eng_re_tau_min": {
+                            "$gte": 900
+                          }
+                        },
+                        {
+                          "_eng_re_tau_max": {
+                            "$lte": 1100
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "$and": [
+                        {
+                          "_eng_re_tau_kind": {
+                            "$eq": "range"
+                          }
+                        },
+                        {
+                          "$or": [
+                            {
+                              "$and": [
+                                {
+                                  "_eng_re_tau_min": {
+                                    "$gte": 900
+                                  }
+                                },
+                                {
+                                  "_eng_re_tau_min": {
+                                    "$lte": 1100
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "$and": [
+                                {
+                                  "_eng_re_tau_max": {
+                                    "$gte": 900
+                                  }
+                                },
+                                {
+                                  "_eng_re_tau_max": {
+                                    "$lte": 1100
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "_eng_re_tau_unit": {
+                    "$eq": "UNITLESS"
+                  }
+                }
+              ]
+            },
+            {
+              "_eng_nx": {
+                "$gte": 2048
+              }
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "dataset"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_data_origin": {
+                    "$eq": "simulation"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_data_origin": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_data_origin": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "$or": [
+                    {
+                      "$and": [
+                        {
+                          "_eng_re_tau_min": {
+                            "$lte": 1100
+                          }
+                        },
+                        {
+                          "_eng_re_tau_max": {
+                            "$gte": 900
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "$or": [
+                        {
+                          "$or": [
+                            {
+                              "_eng_re_tau_min": {
+                                "$exists": false
+                              }
+                            },
+                            {
+                              "_eng_re_tau_min": {
+                                "$eq": null
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "$or": [
+                            {
+                              "_eng_re_tau_max": {
+                                "$exists": false
+                              }
+                            },
+                            {
+                              "_eng_re_tau_max": {
+                                "$eq": null
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "$or": [
+                            {
+                              "_eng_re_tau_kind": {
+                                "$exists": false
+                              }
+                            },
+                            {
+                              "_eng_re_tau_kind": {
+                                "$eq": null
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_re_tau_unit": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_re_tau_unit": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_re_tau_unit": {
+                        "$ne": "UNITLESS"
+                      }
+                    },
+                    {
+                      "_eng_re_tau_unit": {
+                        "$ne": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_nx": {
+                    "$gte": 2048
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_nx": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_nx": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "open",
+      "query": "CQ2",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "dataset"
+              }
+            },
+            {
+              "_eng_evidencekind": {
+                "$eq": "simulation"
+              }
+            },
+            {
+              "$or": [
+                {
+                  "_eng_reproducibility": {
+                    "$eq": "reconstructable"
+                  }
+                },
+                {
+                  "_eng_reproducibility": {
+                    "$eq": "replayable"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "dataset"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_evidencekind": {
+                    "$eq": "simulation"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_evidencekind": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_evidencekind": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "$or": [
+                    {
+                      "_eng_reproducibility": {
+                        "$eq": "reconstructable"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_reproducibility": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_reproducibility": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_reproducibility": {
+                        "$eq": "replayable"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_reproducibility": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_reproducibility": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "open",
+      "query": "CQ3",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "dataset"
+              }
+            },
+            {
+              "_eng_traininguse": {
+                "$eq": "undetermined"
+              }
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "dataset"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_traininguse": {
+                    "$eq": "undetermined"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_traininguse": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_traininguse": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "open",
+      "query": "CQ4",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "trained-model"
+              }
+            },
+            {
+              "_eng_domainnamespace": {
+                "$eq": "urn:dce:domain-extension:turbulence:0.1"
+              }
+            },
+            {
+              "$and": [
+                {
+                  "$or": [
+                    {
+                      "_eng_envretau_status": {
+                        "$eq": "complete"
+                      }
+                    },
+                    {
+                      "_eng_envretau_status": {
+                        "$eq": "partial"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_envretau_min": {
+                        "$lte": 1000
+                      }
+                    },
+                    {
+                      "_eng_envretau_max": {
+                        "$gte": 1000
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_eng_envretau_unit": {
+                    "$eq": "UNITLESS"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "trained-model"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_domainnamespace": {
+                    "$eq": "urn:dce:domain-extension:turbulence:0.1"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_domainnamespace": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_domainnamespace": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "$and": [
+                    {
+                      "$or": [
+                        {
+                          "_eng_envretau_status": {
+                            "$eq": "complete"
+                          }
+                        },
+                        {
+                          "_eng_envretau_status": {
+                            "$eq": "partial"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "$and": [
+                        {
+                          "_eng_envretau_min": {
+                            "$lte": 1000
+                          }
+                        },
+                        {
+                          "_eng_envretau_max": {
+                            "$gte": 1000
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "_eng_envretau_unit": {
+                        "$eq": "UNITLESS"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_envretau_status": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_envretau_status": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_eng_envretau_status": {
+                    "$eq": "partial"
+                  }
+                },
+                {
+                  "_eng_envretau_status": {
+                    "$eq": "unknown"
+                  }
+                },
+                {
+                  "_eng_envretau_status": {
+                    "$eq": "incompatible"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_envretau_unit": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_envretau_unit": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_envretau_unit": {
+                        "$ne": "UNITLESS"
+                      }
+                    },
+                    {
+                      "_eng_envretau_unit": {
+                        "$ne": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "open",
+      "query": "CQ5",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "benchmark-result"
+              }
+            },
+            {
+              "_eng_benchmarkresolution": {
+                "$eq": "persistent"
+              }
+            },
+            {
+              "_eng_generatingresolution": {
+                "$eq": "persistent"
+              }
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "benchmark-result"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_benchmarkresolution": {
+                    "$eq": "persistent"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_benchmarkresolution": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_benchmarkresolution": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_generatingresolution": {
+                    "$eq": "persistent"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_generatingresolution": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_generatingresolution": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "open",
+      "query": "CQ6",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_lifecycle": {
+                "$eq": "legacy-unversioned"
+              }
+            },
+            {
+              "_eng_identitystrength": {
+                "$eq": "proxy"
+              }
+            },
+            {
+              "$or": [
+                {
+                  "_eng_integrity": {
+                    "$eq": "institutional-host-no-checksum"
+                  }
+                },
+                {
+                  "_eng_integrity": {
+                    "$eq": "third-party-host-no-checksum"
+                  }
+                },
+                {
+                  "_eng_integrity": {
+                    "$eq": "mutable-no-checksum"
+                  }
+                },
+                {
+                  "_eng_integrity": {
+                    "$eq": "checksum-published-not-recomputed"
+                  }
+                },
+                {
+                  "_eng_integrity": {
+                    "$eq": "verification-failed"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_lifecycle": {
+                    "$eq": "legacy-unversioned"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_lifecycle": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_lifecycle": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_identitystrength": {
+                    "$eq": "proxy"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_identitystrength": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_identitystrength": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "$or": [
+                    {
+                      "_eng_integrity": {
+                        "$eq": "institutional-host-no-checksum"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_integrity": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_integrity": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_integrity": {
+                        "$eq": "third-party-host-no-checksum"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_integrity": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_integrity": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_integrity": {
+                        "$eq": "mutable-no-checksum"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_integrity": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_integrity": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_integrity": {
+                        "$eq": "checksum-published-not-recomputed"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_integrity": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_integrity": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_integrity": {
+                        "$eq": "verification-failed"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_integrity": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_integrity": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "open",
+      "query": "CQ7",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "trained-model"
+              }
+            },
+            {
+              "_eng_domainnamespace": {
+                "$eq": "urn:dce:domain-extension:pde-surrogate:0.2"
+              }
+            },
+            {
+              "$and": [
+                {
+                  "$or": [
+                    {
+                      "_eng_envre_status": {
+                        "$eq": "complete"
+                      }
+                    },
+                    {
+                      "_eng_envre_status": {
+                        "$eq": "partial"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_envre_min": {
+                        "$lte": 30.0
+                      }
+                    },
+                    {
+                      "_eng_envre_max": {
+                        "$gte": 45.0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_eng_envre_unit": {
+                    "$eq": "UNITLESS"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "trained-model"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_domainnamespace": {
+                    "$eq": "urn:dce:domain-extension:pde-surrogate:0.2"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_domainnamespace": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_domainnamespace": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "$and": [
+                    {
+                      "$or": [
+                        {
+                          "_eng_envre_status": {
+                            "$eq": "complete"
+                          }
+                        },
+                        {
+                          "_eng_envre_status": {
+                            "$eq": "partial"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "$and": [
+                        {
+                          "_eng_envre_min": {
+                            "$lte": 30.0
+                          }
+                        },
+                        {
+                          "_eng_envre_max": {
+                            "$gte": 45.0
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "_eng_envre_unit": {
+                        "$eq": "UNITLESS"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_envre_status": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_envre_status": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_eng_envre_status": {
+                    "$eq": "partial"
+                  }
+                },
+                {
+                  "_eng_envre_status": {
+                    "$eq": "unknown"
+                  }
+                },
+                {
+                  "_eng_envre_status": {
+                    "$eq": "incompatible"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_envre_unit": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_envre_unit": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_envre_unit": {
+                        "$ne": "UNITLESS"
+                      }
+                    },
+                    {
+                      "_eng_envre_unit": {
+                        "$ne": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "open",
+      "query": "CQ8",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "trained-model"
+              }
+            },
+            {
+              "_eng_domainnamespace": {
+                "$eq": "urn:dce:domain-extension:pde-surrogate:0.2"
+              }
+            },
+            {
+              "$and": [
+                {
+                  "$or": [
+                    {
+                      "_eng_envre_status": {
+                        "$eq": "complete"
+                      }
+                    },
+                    {
+                      "_eng_envre_status": {
+                        "$eq": "partial"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_envre_min": {
+                        "$lte": 30.0
+                      }
+                    },
+                    {
+                      "_eng_envre_max": {
+                        "$gte": 45.0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_eng_envre_unit": {
+                    "$eq": "UNITLESS"
+                  }
+                }
+              ]
+            },
+            {
+              "_eng_acc_re_30_45_rl2_0p02": {
+                "$gte": 0.9
+              }
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "trained-model"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_domainnamespace": {
+                    "$eq": "urn:dce:domain-extension:pde-surrogate:0.2"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_domainnamespace": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_domainnamespace": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "$and": [
+                    {
+                      "$or": [
+                        {
+                          "_eng_envre_status": {
+                            "$eq": "complete"
+                          }
+                        },
+                        {
+                          "_eng_envre_status": {
+                            "$eq": "partial"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "$and": [
+                        {
+                          "_eng_envre_min": {
+                            "$lte": 30.0
+                          }
+                        },
+                        {
+                          "_eng_envre_max": {
+                            "$gte": 45.0
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "_eng_envre_unit": {
+                        "$eq": "UNITLESS"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_envre_status": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_envre_status": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_eng_envre_status": {
+                    "$eq": "partial"
+                  }
+                },
+                {
+                  "_eng_envre_status": {
+                    "$eq": "unknown"
+                  }
+                },
+                {
+                  "_eng_envre_status": {
+                    "$eq": "incompatible"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_envre_unit": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_envre_unit": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_envre_unit": {
+                        "$ne": "UNITLESS"
+                      }
+                    },
+                    {
+                      "_eng_envre_unit": {
+                        "$ne": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_acc_re_30_45_rl2_0p02": {
+                    "$gte": 0.9
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_acc_re_30_45_rl2_0p02": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_acc_re_30_45_rl2_0p02": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "closed",
+      "query": "CQ1",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "dataset"
+              }
+            },
+            {
+              "_eng_data_origin": {
+                "$eq": "simulation"
+              }
+            },
+            {
+              "$and": [
+                {
+                  "$or": [
+                    {
+                      "$and": [
+                        {
+                          "_eng_re_tau_min": {
+                            "$gte": 900
+                          }
+                        },
+                        {
+                          "_eng_re_tau_max": {
+                            "$lte": 1100
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "$and": [
+                        {
+                          "_eng_re_tau_kind": {
+                            "$eq": "range"
+                          }
+                        },
+                        {
+                          "$or": [
+                            {
+                              "$and": [
+                                {
+                                  "_eng_re_tau_min": {
+                                    "$gte": 900
+                                  }
+                                },
+                                {
+                                  "_eng_re_tau_min": {
+                                    "$lte": 1100
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "$and": [
+                                {
+                                  "_eng_re_tau_max": {
+                                    "$gte": 900
+                                  }
+                                },
+                                {
+                                  "_eng_re_tau_max": {
+                                    "$lte": 1100
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "_eng_re_tau_unit": {
+                    "$eq": "UNITLESS"
+                  }
+                }
+              ]
+            },
+            {
+              "_eng_nx": {
+                "$gte": 2048
+              }
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "dataset"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_data_origin": {
+                    "$eq": "simulation"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_data_origin": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_data_origin": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "$or": [
+                    {
+                      "$and": [
+                        {
+                          "_eng_re_tau_min": {
+                            "$lte": 1100
+                          }
+                        },
+                        {
+                          "_eng_re_tau_max": {
+                            "$gte": 900
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "$or": [
+                        {
+                          "$or": [
+                            {
+                              "_eng_re_tau_min": {
+                                "$exists": false
+                              }
+                            },
+                            {
+                              "_eng_re_tau_min": {
+                                "$eq": null
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "$or": [
+                            {
+                              "_eng_re_tau_max": {
+                                "$exists": false
+                              }
+                            },
+                            {
+                              "_eng_re_tau_max": {
+                                "$eq": null
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "$or": [
+                            {
+                              "_eng_re_tau_kind": {
+                                "$exists": false
+                              }
+                            },
+                            {
+                              "_eng_re_tau_kind": {
+                                "$eq": null
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_re_tau_unit": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_re_tau_unit": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_re_tau_unit": {
+                        "$ne": "UNITLESS"
+                      }
+                    },
+                    {
+                      "_eng_re_tau_unit": {
+                        "$ne": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_nx": {
+                    "$gte": 2048
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_nx": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_nx": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "closed",
+      "query": "CQ2",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "dataset"
+              }
+            },
+            {
+              "_eng_evidencekind": {
+                "$eq": "simulation"
+              }
+            },
+            {
+              "$or": [
+                {
+                  "_eng_reproducibility": {
+                    "$eq": "reconstructable"
+                  }
+                },
+                {
+                  "_eng_reproducibility": {
+                    "$eq": "replayable"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "dataset"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_evidencekind": {
+                    "$eq": "simulation"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_evidencekind": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_evidencekind": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "$or": [
+                    {
+                      "_eng_reproducibility": {
+                        "$eq": "reconstructable"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_reproducibility": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_reproducibility": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_reproducibility": {
+                        "$eq": "replayable"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_reproducibility": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_reproducibility": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "closed",
+      "query": "CQ3",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "dataset"
+              }
+            },
+            {
+              "_eng_traininguse": {
+                "$eq": "undetermined"
+              }
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "dataset"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_traininguse": {
+                    "$eq": "undetermined"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_traininguse": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_traininguse": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "closed",
+      "query": "CQ4",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "trained-model"
+              }
+            },
+            {
+              "_eng_domainnamespace": {
+                "$eq": "urn:dce:domain-extension:turbulence:0.1"
+              }
+            },
+            {
+              "$and": [
+                {
+                  "$or": [
+                    {
+                      "_eng_envretau_status": {
+                        "$eq": "complete"
+                      }
+                    },
+                    {
+                      "_eng_envretau_status": {
+                        "$eq": "partial"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_envretau_min": {
+                        "$lte": 1000
+                      }
+                    },
+                    {
+                      "_eng_envretau_max": {
+                        "$gte": 1000
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_eng_envretau_unit": {
+                    "$eq": "UNITLESS"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "trained-model"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_domainnamespace": {
+                    "$eq": "urn:dce:domain-extension:turbulence:0.1"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_domainnamespace": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_domainnamespace": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "$and": [
+                    {
+                      "$or": [
+                        {
+                          "_eng_envretau_status": {
+                            "$eq": "complete"
+                          }
+                        },
+                        {
+                          "_eng_envretau_status": {
+                            "$eq": "partial"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "$and": [
+                        {
+                          "_eng_envretau_min": {
+                            "$lte": 1000
+                          }
+                        },
+                        {
+                          "_eng_envretau_max": {
+                            "$gte": 1000
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "_eng_envretau_unit": {
+                        "$eq": "UNITLESS"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_envretau_status": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_envretau_status": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_eng_envretau_status": {
+                    "$eq": "partial"
+                  }
+                },
+                {
+                  "_eng_envretau_status": {
+                    "$eq": "unknown"
+                  }
+                },
+                {
+                  "_eng_envretau_status": {
+                    "$eq": "incompatible"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_envretau_unit": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_envretau_unit": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_envretau_unit": {
+                        "$ne": "UNITLESS"
+                      }
+                    },
+                    {
+                      "_eng_envretau_unit": {
+                        "$ne": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "closed",
+      "query": "CQ5",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "benchmark-result"
+              }
+            },
+            {
+              "_eng_benchmarkresolution": {
+                "$eq": "persistent"
+              }
+            },
+            {
+              "_eng_generatingresolution": {
+                "$eq": "persistent"
+              }
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "benchmark-result"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_benchmarkresolution": {
+                    "$eq": "persistent"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_benchmarkresolution": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_benchmarkresolution": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_generatingresolution": {
+                    "$eq": "persistent"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_generatingresolution": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_generatingresolution": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "closed",
+      "query": "CQ6",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_lifecycle": {
+                "$eq": "legacy-unversioned"
+              }
+            },
+            {
+              "_eng_identitystrength": {
+                "$eq": "proxy"
+              }
+            },
+            {
+              "$or": [
+                {
+                  "_eng_integrity": {
+                    "$eq": "institutional-host-no-checksum"
+                  }
+                },
+                {
+                  "_eng_integrity": {
+                    "$eq": "third-party-host-no-checksum"
+                  }
+                },
+                {
+                  "_eng_integrity": {
+                    "$eq": "mutable-no-checksum"
+                  }
+                },
+                {
+                  "_eng_integrity": {
+                    "$eq": "checksum-published-not-recomputed"
+                  }
+                },
+                {
+                  "_eng_integrity": {
+                    "$eq": "verification-failed"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_lifecycle": {
+                    "$eq": "legacy-unversioned"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_lifecycle": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_lifecycle": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_identitystrength": {
+                    "$eq": "proxy"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_identitystrength": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_identitystrength": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "$or": [
+                    {
+                      "_eng_integrity": {
+                        "$eq": "institutional-host-no-checksum"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_integrity": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_integrity": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_integrity": {
+                        "$eq": "third-party-host-no-checksum"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_integrity": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_integrity": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_integrity": {
+                        "$eq": "mutable-no-checksum"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_integrity": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_integrity": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_integrity": {
+                        "$eq": "checksum-published-not-recomputed"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_integrity": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_integrity": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_integrity": {
+                        "$eq": "verification-failed"
+                      }
+                    },
+                    {
+                      "$or": [
+                        {
+                          "_eng_integrity": {
+                            "$exists": false
+                          }
+                        },
+                        {
+                          "_eng_integrity": {
+                            "$eq": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "closed",
+      "query": "CQ7",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "trained-model"
+              }
+            },
+            {
+              "_eng_domainnamespace": {
+                "$eq": "urn:dce:domain-extension:pde-surrogate:0.2"
+              }
+            },
+            {
+              "$and": [
+                {
+                  "$or": [
+                    {
+                      "_eng_envre_status": {
+                        "$eq": "complete"
+                      }
+                    },
+                    {
+                      "_eng_envre_status": {
+                        "$eq": "partial"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_envre_min": {
+                        "$lte": 30.0
+                      }
+                    },
+                    {
+                      "_eng_envre_max": {
+                        "$gte": 45.0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_eng_envre_unit": {
+                    "$eq": "UNITLESS"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "trained-model"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_domainnamespace": {
+                    "$eq": "urn:dce:domain-extension:pde-surrogate:0.2"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_domainnamespace": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_domainnamespace": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "$and": [
+                    {
+                      "$or": [
+                        {
+                          "_eng_envre_status": {
+                            "$eq": "complete"
+                          }
+                        },
+                        {
+                          "_eng_envre_status": {
+                            "$eq": "partial"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "$and": [
+                        {
+                          "_eng_envre_min": {
+                            "$lte": 30.0
+                          }
+                        },
+                        {
+                          "_eng_envre_max": {
+                            "$gte": 45.0
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "_eng_envre_unit": {
+                        "$eq": "UNITLESS"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_envre_status": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_envre_status": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_eng_envre_status": {
+                    "$eq": "partial"
+                  }
+                },
+                {
+                  "_eng_envre_status": {
+                    "$eq": "unknown"
+                  }
+                },
+                {
+                  "_eng_envre_status": {
+                    "$eq": "incompatible"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_envre_unit": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_envre_unit": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_envre_unit": {
+                        "$ne": "UNITLESS"
+                      }
+                    },
+                    {
+                      "_eng_envre_unit": {
+                        "$ne": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "world": "closed",
+      "query": "CQ8",
+      "mismatches": [],
+      "definite_subset_possible": true,
+      "mongo_filters": [
+        {
+          "$and": [
+            {
+              "_eng_assettype": {
+                "$eq": "trained-model"
+              }
+            },
+            {
+              "_eng_domainnamespace": {
+                "$eq": "urn:dce:domain-extension:pde-surrogate:0.2"
+              }
+            },
+            {
+              "$and": [
+                {
+                  "$or": [
+                    {
+                      "_eng_envre_status": {
+                        "$eq": "complete"
+                      }
+                    },
+                    {
+                      "_eng_envre_status": {
+                        "$eq": "partial"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_envre_min": {
+                        "$lte": 30.0
+                      }
+                    },
+                    {
+                      "_eng_envre_max": {
+                        "$gte": 45.0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_eng_envre_unit": {
+                    "$eq": "UNITLESS"
+                  }
+                }
+              ]
+            },
+            {
+              "_eng_acc_re_30_45_rl2_0p02": {
+                "$gte": 0.9
+              }
+            }
+          ]
+        },
+        {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "_eng_assettype": {
+                    "$eq": "trained-model"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_assettype": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_assettype": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_domainnamespace": {
+                    "$eq": "urn:dce:domain-extension:pde-surrogate:0.2"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_domainnamespace": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_domainnamespace": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "$and": [
+                    {
+                      "$or": [
+                        {
+                          "_eng_envre_status": {
+                            "$eq": "complete"
+                          }
+                        },
+                        {
+                          "_eng_envre_status": {
+                            "$eq": "partial"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "$and": [
+                        {
+                          "_eng_envre_min": {
+                            "$lte": 30.0
+                          }
+                        },
+                        {
+                          "_eng_envre_max": {
+                            "$gte": 45.0
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "_eng_envre_unit": {
+                        "$eq": "UNITLESS"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_envre_status": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_envre_status": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_eng_envre_status": {
+                    "$eq": "partial"
+                  }
+                },
+                {
+                  "_eng_envre_status": {
+                    "$eq": "unknown"
+                  }
+                },
+                {
+                  "_eng_envre_status": {
+                    "$eq": "incompatible"
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_envre_unit": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_envre_unit": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "$and": [
+                    {
+                      "_eng_envre_unit": {
+                        "$ne": "UNITLESS"
+                      }
+                    },
+                    {
+                      "_eng_envre_unit": {
+                        "$ne": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "$or": [
+                {
+                  "_eng_acc_re_30_45_rl2_0p02": {
+                    "$gte": 0.9
+                  }
+                },
+                {
+                  "$or": [
+                    {
+                      "_eng_acc_re_30_45_rl2_0p02": {
+                        "$exists": false
+                      }
+                    },
+                    {
+                      "_eng_acc_re_30_45_rl2_0p02": {
+                        "$eq": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

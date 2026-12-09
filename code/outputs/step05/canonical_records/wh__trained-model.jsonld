@@ -1,0 +1,209 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:wh:trained-model",
+  "@type": "eng:trained-model",
+  "dcterms:conformsTo": "urn:fca:profile:0.8.0",
+  "eng:profileVersion": "0.8.0",
+  "eng:title": "LTI state-space model (order 6, output_error)",
+  "eng:relations": [
+    {
+      "eng:role": "generated-by",
+      "eng:target": "urn:fca:wh:run:training",
+      "eng:resolution": "local"
+    }
+  ],
+  "eng:modelClass": "discrete-time LTI state space, SISO",
+  "eng:parameterFile": "model_loader_prefix.npz",
+  "eng:parameterSha256": "cb3918477db7102cfc8418fd7c2930af65b99f4609f9b7972f14c45b2e3b8df6",
+  "eng:testInputInsideTrainingAmplitude": 0.9999873096446701,
+  "eng:assetType": "trained-model",
+  "eng:macro": {
+    "data_origin": {
+      "status": "unknown",
+      "value": null
+    },
+    "system": {
+      "status": "unknown",
+      "value": null
+    },
+    "domain_of_definition": {
+      "status": "unknown",
+      "value": null
+    },
+    "discretization_or_sampling": {
+      "status": "unknown",
+      "value": null
+    },
+    "forcing": {
+      "status": "unknown",
+      "value": null
+    },
+    "quantities": {
+      "status": "unknown",
+      "value": null
+    },
+    "fidelity_and_uncertainty": {
+      "status": "unknown",
+      "value": null
+    },
+    "regime_and_parameter_domain": {
+      "status": "unknown",
+      "value": null
+    },
+    "volume_and_format": {
+      "status": "unknown",
+      "value": null
+    },
+    "intended_tasks": {
+      "status": "unknown",
+      "value": null
+    }
+  },
+  "eng:steward": [
+    {
+      "schema:name": "Americo Cunha Jr",
+      "schema:identifier": "https://orcid.org/0000-0002-8342-0363"
+    }
+  ],
+  "eng:versionLifecycle": {
+    "eng:status": "versioned-active",
+    "eng:version": "1.0.0"
+  },
+  "eng:accessAndTerms": {
+    "eng:visibility": "public",
+    "eng:termsStatus": "explicit-license",
+    "eng:license": "https://creativecommons.org/licenses/by/4.0/",
+    "eng:trainingUse": "conditional-permission",
+    "eng:redistribution": "conditional-permission",
+    "eng:note": "Supplementary records, model parameters and results: CC BY 4.0; code: MIT licence.",
+    "eng:sourceTerms": {
+      "eng:termsStatus": "explicit-license",
+      "eng:license": "https://creativecommons.org/licenses/by/4.0/",
+      "eng:source": null,
+      "eng:archivedCopy": null,
+      "eng:statement": "Supplementary records, model parameters and results: CC BY 4.0; code: MIT licence."
+    },
+    "eng:useAssessments": [
+      {
+        "eng:activity": "model-training",
+        "eng:status": "conditional-permission",
+        "eng:conditions": [
+          "attribution (CC BY 4.0)"
+        ],
+        "eng:interpretation": {
+          "eng:status": "source-statement",
+          "eng:reason": "Licence of a record produced in this work.",
+          "eng:evidence": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      },
+      {
+        "eng:activity": "redistribution",
+        "eng:status": "conditional-permission",
+        "eng:conditions": [
+          "attribution (CC BY 4.0)"
+        ],
+        "eng:interpretation": {
+          "eng:status": "source-statement",
+          "eng:reason": "Licence of a record produced in this work.",
+          "eng:evidence": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      }
+    ],
+    "eng:legacyFlags": {
+      "eng:trainingUse": "permitted",
+      "eng:redistribution": "permitted"
+    }
+  },
+  "eng:identity": {
+    "eng:mode": "local-annotation",
+    "eng:assetUri": "urn:fca:wh:trained-model",
+    "eng:strength": "annotation",
+    "eng:note": "Resolves inside the supplementary package; becomes a direct PID when the package DOI is assigned."
+  },
+  "eng:domainExtension": {
+    "eng:namespace": "urn:dce:domain-extension:nonlinear-system-identification:0.1",
+    "eng:version": "0.1",
+    "eng:community": "nonlinear system identification",
+    "eng:fields": {
+      "eng:modelClass": "discrete-time LTI state space, order 6",
+      "eng:errorMetric": "free-run RMSE on the official test slice"
+    }
+  },
+  "eng:integrity": {
+    "eng:status": "checksum-verified",
+    "eng:checksumAlgorithm": "SHA-256",
+    "eng:checksumValue": "cb3918477db7102cfc8418fd7c2930af65b99f4609f9b7972f14c45b2e3b8df6",
+    "eng:localFile": "model_loader_prefix.npz",
+    "eng:note": "Published with the supplement; the replay check recomputes it.",
+    "eng:verification": {
+      "eng:method": "model file digest recomputed and predictions replayed by verify_step01.py",
+      "eng:evidence": "outputs/step01/replay_checks.json",
+      "eng:verifiedBy": "this work"
+    }
+  },
+  "eng:trainingEnvelope": {
+    "eng:basis": "training-input envelope computed by step 1 from the training input segment",
+    "eng:status": "complete",
+    "eng:extension": "urn:dce:domain-extension:nonlinear-system-identification:0.1",
+    "eng:parameters": {
+      "eng:inputAmplitude": {
+        "eng:status": "complete",
+        "eng:kind": "interval",
+        "eng:unit": "V",
+        "eng:min": -2.9331691419065464,
+        "eng:max": 2.88784802207374
+      },
+      "eng:inputBand": {
+        "eng:status": "complete",
+        "eng:kind": "interval",
+        "eng:unit": "HZ",
+        "eng:min": 50.0,
+        "eng:max": 8750.0
+      }
+    },
+    "eng:interpretation": "Bounding box of the recorded training parameters. It does not establish joint parameter coverage, continuous sampling coverage, convex-hull membership, interpolation accuracy, scientific validity or satisfaction of an acceptance requirement.",
+    "eng:legacy": {
+      "input_amplitude": {
+        "form": "interval",
+        "lower": -2.9331691419065464,
+        "upper": 2.88784802207374,
+        "unit": "unit:V"
+      },
+      "input_rms": {
+        "form": "exact",
+        "value": 0.6767948037700687,
+        "unit": "unit:V"
+      },
+      "input_band": {
+        "form": "interval",
+        "lower": 50.0,
+        "upper": 8750.0,
+        "unit": "unit:HZ",
+        "note": "band holding 99% of input power"
+      },
+      "sampling_time": {
+        "form": "exact",
+        "value": 1.953125e-05,
+        "unit": "unit:SEC"
+      },
+      "interpretation": "Observed raw-input training envelope; not a bound on prediction error. Welch band uses equal 0.5% power tails."
+    }
+  },
+  "eng:originSummary": {
+    "eng:class": "single",
+    "eng:origins": [
+      "experiment"
+    ],
+    "eng:basis": "inherited from the lineage graph; the graph is authoritative"
+  },
+  "eng:dataOrigin": "experiment"
+}

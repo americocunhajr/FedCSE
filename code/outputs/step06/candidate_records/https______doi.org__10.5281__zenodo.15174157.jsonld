@@ -1,0 +1,603 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "https://doi.org/10.5281/zenodo.15174157",
+  "@type": "eng:dataset",
+  "dct:conformsTo": "urn:dce:engineering-asset-profile:0.6",
+  "schema:name": "BistableX experimental component of v1.0.0 archive",
+  "eng:assetType": "dataset",
+  "eng:dataOrigin": "experiment",
+  "eng:identity": {
+    "eng:mode": "direct-pid",
+    "eng:assetUri": "https://doi.org/10.5281/zenodo.15174157",
+    "eng:pid": "https://doi.org/10.5281/zenodo.15174157",
+    "eng:strength": "direct"
+  },
+  "eng:steward": [
+    {
+      "schema:name": "Joao Pedro C. V. Norenberg"
+    },
+    {
+      "schema:name": "Paulo Sergio Varoto"
+    },
+    {
+      "schema:name": "Samuel da Silva"
+    },
+    {
+      "schema:name": "Americo Cunha Jr"
+    }
+  ],
+  "eng:accessAndTerms": {
+    "eng:visibility": "public",
+    "eng:termsStatus": "restricted-terms",
+    "eng:license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "eng:source": "https://github.com/americocunhajr/BistableX",
+    "eng:trainingUse": "undetermined",
+    "eng:redistribution": "conditional-permission",
+    "eng:note": "CC BY-NC-ND 4.0 retained. Noncommercial sharing of unadapted material is conditionally permitted; noncommercial production/reproduction of adaptations is allowed, their sharing is not. ML training and model-output classification depends on the contemplated use and applicable rights; no blanket permission or prohibition asserted.",
+    "eng:sourceTerms": {
+      "eng:termsStatus": "restricted-terms",
+      "eng:license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "eng:source": "https://github.com/americocunhajr/BistableX",
+      "eng:archivedCopy": "manuscript/audit/sources/bistablex_license.txt",
+      "eng:statement": "CC BY-NC-ND 4.0 retained. Noncommercial sharing of unadapted material is conditionally permitted; noncommercial production/reproduction of adaptations is allowed, their sharing is not. ML training and model-output classification depends on the contemplated use and applicable rights; no blanket permission or prohibition asserted."
+    },
+    "eng:useAssessments": [
+      {
+        "eng:activity": "model-training",
+        "eng:status": "undetermined",
+        "eng:conditions": [
+          "noncommercial use",
+          "no sharing of adapted material"
+        ],
+        "eng:interpretation": {
+          "eng:status": "curator-interpretation",
+          "eng:reason": "CC BY-NC-ND 4.0 does not address training; whether trained weights are adapted material is not settled.",
+          "eng:evidence": "manuscript/audit/sources/bistablex_license.txt"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      },
+      {
+        "eng:activity": "redistribution",
+        "eng:status": "conditional-permission",
+        "eng:conditions": [
+          "noncommercial",
+          "unadapted",
+          "attribution"
+        ],
+        "eng:interpretation": {
+          "eng:status": "source-statement",
+          "eng:reason": "CC BY-NC-ND 4.0 stated by the release.",
+          "eng:evidence": "manuscript/audit/sources/bistablex_license.txt"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      }
+    ],
+    "eng:legacyFlags": {
+      "eng:trainingUse": "undetermined",
+      "eng:redistribution": "restricted"
+    }
+  },
+  "eng:versionLifecycle": {
+    "eng:status": "versioned-active",
+    "eng:version": "v1.0.0"
+  },
+  "eng:validationStatus": "source-grounded-candidate",
+  "eng:macro": {
+    "eng:dataOrigin": "experiment",
+    "eng:system": "Piezoelectric-magneto-elastic bistable cantilever tested on shaker",
+    "eng:domainOfDefinition": "Laboratory configuration across symmetric/asymmetric magnet settings",
+    "eng:discretizationOrSampling": "Selected 6.3Hz trial: 4096 samples at 64Hz, t=0..63.984375s; gain/calibration unresolved",
+    "eng:forcing": "shaker; selected path 6.3Hz and 100mV command, base tilt/magnet angle labels zero; physical input amplitude unknown",
+    "eng:quantities": "X1 base acceleration [g], X2 piezoelectric export [V], X3 vibrometer export [V] conflicts with documented [m/s]; physical conversion unknown",
+    "eng:fidelityUncertainty": "Setup instrument chain documented; 98 vs 100 mV/g and X3 units conflict; calibration and uncertainties unknown",
+    "eng:validityRegime": "Excitation ranges and asymmetry settings in publication",
+    "eng:volumeFormat": "Zenodo v1.0.0 ZIP 774544443 bytes; repository MAT/CSV and MATLAB analysis scripts",
+    "eng:intendedTasks": "harvester validation; nonlinear identification; comparison"
+  },
+  "eng:domainExtension": {
+    "eng:namespace": "urn:dce:domain-extension:energy-harvesting:0.1",
+    "eng:version": "0.1",
+    "eng:community": "energy-harvesting domain specialists (proposed namespace; no official governance established)",
+    "eng:fields": {
+      "excitationAmplitude": {
+        "eng:status": "unknown",
+        "eng:reason": "100mV folder label is command voltage; calibrated base amplitude unresolved"
+      },
+      "excitationFrequency": "frequency sweep; units/source metadata to confirm",
+      "electricalLoad": {
+        "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Resistance",
+        "eng:valueBasis": "physical-unit",
+        "eng:unit": "http://qudt.org/vocab/unit/OHM",
+        "eng:representations": [
+          {
+            "eng:form": "exact",
+            "eng:value": 1000000.0,
+            "eng:source": "https://github.com/americocunhajr/BistableX/blob/main/BistableX_ExperimentalSetup.pdf"
+          }
+        ]
+      },
+      "asymmetry": "magnet rotation and base tilt",
+      "magnetGap": {
+        "eng:status": "unknown",
+        "eng:reason": "numeric gap not mapped to selected trial"
+      },
+      "setupSource": "https://github.com/americocunhajr/BistableX/blob/a6fa3f2a53e3bbc1b38dec8dd9dc0ba47154b353/BistableX_ExperimentalSetup.pdf",
+      "beamDimensions_mm": [
+        145,
+        25.4,
+        0.25
+      ],
+      "patch": "MIDÉ qp16n both sides, parallel",
+      "adhesive": "3M DP460N",
+      "shaker": "TIRA Vib Modal Exciter S 51110-M",
+      "amplifier": "TIRA BAA 500",
+      "accelerometer": "PCB 352A24; setup says 98mV/g",
+      "vibrometer": "Polytec OFV-505 with OFV-5000 controller",
+      "DAQ": "LMS SCADAS Mobile; LMS Testlab version unreported",
+      "voltageProbe": "10× attenuation; export compensation not verified",
+      "selectedTrial": {
+        "sourcePath": "DataExperimental/base_rotation_phi=0/single_freq/freq_6.3Hz/mag_vr=0_vl=0/amplitude_100mV",
+        "commit": "a6fa3f2a53e3bbc1b38dec8dd9dc0ba47154b353",
+        "sampleCount": 4096,
+        "samplePeriodSeconds": 0.015625,
+        "samplingFrequencyHz": 64.0,
+        "firstTimeSeconds": 0.0,
+        "lastTimeSeconds": 63.984375,
+        "channelPairs": [
+          "time, X1 base-acceleration export",
+          "time, X2 piezo-voltage export",
+          "time, X3 vibrometer voltage export"
+        ],
+        "sha256MAT": "64f1775d164815c332dab1b3e6638bcf0746b6793066bb74043dad13508fdfb2",
+        "sha256CSV": "186c82b834b8effda6691cb6fb0ad11aa1914353a6d204d3615871fbd19895f3",
+        "maximumCSVvsMATAbsoluteDifference": {
+          "X1": 4.995138049135317e-06,
+          "X2": 4.995973110193813e-07,
+          "X3": 4.999732971189275e-06
+        },
+        "matUnits": [
+          "g",
+          "V",
+          "V",
+          "V"
+        ],
+        "matSensitivity": [
+          100.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "folderExcitation": "6.3 Hz; amplitude_100mV is command label, not measured acceleration",
+        "issues": [
+          "X3 is V in MAT metadata; DataOrganization says m/s; a per-trial vibrometer calibration is not verified",
+          "Setup 98 mV/g vs MAT channel-1 sensitivity 100; DAQ unit conversion provenance unresolved",
+          "Setup specifies 10x probes, but whether X2 export includes correction is not verified",
+          "Magnet gap, actual excitation amplitude, repeated trial identity and uncertainty not established",
+          "Four channel metadata entries but only X1/X2/X3 time exports; identical SerialNo entries do not establish separate instrument identities. Exported coherence/FRFs are not calibration or uncertainty certificates."
+        ],
+        "physicalModelDecision": "Insufficient information for quantitative displacement/velocity/power model validation; inspect sensor gains and calibration first",
+        "metadataChannelCount": 4,
+        "exportedTimeSeries": [
+          "X1",
+          "X2",
+          "X3"
+        ],
+        "metadataSerialNumbers": [
+          "14A67083",
+          "14A67083",
+          "14A67083",
+          "14A67083"
+        ],
+        "spectralExports": {
+          "S1": {
+            "rows": 1601,
+            "frequencyRangeHz": [
+              0.0,
+              25.0
+            ]
+          },
+          "S2": {
+            "rows": 1601,
+            "frequencyRangeHz": [
+              0.0,
+              25.0
+            ]
+          },
+          "S3": {
+            "rows": 1601,
+            "frequencyRangeHz": [
+              0.0,
+              25.0
+            ]
+          },
+          "H1_2": {
+            "rows": 1601,
+            "frequencyRangeHz": [
+              0.0,
+              25.0
+            ]
+          },
+          "H1_3": {
+            "rows": 1601,
+            "frequencyRangeHz": [
+              0.0,
+              25.0
+            ]
+          },
+          "C1_2": {
+            "rows": 1601,
+            "frequencyRangeHz": [
+              0.0,
+              25.0
+            ]
+          },
+          "C1_3": {
+            "rows": 1601,
+            "frequencyRangeHz": [
+              0.0,
+              25.0
+            ]
+          }
+        }
+      },
+      "releaseTrialMembership": {
+        "releaseCommit": "5f11d9ddb84d2995ebbf1b473af849ded09bf115",
+        "releaseTreeSHA": "5f11d9ddb84d2995ebbf1b473af849ded09bf115",
+        "selectedTrials": [
+          {
+            "path": "DataExperimental/base_rotation_phi=0/single_freq/freq_6.3Hz/mag_vr=0_vl=0/amplitude_100mV.mat",
+            "releaseBlob": "332e95ba58d07b2e58c01360b36ed8123eefdc33",
+            "mainBlob": "332e95ba58d07b2e58c01360b36ed8123eefdc33",
+            "same": true
+          }
+        ]
+      },
+      "excitationFrequencyHz": 6.3,
+      "sensorManufacturerSpec": {
+        "source": "https://www.pcb.com/products?m=352a24",
+        "nominalSensitivity_mV_per_g": 100,
+        "nominalSensitivityTolerance_percent": 10,
+        "measurementRange_g_peak": 50,
+        "scope": "Manufacturer model specification only; not calibration of the laboratory serial number"
+      }
+    }
+  },
+  "eng:integrity": "checksum-verified",
+  "schema:url": "https://github.com/americocunhajr/BistableX",
+  "eng:externalAssets": [
+    {
+      "eng:role": "selected-trial-mat",
+      "eng:reference": "https://raw.githubusercontent.com/americocunhajr/BistableX/a6fa3f2a53e3bbc1b38dec8dd9dc0ba47154b353/DataExperimental/base_rotation_phi=0/single_freq/freq_6.3Hz/mag_vr=0_vl=0/amplitude_100mV.mat",
+      "eng:fixity": {
+        "eng:status": "checksum-verified",
+        "eng:reference": "https://github.com/americocunhajr/BistableX/blob/a6fa3f2a53e3bbc1b38dec8dd9dc0ba47154b353/DataExperimental/base_rotation_phi=0/single_freq/freq_6.3Hz/mag_vr=0_vl=0/amplitude_100mV.mat",
+        "eng:checksumAlgorithm": "SHA-256",
+        "eng:checksumValue": "64f1775d164815c332dab1b3e6638bcf0746b6793066bb74043dad13508fdfb2",
+        "eng:localFile": "audit/sources/bistablex_amplitude_100mV.mat",
+        "eng:note": "Digest recomputed from retrieved bytes; applies only to this file, not the entire repository."
+      }
+    }
+  ],
+  "eng:evidenceIssues": [
+    {
+      "field": "eng:domainExtension.eng:fields.selectedTrial.velocitySI",
+      "status": "contradictory",
+      "reason": "DataOrganization labels channel 3 m/s; MAT Unit and DP_Info label X3 V. Per-trial calibration conversion not verified.",
+      "sources": [
+        "audit/sources/bistablex_DataOrganization.txt",
+        "audit/sources/bistablex_amplitude_100mV.mat"
+      ]
+    },
+    {
+      "field": "eng:domainExtension.eng:fields.selectedTrial.accelerometerGain",
+      "status": "contradictory",
+      "reason": "Setup says 98 mV/g; MAT Sensitivity says 100 for channel 1.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf p.1",
+        "audit/sources/bistablex_amplitude_100mV.mat"
+      ]
+    },
+    {
+      "field": "eng:domainExtension.eng:fields.excitationAmplitude",
+      "status": "unknown",
+      "reason": "Command voltage is not measured base acceleration.",
+      "sources": [
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "selected folder path"
+      ]
+    },
+    {
+      "field": "eng:domainExtension.eng:fields.accelerometerRange",
+      "status": "contradictory",
+      "reason": "Setup calls 0.5g the sensor range; manufacturer specification says ±50g peak. Test amplitude vs sensor range may have been conflated; steward clarification required.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf p.1",
+        "https://www.pcb.com/products?m=352a24"
+      ]
+    }
+  ],
+  "eng:scope": "Experimental DataExperimental component of the cited v1.0.0 archive. The same archive also contains DataNumerical outputs; they are outside this worked laboratory audit. Archive DOI is a parent identity, not a separately registered trial PID.",
+  "eng:readinessEvidence": {
+    "eng:dataOrigin": {
+      "status": "S",
+      "reason": "Audited scope is the experimental component of a mixed experimental/numerical archive.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:system": {
+      "status": "S",
+      "reason": "Shaker, beam, patches, magnets, load and instrument chain documented.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:domainOfDefinition": {
+      "status": "P",
+      "reason": "Selected trial has traceable path; magnet gap/strength and some setup dimensions remain unresolved.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:discretizationOrSampling": {
+      "status": "P",
+      "reason": "4096 samples at 64Hz verified; anti-aliasing, synchronization and calibration unresolved.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "curator-extracted",
+      "evidenceOriginReason": "read from the selected MAT file"
+    },
+    "eng:forcing": {
+      "status": "P",
+      "reason": "6.3Hz/100mV command labels verified; calibrated base amplitude unknown.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "curator-extracted",
+      "evidenceOriginReason": "read from file labels"
+    },
+    "eng:quantities": {
+      "status": "P",
+      "reason": "Raw X1[g]/X2[V]/X3[V] verified; X3 m/s description conflicts and SI conversion unknown.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "curator-extracted",
+      "evidenceOriginReason": "read from file headers"
+    },
+    "eng:fidelityUncertainty": {
+      "status": "P",
+      "reason": "Sensor nominal specifications and metadata conflict; trial calibration/UQ unavailable.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:volumeFormat": {
+      "status": "S",
+      "reason": "Version archive fixity verified; selected MAT/CSV bytes and organization inspected.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "curator-computed",
+      "evidenceOriginReason": "archive checksums recomputed by the audit"
+    },
+    "eng:intendedTasks": {
+      "status": "S",
+      "reason": "Nonlinear identification and harvester validation are documented tasks, subject to calibration.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Identity": {
+      "status": "P",
+      "reason": "Version DOI resolves parent archive; audited experimental component/trial lacks a separate acquisition PID.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Version": {
+      "status": "S",
+      "reason": "Zenodo v1.0.0 and tag commit independently verified.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Terms stated": {
+      "status": "S",
+      "reason": "CC BY-NC-ND 4.0 stated; unchanged.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Training permitted": {
+      "status": "A",
+      "reason": "No affirmative use-specific training classification established; legal interpretation remains uncertain.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "none",
+      "evidenceOriginReason": "no evidence supports the cell"
+    },
+    "Redistribution permitted": {
+      "status": "P",
+      "reason": "Unadapted noncommercial sharing conditionally allowed; adaptation sharing restricted.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Domain extension": {
+      "status": "P",
+      "reason": "Selected trial verified; magnet/calibration details and official extension governance incomplete.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Relations": {
+      "status": "A",
+      "reason": "No typed acquisition-run, trained-model or validation-record link.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "none",
+      "evidenceOriginReason": "no evidence supports the cell"
+    },
+    "Fixity": {
+      "status": "S",
+      "reason": "Entire 774544443-byte archive MD5 matches published value; SHA256 recomputed; selected trial file hashes verified.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "curator-computed",
+      "evidenceOriginReason": "MD5 compared with the published value; SHA-256 recomputed"
+    },
+    "Execution evidence": {
+      "status": "P",
+      "reason": "Protocol described; trial acquisition identity/calibration insufficient for independent laboratory repetition.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:regimeParameterDomain": {
+      "status": "P",
+      "reason": "Selected frequency/configuration verified; broader validity and reproducibility depend on missing setup values.",
+      "sources": [
+        "audit/sources/bistablex_setup.pdf pp.1–3",
+        "audit/sources/bistablex_amplitude_100mV.mat",
+        "audit/sources/bistablex_DataOrganization.txt",
+        "results/bistablex_archive_verification.json",
+        "audit/sources/cc_legalcode.html §2(a)(1)"
+      ],
+      "evidenceOrigin": "source-reported"
+    }
+  },
+  "eng:title": "BistableX experimental component of v1.0.0 archive",
+  "dcterms:conformsTo": "urn:fca:profile:0.8.0",
+  "eng:profileVersion": "0.8.0",
+  "eng:legacyExecutionEvidence": {
+    "eng:status": "protocol-described",
+    "eng:protocolSources": [
+      "https://doi.org/10.1007/s11071-025-11893-8",
+      "https://github.com/americocunhajr/BistableX"
+    ],
+    "eng:note": "The source describes experiments; a persistent test-ID list and trial-level calibration are not verified."
+  },
+  "eng:evidence": {
+    "eng:kind": "experiment",
+    "eng:runIdentity": "asserted",
+    "eng:reproducibility": "described",
+    "eng:note": "Source audit: setup described; trial-specific calibration unresolved"
+  },
+  "eng:relations": [],
+  "eng:sourceRecord": "bistablex_v0.6.jsonld",
+  "eng:readinessRules": "governance.READINESS_RULES",
+  "eng:auditedUnit": {
+    "eng:unit": "component of a versioned release",
+    "eng:note": "Experimental component of the BistableX v1.0.0 release and one selected trial; the version DOI identifies the enclosing release (identity partial), the release version covers the component (version supported) and the published archive checksum covers its bytes (fixity supported)"
+  },
+  "eng:originSummary": {
+    "eng:class": "single",
+    "eng:origins": [
+      "experiment"
+    ],
+    "eng:basis": "stated for this dataset"
+  },
+  "eng:termsStatus": "restricted-terms",
+  "eng:trainingUse": "undetermined",
+  "eng:lifecycle": "versioned-active",
+  "eng:identityStrength": "direct",
+  "eng:runIdentity": "asserted",
+  "eng:reproducibility": "described",
+  "eng:evidenceKind": "experiment",
+  "eng:domainNamespace": "urn:dce:domain-extension:energy-harvesting:0.1"
+}

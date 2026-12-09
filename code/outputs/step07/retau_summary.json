@@ -1,0 +1,55 @@
+{
+  "synthetic_demo": false,
+  "isSyntheticDemo": false,
+  "sha256": "caf9b78f7cfcfb84cde95328cbf1e8964b062aa24ab4884b6c2c35bbf3a27045",
+  "statistics": {
+    "n": 800,
+    "min": 997.756,
+    "max": 1000.67,
+    "mean": 999.4,
+    "sd": 0.68,
+    "full_precision": {
+      "min": 997.7561,
+      "max": 1000.669
+    },
+    "time_range": [
+      0.0325,
+      26.0
+    ]
+  },
+  "bands": {
+    "Q1": [
+      900.0,
+      1100.0
+    ],
+    "Q2": [
+      1000.0,
+      1100.0
+    ],
+    "Q3": [
+      1001.0,
+      1100.0
+    ]
+  },
+  "outcomes": {
+    "Q1": {
+      "pointer_only": "indeterminate",
+      "summary_within": "match",
+      "summary_overlaps": "match",
+      "nominal_within": "match"
+    },
+    "Q2": {
+      "pointer_only": "indeterminate",
+      "summary_within": "non-match",
+      "summary_overlaps": "match",
+      "nominal_within": "indeterminate"
+    },
+    "Q3": {
+      "pointer_only": "indeterminate",
+      "summary_within": "non-match",
+      "summary_overlaps": "non-match",
+      "nominal_within": "indeterminate"
+    }
+  },
+  "note": "range bounds the sampled values only; it is not a physical uncertainty or a convergence statement"
+}

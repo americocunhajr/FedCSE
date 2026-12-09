@@ -1,0 +1,158 @@
+{
+  "@context": {
+    "eng": "https://w3id.org/eng-profile/terms#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:realvibrations:rv-000145",
+  "@type": "eng:dataset",
+  "dcterms:conformsTo": "https://w3id.org/eng-profile/0.7",
+  "eng:profileVersion": "0.7.0-draft",
+  "eng:title": "Ford Focus Diesel: hood, engine idling",
+  "eng:relations": [],
+  "eng:dataOrigin": "field-monitoring",
+  "eng:repository": "Real Vibrations",
+  "eng:sourceURL": [
+    "https://realvibrations.nipslab.org/data/car/",
+    "https://realvibrations.nipslab.org/data-acquisition-kits/",
+    "https://realvibrations.nipslab.org/info/",
+    "https://realvibrations.nipslab.org/policy/"
+  ],
+  "eng:identity": {
+    "value": "rv-000145",
+    "status": "partial",
+    "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Record ID; no PID or persistence commitment stated"
+  },
+  "eng:version": {
+    "value": "Published 23/07/2010; version unstated",
+    "status": "partial",
+    "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Published"
+  },
+  "eng:rights": {
+    "license": {
+      "value": "NiPS use policy: nonprofit scientific use, attribution; modification/third-party distribution requires written authorization",
+      "status": "supported",
+      "evidence": "audits/sources/rv_policy.html: policy bullets 1–4"
+    },
+    "training_use": {
+      "value": "unclear",
+      "status": "partial",
+      "evidence": "audits/sources/rv_policy.html: nonprofit scientific use and modification restriction; no express training determination"
+    },
+    "redistribution": {
+      "value": "restricted",
+      "status": "absent",
+      "evidence": "audits/sources/rv_policy.html: prior written authorization required; none supplied for signal redistribution"
+    }
+  },
+  "eng:macro": {
+    "data_origin": {
+      "value": "field-monitoring",
+      "status": "supported",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): vehicle measurement"
+    },
+    "system": {
+      "value": {
+        "source": "Ford Focus Diesel",
+        "mounting": "hood",
+        "kit": "KIT-1",
+        "sensor": "Measurement Specialties 7132A",
+        "DAQ": "National Instruments USB-4432",
+        "PC": "ASUS Eee PC 1000H"
+      },
+      "status": "supported",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/) and audits/sources/rv_kits.html: Acquisition Kit 1"
+    },
+    "domain_of_definition": {
+      "value": {
+        "location": "hood",
+        "length_field": 30,
+        "length_unit": null,
+        "date": "23/07/2010"
+      },
+      "status": "partial",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Length field has no explicit unit; site coordinates and calibrated mounting orientation unstated"
+    },
+    "discretization_or_sampling": {
+      "value": {
+        "sampling_rate_hz": 20000,
+        "axes": [
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      "status": "supported",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Sampling rate (Hz); audits/sources/rv_info.html: four columns time/X/Y/Z"
+    },
+    "forcing": {
+      "value": "Engine at minimum regime, 700 rpm; force history unstated",
+      "status": "partial",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Status"
+    },
+    "quantities": {
+      "value": {
+        "quantity": "acceleration",
+        "unit": "g",
+        "coordinates": [
+          "X",
+          "Y",
+          "Z"
+        ]
+      },
+      "status": "supported",
+      "evidence": "audits/sources/rv_info.html: acceleration units and columns, interpreted with audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/)"
+    },
+    "fidelity_and_uncertainty": {
+      "value": "Instrument chain named; calibration, noise and uncertainty not stated",
+      "status": "partial",
+      "evidence": "audits/sources/rv_kits.html: KIT-1; audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): no trial-linked calibration"
+    },
+    "regime_or_validity_domain": {
+      "value": {
+        "operating_state": "engine idling",
+        "engine_speed_rpm": 700,
+        "vehicle": "Ford Focus Diesel"
+      },
+      "status": "supported",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): model and status"
+    },
+    "volume_and_format": {
+      "value": {
+        "download_name": "car.zip",
+        "reported_size": "7.7 MB",
+        "format": "zipped tab-delimited ASCII, time/X/Y/Z"
+      },
+      "status": "supported",
+      "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/): Downloads; audits/sources/rv_info.html: Signal data format (declaration only)"
+    },
+    "intended_tasks": {
+      "value": "Kinetic-energy-harvesting research at repository level; record-specific task unstated",
+      "status": "partial",
+      "evidence": "audits/sources/rv_info.html: citation title; not a per-record task statement"
+    }
+  },
+  "eng:domainExtension": {
+    "namespace": "realvibrations",
+    "version": "0.1",
+    "status": "supported",
+    "evidence": "audits/sources/rv_car.html (https://realvibrations.nipslab.org/data/car/) and audits/sources/rv_kits.html",
+    "fields": {
+      "device": "KIT-1",
+      "sensor": "Measurement Specialties 7132A",
+      "mounting_point": "hood",
+      "source_category": "Car",
+      "sampling_rate_hz": 20000
+    }
+  },
+  "eng:fixity": [],
+  "eng:evidence": {
+    "eng:kind": "experiment",
+    "eng:runIdentity": "asserted",
+    "eng:reproducibility": "described",
+    "eng:note": "Record ID and acquisition kit link identify a described measurement; no trial calibration or repeatability evidence. Signal not downloaded, plotted or redistributed."
+  }
+}

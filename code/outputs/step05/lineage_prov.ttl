@@ -1,0 +1,38 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix eng: <urn:fca:terms:> .
+
+<urn:fca:burgers:dataset:solver-output> prov:wasGeneratedBy <urn:fca:burgers:run:simulation> .
+<urn:fca:burgers:dataset:test> prov:wasDerivedFrom <urn:fca:burgers:dataset:solver-output> .
+<urn:fca:burgers:dataset:test> prov:wasGeneratedBy <urn:fca:burgers:run:simulation> .
+<urn:fca:burgers:dataset:train-a> prov:wasDerivedFrom <urn:fca:burgers:dataset:solver-output> .
+<urn:fca:burgers:dataset:train-a> prov:wasGeneratedBy <urn:fca:burgers:run:simulation> .
+<urn:fca:burgers:dataset:train-b> prov:wasDerivedFrom <urn:fca:burgers:dataset:solver-output> .
+<urn:fca:burgers:dataset:train-b> prov:wasGeneratedBy <urn:fca:burgers:run:simulation> .
+<urn:fca:burgers:model:v1> prov:wasGeneratedBy <urn:fca:burgers:run:training-v1> .
+<urn:fca:burgers:model:v2> prov:wasGeneratedBy <urn:fca:burgers:run:training-v2> .
+<urn:fca:burgers:model:v2> prov:wasRevisionOf <urn:fca:burgers:model:v1> .
+<urn:fca:burgers:run:simulation> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:burgers:environment> ; prov:hadRole eng:ExecutionEnvironment ] .
+<urn:fca:burgers:run:training-v1> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:burgers:environment> ; prov:hadRole eng:ExecutionEnvironment ] .
+<urn:fca:burgers:run:training-v1> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:burgers:dataset:train-a> ; prov:hadRole eng:TrainingData ] .
+<urn:fca:burgers:run:training-v2> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:burgers:environment> ; prov:hadRole eng:ExecutionEnvironment ] .
+<urn:fca:burgers:run:training-v2> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:burgers:dataset:train-a> ; prov:hadRole eng:TrainingData ] .
+<urn:fca:burgers:run:training-v2> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:burgers:dataset:train-b> ; prov:hadRole eng:TrainingData ] .
+<urn:fca:burgers:run:validation-v1> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:burgers:environment> ; prov:hadRole eng:ExecutionEnvironment ] .
+<urn:fca:burgers:run:validation-v1> prov:used <urn:fca:burgers:dataset:test> .
+<urn:fca:burgers:run:validation-v1> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:burgers:model:v1> ; prov:hadRole eng:ValidatedAsset ] .
+<urn:fca:burgers:run:validation-v2> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:burgers:environment> ; prov:hadRole eng:ExecutionEnvironment ] .
+<urn:fca:burgers:run:validation-v2> prov:used <urn:fca:burgers:dataset:test> .
+<urn:fca:burgers:run:validation-v2> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:burgers:model:v2> ; prov:hadRole eng:ValidatedAsset ] .
+<urn:fca:burgers:validation-record:v1> prov:wasGeneratedBy <urn:fca:burgers:run:validation-v1> .
+<urn:fca:burgers:validation-record:v2> prov:wasGeneratedBy <urn:fca:burgers:run:validation-v2> .
+<urn:fca:wh:benchmark-result> prov:wasGeneratedBy <urn:fca:wh:run:evaluation> .
+<urn:fca:wh:benchmark-result:published> prov:wasGeneratedBy <urn:fca:wh:run:published-evaluation> .
+<urn:fca:wh:run:evaluation> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:wh:benchmark-definition> ; prov:hadRole eng:BenchmarkDefinition ] .
+<urn:fca:wh:run:evaluation> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:wh:environment> ; prov:hadRole eng:ExecutionEnvironment ] .
+<urn:fca:wh:run:evaluation> prov:used <urn:fca:wh:dataset> .
+<urn:fca:wh:run:evaluation> prov:used <urn:fca:wh:trained-model> .
+<urn:fca:wh:run:published-evaluation> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:wh:benchmark-definition> ; prov:hadRole eng:BenchmarkDefinition ] .
+<urn:fca:wh:run:published-evaluation> prov:used <urn:fca:wh:dataset> .
+<urn:fca:wh:run:training> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:wh:environment> ; prov:hadRole eng:ExecutionEnvironment ] .
+<urn:fca:wh:run:training> prov:qualifiedUsage [ a prov:Usage ; prov:entity <urn:fca:wh:dataset> ; prov:hadRole eng:TrainingData ] .
+<urn:fca:wh:trained-model> prov:wasGeneratedBy <urn:fca:wh:run:training> .

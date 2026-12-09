@@ -1,0 +1,350 @@
+{
+  "querySet": "cq-v0.6",
+  "interfaceVersion": "0.6.0",
+  "profileVersion": "0.8.0",
+  "questions": {
+    "CQ1": "Find channel-flow simulation datasets whose friction Reynolds number lies in or reaches 900-1100 and whose streamwise grid has at least 2048 points.",
+    "CQ2": "Find simulation datasets whose generation is at least reconstructable, and report whether it is replayable.",
+    "CQ3": "Find datasets whose permission to train models is undetermined (neither granted nor prohibited).",
+    "CQ4": "Find turbulence models whose recorded training envelope covers Re_tau = 1000 (training coverage only).",
+    "CQ5": "Find benchmark results whose generating run and benchmark links are persistent.",
+    "CQ6": "Find legacy proxy records whose bytes are not verified: missing checksum, checksum not recomputed or failed verification.",
+    "CQ7": "Find Burgers surrogates whose recorded training envelope covers 30 <= Re <= 45 (training-envelope discovery).",
+    "CQ8": "Find Burgers surrogates whose recorded training envelope covers 30 <= Re <= 45 and whose empirical validation evidence shows that at least 90 % of the test predictions in that regime have relative error no greater than 2 % (illustrative requirement)."
+  },
+  "queries": {
+    "CQ1": {
+      "and": [
+        {
+          "eq": [
+            "eng:assetType",
+            "dataset"
+          ]
+        },
+        {
+          "eq": [
+            "eng:dataOrigin",
+            "simulation"
+          ]
+        },
+        {
+          "overlaps": [
+            "eng:frictionReynoldsNumber",
+            [
+              900,
+              1100
+            ]
+          ],
+          "quantityKind": "qk:ReynoldsNumber",
+          "unit": "UNITLESS"
+        },
+        {
+          "gte": [
+            "eng:nx",
+            2048
+          ]
+        }
+      ]
+    },
+    "CQ2": {
+      "and": [
+        {
+          "eq": [
+            "eng:assetType",
+            "dataset"
+          ]
+        },
+        {
+          "eq": [
+            "eng:evidenceKind",
+            "simulation"
+          ]
+        },
+        {
+          "or": [
+            {
+              "eq": [
+                "eng:reproducibility",
+                "reconstructable"
+              ]
+            },
+            {
+              "eq": [
+                "eng:reproducibility",
+                "replayable"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "CQ3": {
+      "and": [
+        {
+          "eq": [
+            "eng:assetType",
+            "dataset"
+          ]
+        },
+        {
+          "eq": [
+            "eng:trainingUse",
+            "undetermined"
+          ]
+        }
+      ]
+    },
+    "CQ4": {
+      "and": [
+        {
+          "eq": [
+            "eng:assetType",
+            "trained-model"
+          ]
+        },
+        {
+          "eq": [
+            "eng:domainNamespace",
+            "urn:dce:domain-extension:turbulence:0.1"
+          ]
+        },
+        {
+          "envelope_covers": [
+            "eng:envelopeRetau",
+            [
+              1000,
+              1000
+            ]
+          ],
+          "quantityKind": "qk:ReynoldsNumber",
+          "unit": "UNITLESS"
+        }
+      ]
+    },
+    "CQ5": {
+      "and": [
+        {
+          "eq": [
+            "eng:assetType",
+            "benchmark-result"
+          ]
+        },
+        {
+          "eq": [
+            "eng:benchmarkResolution",
+            "persistent"
+          ]
+        },
+        {
+          "eq": [
+            "eng:generatingResolution",
+            "persistent"
+          ]
+        }
+      ]
+    },
+    "CQ6": {
+      "and": [
+        {
+          "eq": [
+            "eng:lifecycle",
+            "legacy-unversioned"
+          ]
+        },
+        {
+          "eq": [
+            "eng:identityStrength",
+            "proxy"
+          ]
+        },
+        {
+          "or": [
+            {
+              "eq": [
+                "eng:integrity",
+                "institutional-host-no-checksum"
+              ]
+            },
+            {
+              "eq": [
+                "eng:integrity",
+                "third-party-host-no-checksum"
+              ]
+            },
+            {
+              "eq": [
+                "eng:integrity",
+                "mutable-no-checksum"
+              ]
+            },
+            {
+              "eq": [
+                "eng:integrity",
+                "checksum-published-not-recomputed"
+              ]
+            },
+            {
+              "eq": [
+                "eng:integrity",
+                "verification-failed"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "CQ7": {
+      "and": [
+        {
+          "eq": [
+            "eng:assetType",
+            "trained-model"
+          ]
+        },
+        {
+          "eq": [
+            "eng:domainNamespace",
+            "urn:dce:domain-extension:pde-surrogate:0.2"
+          ]
+        },
+        {
+          "envelope_covers": [
+            "eng:envelopeRe",
+            [
+              30.0,
+              45.0
+            ]
+          ],
+          "quantityKind": "qk:ReynoldsNumber",
+          "unit": "UNITLESS"
+        }
+      ]
+    },
+    "CQ8": {
+      "and": [
+        {
+          "eq": [
+            "eng:assetType",
+            "trained-model"
+          ]
+        },
+        {
+          "eq": [
+            "eng:domainNamespace",
+            "urn:dce:domain-extension:pde-surrogate:0.2"
+          ]
+        },
+        {
+          "envelope_covers": [
+            "eng:envelopeRe",
+            [
+              30.0,
+              45.0
+            ]
+          ],
+          "quantityKind": "qk:ReynoldsNumber",
+          "unit": "UNITLESS"
+        },
+        {
+          "accuracy": {
+            "band": [
+              30.0,
+              45.0
+            ],
+            "property": "eng:acc_re_30_45_rl2_0p02",
+            "threshold": 0.02,
+            "minFraction": 0.9,
+            "metric": "relative L2 error"
+          }
+        }
+      ]
+    }
+  },
+  "properties": {
+    "eng:assetType": "_eng_assettype",
+    "eng:nx": "_eng_nx",
+    "eng:termsStatus": "_eng_termsstatus",
+    "eng:trainingUse": "_eng_traininguse",
+    "eng:lifecycle": "_eng_lifecycle",
+    "eng:identityStrength": "_eng_identitystrength",
+    "eng:integrity": "_eng_integrity",
+    "eng:runIdentity": "_eng_runidentity",
+    "eng:reproducibility": "_eng_reproducibility",
+    "eng:evidenceKind": "_eng_evidencekind",
+    "eng:domainNamespace": "_eng_domainnamespace",
+    "eng:benchmarkResolution": "_eng_benchmarkresolution",
+    "eng:generatingResolution": "_eng_generatingresolution",
+    "eng:envelopeRe": "_eng_envre",
+    "eng:envelopeRetau": "_eng_envretau",
+    "eng:acc_re_30_45_rl2_0p02": "_eng_acc_re_30_45_rl2_0p02"
+  },
+  "report": {
+    "CQ2": "eng:reproducibility",
+    "CQ3": "eng:trainingUse",
+    "CQ6": "eng:integrityCategory"
+  },
+  "expected_open_world": {
+    "CQ1": {
+      "match": [
+        "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow"
+      ],
+      "indeterminate": []
+    },
+    "CQ2": {
+      "match": [
+        "https://github.com/ISosnovik/top",
+        "urn:fca:burgers:dataset:solver-output",
+        "urn:fca:burgers:dataset:test",
+        "urn:fca:burgers:dataset:train-a",
+        "urn:fca:burgers:dataset:train-b"
+      ],
+      "indeterminate": []
+    },
+    "CQ3": {
+      "match": [
+        "https://doi.org/10.5281/zenodo.15174157",
+        "https://github.com/ISosnovik/top",
+        "urn:fca:realvibrations:rv-000145",
+        "urn:fca:wh:dataset"
+      ],
+      "indeterminate": []
+    },
+    "CQ4": {
+      "match": [],
+      "indeterminate": []
+    },
+    "CQ5": {
+      "match": [],
+      "indeterminate": []
+    },
+    "CQ6": {
+      "match": [
+        "urn:fca:wh:dataset",
+        "https://github.com/ISosnovik/top",
+        "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+        "https://turbulence.pha.jhu.edu/Channel5200.aspx",
+        "urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP"
+      ],
+      "indeterminate": [
+        "urn:fca:realvibrations:rv-000145"
+      ]
+    },
+    "CQ7": {
+      "match": [
+        "urn:fca:burgers:model:v2"
+      ],
+      "indeterminate": []
+    },
+    "CQ8": {
+      "match": [],
+      "indeterminate": []
+    }
+  },
+  "requirement_cq8": {
+    "threshold": 0.02,
+    "minFraction": 0.9,
+    "metric": "relative L2 error"
+  },
+  "mapping_notes": "Competency queries CQ1-CQ8 (query set cq-v0.6, Level 1 interface v0.6).\n\nEach query has a natural-language question, a formal predicate over the\nprojected canonical fields, the curator's expected outcomes (written from the\nrecords before the evaluator runs) and the computed outcomes; check scripts\ncompare all of them.\n\nCQ1  \"resolved\" was dropped from the question: no identifier-resolution\n     predicate exists.  The Re_tau clause carries quantity kind and unit.\nCQ2  separates reconstructable generation (method and inputs described) from\n     replayable execution (script, inputs and environment rerun): only these\n     two reproducibility grades match, and the answer reports which one holds.\n     Run identity no longer substitutes for reproducibility.\nCQ3  asks for undetermined training permission; prohibited training is a\n     different answer, reported as a non-match with its reason.\nCQ4  is a training-coverage query: does a turbulence model's recorded\n     training envelope cover Re_tau = 1000?  It says nothing about accuracy.\nCQ5  persistent benchmark lineage; the canonical records hold no positive\n     case, so a separate controlled fixture exercises it (tests).\nCQ6  legacy proxies whose bytes are not verified; the answer distinguishes a\n     missing checksum, a checksum not recomputed and a failed verification.\n     An unknown integrity state stays indeterminate; \"not-applicable\" (no\n     distributed bytes) is a non-match.\nCQ7  training-envelope discovery for Burgers surrogates (30 <= Re <= 45).\nCQ8  CQ7 plus evidence: at least 90 % of the test predictions with\n     30 <= Re <= 45 have relative L2 error <= 2 %.  Thresholds are\n     illustrative engineering requirements, not standards.  Missing\n     validation evidence is indeterminate unless another clause fails.\n     For filter translation the provider materializes the empirical fraction\n     for this requirement (property _eng_acc_re_30_45_rl2_0p02), stamped with\n     the validation record and its version (eng:denormalizedFrom).\n",
+  "history": "CQ1-CQ6 were frozen in cq-v0.3 before the audited records were evaluated; cq-v0.6 revises CQ1-CQ4 and CQ6 as stated in mapping_notes, keeps CQ5, and adds CQ7-CQ8."
+}

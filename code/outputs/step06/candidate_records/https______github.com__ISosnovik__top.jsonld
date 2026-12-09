@@ -1,0 +1,508 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "https://github.com/ISosnovik/top",
+  "@type": "eng:dataset",
+  "eng:validationStatus": "incomplete-example",
+  "schema:name": "TOP: Topology Optimization Process dataset",
+  "eng:assetType": "dataset",
+  "eng:identity": {
+    "eng:mode": "proxy-publication",
+    "eng:assetUri": "https://github.com/ISosnovik/top",
+    "eng:proxyPublication": "https://doi.org/10.1515/rnam-2019-0018",
+    "eng:strength": "proxy"
+  },
+  "eng:integrity": "third-party-host-no-checksum",
+  "eng:externalAssets": [
+    {
+      "eng:role": "dataset-download",
+      "eng:reference": "https://disk.yandex.com/d/1EE7UdYJChIkQQ",
+      "eng:fixity": {
+        "eng:status": "third-party-host-no-checksum",
+        "eng:reference": "https://disk.yandex.com/d/1EE7UdYJChIkQQ",
+        "eng:note": "Third-party cloud-hosted dataset; no checksum or institutional custody was identified."
+      }
+    }
+  ],
+  "eng:steward": [
+    {
+      "schema:name": "Ivan Sosnovik"
+    },
+    {
+      "schema:name": "Ivan Oseledets"
+    }
+  ],
+  "eng:accessAndTerms": {
+    "eng:visibility": "public",
+    "eng:termsStatus": "rights-unknown",
+    "eng:note": "Public repository and download link, but no explicit dataset license was identified. Reuse and redistribution rights therefore remain unknown.",
+    "eng:trainingUse": "undetermined",
+    "eng:redistribution": "undetermined",
+    "eng:sourceTerms": {
+      "eng:termsStatus": "rights-unknown",
+      "eng:license": null,
+      "eng:source": "https://github.com/ISosnovik/top",
+      "eng:archivedCopy": "manuscript/audit/sources/top_repo.json",
+      "eng:statement": "Repository metadata report no licence (license: null); no dataset deposit terms were inspected."
+    },
+    "eng:useAssessments": [
+      {
+        "eng:activity": "model-training",
+        "eng:status": "undetermined",
+        "eng:conditions": [],
+        "eng:interpretation": {
+          "eng:status": "curator-interpretation",
+          "eng:reason": "No dataset licence identified; absence of a licence grants nothing and prohibits nothing explicitly.",
+          "eng:evidence": "manuscript/audit/sources/top_repo.json"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      },
+      {
+        "eng:activity": "redistribution",
+        "eng:status": "undetermined",
+        "eng:conditions": [],
+        "eng:interpretation": {
+          "eng:status": "curator-interpretation",
+          "eng:reason": "No dataset licence identified.",
+          "eng:evidence": "manuscript/audit/sources/top_repo.json"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      }
+    ],
+    "eng:legacyFlags": {
+      "eng:trainingUse": "undetermined",
+      "eng:redistribution": "undetermined"
+    }
+  },
+  "eng:versionLifecycle": {
+    "eng:status": "legacy-unversioned",
+    "eng:legacyProxy": "https://doi.org/10.1515/rnam-2019-0018"
+  },
+  "eng:domainContext": {
+    "eng:physicalSystem": "https://example.org/dce-engineering-profile#TwoDimensionalStructuralTopologyOptimization",
+    "eng:governingModel": "https://example.org/dce-engineering-profile#LinearIsotropicElasticity",
+    "eng:parameters": {
+      "eng:volumeFraction": {
+        "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Ratio",
+        "eng:valueBasis": "normalized-ratio",
+        "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+        "eng:representations": [
+          {
+            "eng:form": "statistical-distribution",
+            "eng:distribution": "normal",
+            "eng:parameters": {
+              "mean": {
+                "eng:value": 0.5,
+                "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+                "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Dimensionless"
+              },
+              "standardDeviation": {
+                "eng:value": 0.1,
+                "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+                "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Dimensionless"
+              }
+            },
+            "eng:source": "https://github.com/ISosnovik/top"
+          }
+        ]
+      }
+    },
+    "eng:samplingDesign": {
+      "eng:fixedXNodeCount": {
+        "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Count",
+        "eng:valueBasis": "normalized-ratio",
+        "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+        "eng:representations": [
+          {
+            "eng:form": "statistical-distribution",
+            "eng:distribution": "poisson",
+            "eng:parameters": {
+              "lambda": {
+                "eng:value": 2.0,
+                "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+                "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Count"
+              }
+            },
+            "eng:source": "https://raw.githubusercontent.com/ISosnovik/top/master/code/sampler.py"
+          }
+        ]
+      },
+      "eng:fixedYNodeCount": {
+        "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Count",
+        "eng:valueBasis": "normalized-ratio",
+        "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+        "eng:representations": [
+          {
+            "eng:form": "statistical-distribution",
+            "eng:distribution": "poisson",
+            "eng:parameters": {
+              "lambda": {
+                "eng:value": 1.0,
+                "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+                "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Count"
+              }
+            },
+            "eng:source": "https://raw.githubusercontent.com/ISosnovik/top/master/code/sampler.py"
+          }
+        ]
+      },
+      "eng:loadNodeCount": {
+        "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Count",
+        "eng:valueBasis": "normalized-ratio",
+        "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+        "eng:representations": [
+          {
+            "eng:form": "statistical-distribution",
+            "eng:distribution": "poisson",
+            "eng:parameters": {
+              "lambda": {
+                "eng:value": 1.0,
+                "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+                "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Count"
+              }
+            },
+            "eng:source": "https://raw.githubusercontent.com/ISosnovik/top/master/code/sampler.py"
+          }
+        ]
+      },
+      "eng:nodeSelection": {
+        "eng:boundaryWeight": 100.0,
+        "eng:interiorWeight": 1.0,
+        "eng:withoutReplacement": true,
+        "eng:source": "https://raw.githubusercontent.com/ISosnovik/top/master/code/sampler.py"
+      },
+      "eng:loadYValue": {
+        "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Force",
+        "eng:valueBasis": "solver-normalized",
+        "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
+        "eng:representations": [
+          {
+            "eng:form": "exact",
+            "eng:value": -1.0,
+            "eng:source": "https://raw.githubusercontent.com/ISosnovik/top/master/code/sampler.py"
+          }
+        ]
+      }
+    }
+  },
+  "eng:numericalFidelity": {
+    "eng:grid": {
+      "eng:nx": 40,
+      "eng:ny": 40
+    },
+    "eng:methods": [
+      {
+        "eng:role": "topology-optimization-method",
+        "eng:method": "https://example.org/dce-engineering-profile#SIMP",
+        "eng:label": "SIMP implemented with ToPy"
+      }
+    ],
+    "eng:iterationCount": 100,
+    "eng:software": "https://github.com/williamhunter/topy"
+  },
+  "schema:url": "https://github.com/ISosnovik/top",
+  "eng:dataOrigin": "simulation",
+  "dct:conformsTo": "urn:dce:engineering-asset-profile:0.6",
+  "eng:macro": {
+    "eng:dataOrigin": "simulation",
+    "eng:system": "Two-dimensional structural topology optimization",
+    "eng:domainOfDefinition": "40×40 design domain; varied sample boundary/load cases",
+    "eng:discretizationOrSampling": "40×40 mesh; 100 optimization iterations per problem",
+    "eng:forcing": "Public load and support sampling procedures",
+    "eng:quantities": "density history; generation load/support configurations not verified as deposited per-sample labels",
+    "eng:fidelityUncertainty": "SIMP p=3, filter radius=1.5, Q4, 100 steps; convergence/error and exact replay not verified",
+    "eng:validityRegime": "accepted random support/load/volume configurations; acceptance bias and out-of-domain generalization unquantified",
+    "eng:volumeFormat": "10,000 NPZ arr_0 tensors, each (100,40,40); approx. 3 GB cloud download not fetched",
+    "eng:intendedTasks": "surrogate training; topology design; method comparison"
+  },
+  "eng:domainExtension": {
+    "eng:namespace": "urn:dce:domain-extension:topology-optimization:0.1",
+    "eng:version": "0.1",
+    "eng:community": "topology-optimization domain specialists (proposed namespace; no official governance established)",
+    "eng:fields": {
+      "volumeFraction": "Normal distribution reported by repository generation code",
+      "penalizationExponent": 3.0,
+      "filterRadius": 1.5,
+      "loadSupportSampling": "Poisson sampling rules documented in generation scripts",
+      "OCExponent": 0.5,
+      "element": "Q4",
+      "degreesOfFreedomPerNode": 2,
+      "generatorCodeCommit": "b02894de558bf98db384936c9811e3a02a21ba97",
+      "generationAcceptance": "all exceptions swallowed and retried; deposited per-sample config/seed and rejection counts unavailable",
+      "volumeDistributionLimitations": "Normal(.5,.1) has tails outside [0,1]; retries change the accepted distribution; rejection statistics unreported",
+      "densityHistorySemantics": "generator appends desvars without explicit copy; array mutation semantics depend on exact ToPy version",
+      "originalReplayStatus": "not replayable: immutable original dependencies, random states and deposit checksums unresolved",
+      "procedureRuntimeDependency": "audited ToPy setup.py declares Python ~=2.7, NumPy<=1.14 and pysparse; unavailable in Python 3.12 runtime",
+      "illustrativeSIMP": "figure_scripts/simp.py and results/simp_reproduction.json describe a new deterministic cantilever with distinct provenance; not the deposited TOP execution"
+    }
+  },
+  "eng:readinessEvidence": {
+    "eng:dataOrigin": {
+      "status": "S",
+      "reason": "Generator is a simulation/optimization procedure.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "curator-extracted",
+      "evidenceOriginReason": "read from the generator code"
+    },
+    "eng:system": {
+      "status": "S",
+      "reason": "Two-dimensional Q4 structural optimization system is source-documented.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:domainOfDefinition": {
+      "status": "S",
+      "reason": "40×40 design domain and sampling rules are explicit.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "curator-extracted",
+      "evidenceOriginReason": "read from the generator code"
+    },
+    "eng:discretizationOrSampling": {
+      "status": "S",
+      "reason": "40×40 elements and 100 iterations are explicit in generation code.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "curator-extracted",
+      "evidenceOriginReason": "read from the generator code"
+    },
+    "eng:forcing": {
+      "status": "P",
+      "reason": "Sampling procedure verified; deposited per-problem load/support labels not inspected.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:quantities": {
+      "status": "P",
+      "reason": "Density histories documented; load/support labels and array-copy semantics need deposit inspection.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:fidelityUncertainty": {
+      "status": "P",
+      "reason": "SIMP p=3/rmin=1.5 verified; deposited convergence/error and dependency fidelity unverified.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "curator-computed",
+      "evidenceOriginReason": "SIMP settings reproduced by an illustrative computation"
+    },
+    "eng:volumeFormat": {
+      "status": "S",
+      "reason": "10,000 NPZ arr_0 tensors and shape documented; deposit bytes not fetched (fixity separately absent).",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "eng:intendedTasks": {
+      "status": "S",
+      "reason": "Continuation/surrogate task is documented; problem-level separation is needed.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Identity": {
+      "status": "P",
+      "reason": "GitHub/code identity is distinct from an immutable deposited-dataset PID.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Version": {
+      "status": "P",
+      "reason": "Inspected generator commit frozen; original dataset release/dependencies not identified.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Terms stated": {
+      "status": "A",
+      "reason": "No dataset-specific license identified in audited record.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "none",
+      "evidenceOriginReason": "no evidence supports the cell"
+    },
+    "Training permitted": {
+      "status": "A",
+      "reason": "No affirmative training grant identified; unknown rights are not a prohibition.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "none",
+      "evidenceOriginReason": "no evidence supports the cell"
+    },
+    "Redistribution permitted": {
+      "status": "A",
+      "reason": "No dataset redistribution grant identified.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "none",
+      "evidenceOriginReason": "no evidence supports the cell"
+    },
+    "Domain extension": {
+      "status": "P",
+      "reason": "Settings verified; governance, accepted-sample distribution and exact replay incomplete.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    },
+    "Relations": {
+      "status": "A",
+      "reason": "No controlled generating-run/model/validation-record edge.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "none",
+      "evidenceOriginReason": "no evidence supports the cell"
+    },
+    "Fixity": {
+      "status": "A",
+      "reason": "No checksum for the deposited NPZ dataset; illustrative SIMP checksum is a separate computation.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "none",
+      "evidenceOriginReason": "no evidence supports the cell"
+    },
+    "Execution evidence": {
+      "status": "P",
+      "reason": "Procedure reconstructed from code; original Python 2.7/ToPy environment, seeds and exact deposited run unavailable.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "curator-computed",
+      "evidenceOriginReason": "procedure reconstructed and partly rerun from code"
+    },
+    "eng:regimeParameterDomain": {
+      "status": "P",
+      "reason": "Accepted configurations may be biased by retry handling; rejection statistics unavailable.",
+      "sources": [
+        "audit/sources/top_sampler.py",
+        "audit/sources/top_generate_data.py",
+        "audit/sources/top_readme.md",
+        "results/top_generator_dependency.json"
+      ],
+      "evidenceOrigin": "source-reported"
+    }
+  },
+  "eng:title": "TOP: Topology Optimization Process dataset",
+  "dcterms:conformsTo": "urn:fca:profile:0.8.0",
+  "eng:profileVersion": "0.8.0",
+  "eng:legacyExecutionEvidence": {
+    "eng:status": "procedure-reconstructable",
+    "eng:reconstructionResources": [
+      "https://raw.githubusercontent.com/ISosnovik/top/master/code/sampler.py",
+      "https://raw.githubusercontent.com/ISosnovik/top/master/code/generate_data.py",
+      "https://github.com/williamhunter/topy"
+    ],
+    "eng:note": "The public code and sampling rules reconstruct the generation procedure and problem distribution, but absence of an immutable run identifier, random seed, and dependency snapshot prevents exact replay of the deposited execution."
+  },
+  "eng:evidence": {
+    "eng:kind": "simulation",
+    "eng:runIdentity": "none",
+    "eng:reproducibility": "reconstructable",
+    "eng:note": "Source audit: generation code public; seeds and dependencies missing"
+  },
+  "eng:relations": [],
+  "eng:sourceRecord": "topopt_v0.6.jsonld",
+  "eng:readinessRules": "governance.READINESS_RULES",
+  "eng:auditedUnit": {
+    "eng:unit": "collection",
+    "eng:note": "Generated topology-optimization collection described by the repository at the inspected generator commit; the deposited NPZ files were not retrieved"
+  },
+  "eng:originSummary": {
+    "eng:class": "single",
+    "eng:origins": [
+      "simulation"
+    ],
+    "eng:basis": "stated for this dataset"
+  },
+  "eng:nx": 40,
+  "eng:termsStatus": "rights-unknown",
+  "eng:trainingUse": "undetermined",
+  "eng:lifecycle": "legacy-unversioned",
+  "eng:identityStrength": "proxy",
+  "eng:runIdentity": "none",
+  "eng:reproducibility": "reconstructable",
+  "eng:evidenceKind": "simulation",
+  "eng:domainNamespace": "urn:dce:domain-extension:topology-optimization:0.1",
+  "eng:integrityCategory": "missing checksum"
+}

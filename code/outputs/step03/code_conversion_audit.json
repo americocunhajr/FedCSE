@@ -1,0 +1,35 @@
+{
+  "source": "https://github.com/americocunhajr/BistableX/blob/a6fa3f2a53e3bbc1b38dec8dd9dc0ba47154b353/DataExperimental/poincare_analysis/chaos_symmetric/main_results_fixed_freq.m",
+  "sha256": "9697f9e0392b6bc6d877ed6a4b7c1e644486bfdc6ac503b0a557e73630cb1cef",
+  "lines": [
+    {
+      "line": 25,
+      "text": "volt = X2(:,2);"
+    },
+    {
+      "line": 26,
+      "text": "velo = smooth(X3(:,2));"
+    },
+    {
+      "line": 29,
+      "text": "velo = smooth(X3(:,2));"
+    },
+    {
+      "line": 32,
+      "text": "volt = [volt; X2(:,2)];"
+    },
+    {
+      "line": 35,
+      "text": "dt = X3(2,1);"
+    },
+    {
+      "line": 36,
+      "text": "ss_velo = v_vec./10;"
+    }
+  ],
+  "code_divisor": 10,
+  "conditional_mm_per_s_per_V": 100.0,
+  "condition": "If code output represents m/s and stored X3 represents V",
+  "status": "unconfirmed",
+  "calibration_verified": false
+}

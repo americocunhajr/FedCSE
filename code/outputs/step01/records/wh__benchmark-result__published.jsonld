@@ -1,0 +1,24 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:wh:benchmark-result:published",
+  "@type": "eng:benchmark-result",
+  "dcterms:conformsTo": "urn:fca:profile:0.7.0-draft",
+  "eng:profileVersion": "0.7.0-draft",
+  "eng:title": "Published LTI baseline",
+  "eng:relations": [
+    {
+      "eng:role": "generated-by",
+      "eng:target": "urn:fca:wh:run:published-evaluation",
+      "eng:resolution": "local"
+    }
+  ],
+  "eng:value": 43.4,
+  "eng:unit": "unit:MilliV"
+}

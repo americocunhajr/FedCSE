@@ -1,0 +1,148 @@
+{
+  "specVersion": "0.3",
+  "profileVersion": "urn:dce:engineering-asset-profile:0.6",
+  "queries": [
+    {
+      "id": "CQ1",
+      "question": "Locate simulation datasets whose friction Reynolds number overlaps [900,1100] and whose x-grid resolution is at least 2048.",
+      "query": {
+        "and": [
+          {
+            "field": "eng:assetType",
+            "op": "eq",
+            "value": "dataset"
+          },
+          {
+            "field": "eng:dataOrigin",
+            "op": "eq",
+            "value": "simulation"
+          },
+          {
+            "field": "eng:domainContext.eng:parameters.eng:frictionReynoldsNumber",
+            "op": "interval-overlaps",
+            "lower": 900,
+            "upper": 1100,
+            "unit": "http://qudt.org/vocab/unit/UNITLESS",
+            "quantityKind": "http://qudt.org/vocab/quantitykind/ReynoldsNumber",
+            "valueBasis": "physical-unit"
+          },
+          {
+            "field": "eng:numericalFidelity.eng:grid.eng:nx",
+            "op": "gte",
+            "value": 2048
+          }
+        ]
+      }
+    },
+    {
+      "id": "CQ2",
+      "question": "Identify generated datasets whose provenance is identified/replayable or whose generation procedure is reconstructable.",
+      "query": {
+        "and": [
+          {
+            "field": "eng:assetType",
+            "op": "eq",
+            "value": "dataset"
+          },
+          {
+            "or": [
+              {
+                "field": "eng:executionEvidence.eng:status",
+                "op": "eq",
+                "value": "execution-identified"
+              },
+              {
+                "field": "eng:executionEvidence.eng:status",
+                "op": "eq",
+                "value": "execution-replayable"
+              },
+              {
+                "field": "eng:executionEvidence.eng:status",
+                "op": "eq",
+                "value": "procedure-reconstructable"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "CQ3",
+      "question": "Identify discoverable assets for which reuse rights remain unknown.",
+      "query": {
+        "field": "eng:accessAndTerms.eng:termsStatus",
+        "op": "eq",
+        "value": "rights-unknown"
+      }
+    },
+    {
+      "id": "CQ4",
+      "question": "Identify trained models whose declared friction-Reynolds-number validity interval contains the requested point Re_tau=1000.",
+      "query": {
+        "and": [
+          {
+            "field": "eng:assetType",
+            "op": "eq",
+            "value": "trained-model"
+          },
+          {
+            "field": "eng:validityDomain.eng:parameters.eng:frictionReynoldsNumber",
+            "op": "interval-contains-point",
+            "value": 1000,
+            "unit": "http://qudt.org/vocab/unit/UNITLESS",
+            "quantityKind": "http://qudt.org/vocab/quantitykind/ReynoldsNumber",
+            "valueBasis": "physical-unit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CQ5",
+      "question": "Identify benchmark-result records that resolve both the governing benchmark and the evaluation run.",
+      "query": {
+        "and": [
+          {
+            "field": "eng:assetType",
+            "op": "eq",
+            "value": "benchmark-result"
+          },
+          {
+            "field": "eng:relations",
+            "op": "relation-resolves",
+            "role": "https://example.org/dce-engineering-profile#evaluation-benchmark",
+            "resolution": "persistent"
+          },
+          {
+            "field": "eng:relations",
+            "op": "relation-resolves",
+            "role": "https://example.org/dce-engineering-profile#generated-by",
+            "resolution": "persistent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CQ6",
+      "question": "Identify legacy assets represented through proxy identity whose fixity is not checksum verified.",
+      "query": {
+        "and": [
+          {
+            "field": "eng:versionLifecycle.eng:status",
+            "op": "eq",
+            "value": "legacy-unversioned"
+          },
+          {
+            "field": "eng:identity.eng:strength",
+            "op": "eq",
+            "value": "proxy"
+          },
+          {
+            "field": "eng:integrity.eng:status",
+            "op": "neq",
+            "value": "checksum-verified"
+          }
+        ]
+      }
+    }
+  ]
+}

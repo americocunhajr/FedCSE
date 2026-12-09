@@ -1,0 +1,118 @@
+{
+  "_note": [
+    "Cells copied from Figure 3b of manuscript v28 (execution evidence split with step04).",
+    "macro_coverage: fill {'supported': n, 'partial': m, 'total': 10} from your macro audit;",
+    "null is drawn as '?/10'. Replace the ESM and Real Vibrations rows with the",
+    "readiness_row.json files written by step02 once those audits are done."
+  ],
+  "rows": [
+    {
+      "repository": "JHTDB",
+      "case": "worked",
+      "data_origin": "simulation",
+      "cells": {
+        "identity": "partial",
+        "version": "partial",
+        "terms_stated": "supported",
+        "training_use": "absent",
+        "redistribution": "partial",
+        "domain_extension": "partial",
+        "relations": "absent",
+        "fixity": "partial",
+        "run_identity": "partial",
+        "reproducibility": "absent"
+      },
+      "macro_coverage": null
+    },
+    {
+      "repository": "Topology optimization (TOP)",
+      "case": "worked",
+      "data_origin": "simulation",
+      "cells": {
+        "identity": "partial",
+        "version": "partial",
+        "terms_stated": "absent",
+        "training_use": "absent",
+        "redistribution": "absent",
+        "domain_extension": "partial",
+        "relations": "absent",
+        "fixity": "absent",
+        "run_identity": "absent",
+        "reproducibility": "partial"
+      },
+      "macro_coverage": null
+    },
+    {
+      "repository": "BistableX",
+      "case": "worked",
+      "data_origin": "experiment",
+      "cells": {
+        "identity": "partial",
+        "version": "supported",
+        "terms_stated": "supported",
+        "training_use": "absent",
+        "redistribution": "partial",
+        "domain_extension": "partial",
+        "relations": "absent",
+        "fixity": "supported",
+        "run_identity": "partial",
+        "reproducibility": "partial"
+      },
+      "macro_coverage": null
+    },
+    {
+      "repository": "nonlinearbenchmark.org (W-H)",
+      "case": "worked",
+      "data_origin": "experiment",
+      "cells": {
+        "identity": "partial",
+        "version": "partial",
+        "terms_stated": "absent",
+        "training_use": "absent",
+        "redistribution": "absent",
+        "domain_extension": "partial",
+        "relations": "partial",
+        "fixity": "supported",
+        "run_identity": "partial",
+        "reproducibility": "partial"
+      },
+      "macro_coverage": null
+    },
+    {
+      "repository": "ESM",
+      "case": "lightweight",
+      "data_origin": "field-monitoring",
+      "cells": {
+        "identity": "not-assessed",
+        "version": "not-assessed",
+        "terms_stated": "not-assessed",
+        "training_use": "not-assessed",
+        "redistribution": "not-assessed",
+        "domain_extension": "not-assessed",
+        "relations": "not-assessed",
+        "fixity": "not-assessed",
+        "run_identity": "not-assessed",
+        "reproducibility": "not-assessed"
+      },
+      "macro_coverage": null
+    },
+    {
+      "repository": "Real Vibrations",
+      "case": "lightweight",
+      "data_origin": "field-monitoring",
+      "cells": {
+        "identity": "not-assessed",
+        "version": "not-assessed",
+        "terms_stated": "not-assessed",
+        "training_use": "not-assessed",
+        "redistribution": "not-assessed",
+        "domain_extension": "not-assessed",
+        "relations": "not-assessed",
+        "fixity": "not-assessed",
+        "run_identity": "not-assessed",
+        "reproducibility": "not-assessed"
+      },
+      "macro_coverage": null
+    }
+  ]
+}

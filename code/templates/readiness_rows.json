@@ -1,0 +1,433 @@
+{
+  "_note": [
+    "Cells copied from Figure 3b of manuscript v28 (execution evidence split with step04).",
+    "macro_coverage: fill {'supported': n, 'partial': m, 'total': 10} from your macro audit;",
+    "null is drawn as '?/10'. Replace the ESM and Real Vibrations rows with the",
+    "readiness_row.json files written by step02 once those audits are done."
+  ],
+  "rows": [
+    {
+      "repository": "JHTDB",
+      "case": "worked",
+      "data_origin": "simulation",
+      "cells": {
+        "identity": "partial",
+        "version": "partial",
+        "terms_stated": "supported",
+        "training_use": "absent",
+        "redistribution": "partial",
+        "domain_extension": "partial",
+        "relations": "absent",
+        "fixity": "partial",
+        "run_identity": "partial",
+        "reproducibility": "absent"
+      },
+      "macro_coverage": {
+        "supported": 8,
+        "partial": 2,
+        "total": 10,
+        "assessed": true
+      },
+      "macro_evidence": [
+        {
+          "Profile element": "Data origin",
+          "Repository": "JHTDB",
+          "Evidence code": "S",
+          "Rationale": "Official channel documentation identifies DNS simulation.",
+          "Exact source / file": "audit/sources/jhtdb_readme.pdf pp.1–3; audit/sources/jhtdb_terms.html; results/jhtdb_statistics.json"
+        },
+        {
+          "Profile element": "System",
+          "Repository": "JHTDB",
+          "Evidence code": "S",
+          "Rationale": "Navier–Stokes channel system and solver are documented.",
+          "Exact source / file": "audit/sources/jhtdb_readme.pdf pp.1–3; audit/sources/jhtdb_terms.html; results/jhtdb_statistics.json"
+        },
+        {
+          "Profile element": "Domain of definition",
+          "Repository": "JHTDB",
+          "Evidence code": "S",
+          "Rationale": "Geometry and finite stored time window are documented in solver units.",
+          "Exact source / file": "audit/sources/jhtdb_readme.pdf pp.1–3; audit/sources/jhtdb_terms.html; results/jhtdb_statistics.json"
+        },
+        {
+          "Profile element": "Discretization or sampling",
+          "Repository": "JHTDB",
+          "Evidence code": "S",
+          "Rationale": "Stored/wavemode and collocation grids, solver/store time steps are distinguished.",
+          "Exact source / file": "audit/sources/jhtdb_readme.pdf pp.1–3; audit/sources/jhtdb_terms.html; results/jhtdb_statistics.json"
+        },
+        {
+          "Profile element": "Forcing",
+          "Repository": "JHTDB",
+          "Evidence code": "S",
+          "Rationale": "Periodic directions, no-slip walls and pressure forcing are documented.",
+          "Exact source / file": "audit/sources/jhtdb_readme.pdf pp.1–3; audit/sources/jhtdb_terms.html; results/jhtdb_statistics.json"
+        },
+        {
+          "Profile element": "Quantities",
+          "Repository": "JHTDB",
+          "Evidence code": "S",
+          "Rationale": "Velocity and pressure/density, normalized references and Re_tau definition are documented.",
+          "Exact source / file": "audit/sources/jhtdb_readme.pdf pp.1–3; audit/sources/jhtdb_terms.html; results/jhtdb_statistics.json"
+        },
+        {
+          "Profile element": "Fidelity and uncertainty",
+          "Repository": "JHTDB",
+          "Evidence code": "P",
+          "Rationale": "Numerical method documented; independent convergence, extraction error and uncertainty remain unassessed.",
+          "Exact source / file": "audit/sources/jhtdb_readme.pdf pp.1–3; audit/sources/jhtdb_terms.html; results/jhtdb_statistics.json"
+        },
+        {
+          "Profile element": "Regime / validity domain",
+          "Repository": "JHTDB",
+          "Evidence code": "S",
+          "Rationale": "Nominal friction regime and complete 800-sample metadata series are verified; no extrapolation claim.",
+          "Exact source / file": "audit/sources/jhtdb_readme.pdf pp.1–3; audit/sources/jhtdb_terms.html; results/jhtdb_statistics.json"
+        },
+        {
+          "Profile element": "Volume and format",
+          "Repository": "JHTDB",
+          "Evidence code": "P",
+          "Rationale": "Series bytes verified; production fields were not retrieved or assigned immutable fixity.",
+          "Exact source / file": "audit/sources/jhtdb_readme.pdf pp.1–3; audit/sources/jhtdb_terms.html; results/jhtdb_statistics.json"
+        },
+        {
+          "Profile element": "Intended tasks",
+          "Repository": "JHTDB",
+          "Evidence code": "S",
+          "Rationale": "Turbulence statistics and validation are documented intended tasks; adequacy remains task-specific.",
+          "Exact source / file": "audit/sources/jhtdb_readme.pdf pp.1–3; audit/sources/jhtdb_terms.html; results/jhtdb_statistics.json"
+        }
+      ]
+    },
+    {
+      "repository": "Topology optimization (TOP)",
+      "case": "worked",
+      "data_origin": "simulation",
+      "cells": {
+        "identity": "partial",
+        "version": "partial",
+        "terms_stated": "absent",
+        "training_use": "absent",
+        "redistribution": "absent",
+        "domain_extension": "partial",
+        "relations": "absent",
+        "fixity": "absent",
+        "run_identity": "absent",
+        "reproducibility": "partial"
+      },
+      "macro_coverage": {
+        "supported": 6,
+        "partial": 4,
+        "total": 10,
+        "assessed": true
+      },
+      "macro_evidence": [
+        {
+          "Profile element": "Data origin",
+          "Repository": "Topology optimization",
+          "Evidence code": "S",
+          "Rationale": "Generator is a simulation/optimization procedure.",
+          "Exact source / file": "audit/sources/top_sampler.py; audit/sources/top_generate_data.py; audit/sources/top_readme.md; results/top_generator_dependency.json"
+        },
+        {
+          "Profile element": "System",
+          "Repository": "Topology optimization",
+          "Evidence code": "S",
+          "Rationale": "Two-dimensional Q4 structural optimization system is source-documented.",
+          "Exact source / file": "audit/sources/top_sampler.py; audit/sources/top_generate_data.py; audit/sources/top_readme.md; results/top_generator_dependency.json"
+        },
+        {
+          "Profile element": "Domain of definition",
+          "Repository": "Topology optimization",
+          "Evidence code": "S",
+          "Rationale": "40×40 design domain and sampling rules are explicit.",
+          "Exact source / file": "audit/sources/top_sampler.py; audit/sources/top_generate_data.py; audit/sources/top_readme.md; results/top_generator_dependency.json"
+        },
+        {
+          "Profile element": "Discretization or sampling",
+          "Repository": "Topology optimization",
+          "Evidence code": "S",
+          "Rationale": "40×40 elements and 100 iterations are explicit in generation code.",
+          "Exact source / file": "audit/sources/top_sampler.py; audit/sources/top_generate_data.py; audit/sources/top_readme.md; results/top_generator_dependency.json"
+        },
+        {
+          "Profile element": "Forcing",
+          "Repository": "Topology optimization",
+          "Evidence code": "P",
+          "Rationale": "Sampling procedure verified; deposited per-problem load/support labels not inspected.",
+          "Exact source / file": "audit/sources/top_sampler.py; audit/sources/top_generate_data.py; audit/sources/top_readme.md; results/top_generator_dependency.json"
+        },
+        {
+          "Profile element": "Quantities",
+          "Repository": "Topology optimization",
+          "Evidence code": "P",
+          "Rationale": "Density histories documented; load/support labels and array-copy semantics need deposit inspection.",
+          "Exact source / file": "audit/sources/top_sampler.py; audit/sources/top_generate_data.py; audit/sources/top_readme.md; results/top_generator_dependency.json"
+        },
+        {
+          "Profile element": "Fidelity and uncertainty",
+          "Repository": "Topology optimization",
+          "Evidence code": "P",
+          "Rationale": "SIMP p=3/rmin=1.5 verified; deposited convergence/error and dependency fidelity unverified.",
+          "Exact source / file": "audit/sources/top_sampler.py; audit/sources/top_generate_data.py; audit/sources/top_readme.md; results/top_generator_dependency.json"
+        },
+        {
+          "Profile element": "Regime / validity domain",
+          "Repository": "Topology optimization",
+          "Evidence code": "P",
+          "Rationale": "Accepted configurations may be biased by retry handling; rejection statistics unavailable.",
+          "Exact source / file": "audit/sources/top_sampler.py; audit/sources/top_generate_data.py; audit/sources/top_readme.md; results/top_generator_dependency.json"
+        },
+        {
+          "Profile element": "Volume and format",
+          "Repository": "Topology optimization",
+          "Evidence code": "S",
+          "Rationale": "10,000 NPZ arr_0 tensors and shape documented; deposit bytes not fetched (fixity separately absent).",
+          "Exact source / file": "audit/sources/top_sampler.py; audit/sources/top_generate_data.py; audit/sources/top_readme.md; results/top_generator_dependency.json"
+        },
+        {
+          "Profile element": "Intended tasks",
+          "Repository": "Topology optimization",
+          "Evidence code": "S",
+          "Rationale": "Continuation/surrogate task is documented; problem-level separation is needed.",
+          "Exact source / file": "audit/sources/top_sampler.py; audit/sources/top_generate_data.py; audit/sources/top_readme.md; results/top_generator_dependency.json"
+        }
+      ]
+    },
+    {
+      "repository": "BistableX",
+      "case": "worked",
+      "data_origin": "experiment",
+      "cells": {
+        "identity": "partial",
+        "version": "supported",
+        "terms_stated": "supported",
+        "training_use": "absent",
+        "redistribution": "partial",
+        "domain_extension": "partial",
+        "relations": "absent",
+        "fixity": "supported",
+        "run_identity": "partial",
+        "reproducibility": "partial"
+      },
+      "macro_coverage": {
+        "supported": 4,
+        "partial": 6,
+        "total": 10,
+        "assessed": true
+      },
+      "macro_evidence": [
+        {
+          "Profile element": "Data origin",
+          "Repository": "BistableX",
+          "Evidence code": "S",
+          "Rationale": "Audited scope is the experimental component of a mixed experimental/numerical archive.",
+          "Exact source / file": "audit/sources/bistablex_setup.pdf pp.1–3; audit/sources/bistablex_amplitude_100mV.mat; audit/sources/bistablex_DataOrganization.txt; results/bistablex_archive_verification.json; audit/sources/cc_legalcode.html §2(a)(1)"
+        },
+        {
+          "Profile element": "System",
+          "Repository": "BistableX",
+          "Evidence code": "S",
+          "Rationale": "Shaker, beam, patches, magnets, load and instrument chain documented.",
+          "Exact source / file": "audit/sources/bistablex_setup.pdf pp.1–3; audit/sources/bistablex_amplitude_100mV.mat; audit/sources/bistablex_DataOrganization.txt; results/bistablex_archive_verification.json; audit/sources/cc_legalcode.html §2(a)(1)"
+        },
+        {
+          "Profile element": "Domain of definition",
+          "Repository": "BistableX",
+          "Evidence code": "P",
+          "Rationale": "Selected trial has traceable path; magnet gap/strength and some setup dimensions remain unresolved.",
+          "Exact source / file": "audit/sources/bistablex_setup.pdf pp.1–3; audit/sources/bistablex_amplitude_100mV.mat; audit/sources/bistablex_DataOrganization.txt; results/bistablex_archive_verification.json; audit/sources/cc_legalcode.html §2(a)(1)"
+        },
+        {
+          "Profile element": "Discretization or sampling",
+          "Repository": "BistableX",
+          "Evidence code": "P",
+          "Rationale": "4096 samples at 64Hz verified; anti-aliasing, synchronization and calibration unresolved.",
+          "Exact source / file": "audit/sources/bistablex_setup.pdf pp.1–3; audit/sources/bistablex_amplitude_100mV.mat; audit/sources/bistablex_DataOrganization.txt; results/bistablex_archive_verification.json; audit/sources/cc_legalcode.html §2(a)(1)"
+        },
+        {
+          "Profile element": "Forcing",
+          "Repository": "BistableX",
+          "Evidence code": "P",
+          "Rationale": "6.3Hz/100mV command labels verified; calibrated base amplitude unknown.",
+          "Exact source / file": "audit/sources/bistablex_setup.pdf pp.1–3; audit/sources/bistablex_amplitude_100mV.mat; audit/sources/bistablex_DataOrganization.txt; results/bistablex_archive_verification.json; audit/sources/cc_legalcode.html §2(a)(1)"
+        },
+        {
+          "Profile element": "Quantities",
+          "Repository": "BistableX",
+          "Evidence code": "P",
+          "Rationale": "Raw X1[g]/X2[V]/X3[V] verified; X3 m/s description conflicts and SI conversion unknown.",
+          "Exact source / file": "audit/sources/bistablex_setup.pdf pp.1–3; audit/sources/bistablex_amplitude_100mV.mat; audit/sources/bistablex_DataOrganization.txt; results/bistablex_archive_verification.json; audit/sources/cc_legalcode.html §2(a)(1)"
+        },
+        {
+          "Profile element": "Fidelity and uncertainty",
+          "Repository": "BistableX",
+          "Evidence code": "P",
+          "Rationale": "Sensor nominal specifications and metadata conflict; trial calibration/UQ unavailable.",
+          "Exact source / file": "audit/sources/bistablex_setup.pdf pp.1–3; audit/sources/bistablex_amplitude_100mV.mat; audit/sources/bistablex_DataOrganization.txt; results/bistablex_archive_verification.json; audit/sources/cc_legalcode.html §2(a)(1)"
+        },
+        {
+          "Profile element": "Regime / validity domain",
+          "Repository": "BistableX",
+          "Evidence code": "P",
+          "Rationale": "Selected frequency/configuration verified; broader validity and reproducibility depend on missing setup values.",
+          "Exact source / file": "audit/sources/bistablex_setup.pdf pp.1–3; audit/sources/bistablex_amplitude_100mV.mat; audit/sources/bistablex_DataOrganization.txt; results/bistablex_archive_verification.json; audit/sources/cc_legalcode.html §2(a)(1)"
+        },
+        {
+          "Profile element": "Volume and format",
+          "Repository": "BistableX",
+          "Evidence code": "S",
+          "Rationale": "Version archive fixity verified; selected MAT/CSV bytes and organization inspected.",
+          "Exact source / file": "audit/sources/bistablex_setup.pdf pp.1–3; audit/sources/bistablex_amplitude_100mV.mat; audit/sources/bistablex_DataOrganization.txt; results/bistablex_archive_verification.json; audit/sources/cc_legalcode.html §2(a)(1)"
+        },
+        {
+          "Profile element": "Intended tasks",
+          "Repository": "BistableX",
+          "Evidence code": "S",
+          "Rationale": "Nonlinear identification and harvester validation are documented tasks, subject to calibration.",
+          "Exact source / file": "audit/sources/bistablex_setup.pdf pp.1–3; audit/sources/bistablex_amplitude_100mV.mat; audit/sources/bistablex_DataOrganization.txt; results/bistablex_archive_verification.json; audit/sources/cc_legalcode.html §2(a)(1)"
+        }
+      ],
+      "state": "BEFORE",
+      "note": "Audited v1.0.0 release; no projected upgrades."
+    },
+    {
+      "repository": "nonlinearbenchmark.org (W-H)",
+      "case": "worked",
+      "data_origin": "experiment",
+      "cells": {
+        "identity": "partial",
+        "version": "partial",
+        "terms_stated": "absent",
+        "training_use": "absent",
+        "redistribution": "absent",
+        "domain_extension": "partial",
+        "relations": "supported",
+        "fixity": "supported",
+        "run_identity": "partial",
+        "reproducibility": "supported"
+      },
+      "macro_coverage": {
+        "supported": 8,
+        "partial": 2,
+        "total": 10,
+        "assessed": true
+      },
+      "macro_evidence": [
+        {
+          "Profile element": "Data origin",
+          "Repository": "Wiener–Hammerstein",
+          "Evidence code": "S",
+          "Rationale": "Official benchmark is measured laboratory input/output.",
+          "Exact source / file": "audit/sources/wh_data.mat; audit/sources/wh_benchmarks.py; audit/sources/wh_paper.pdf Table 6 p.e40-14; audit/sources/baseline_BLA.m lines 11–56; results/benchmark_graph_execution.json"
+        },
+        {
+          "Profile element": "System",
+          "Repository": "Wiener–Hammerstein",
+          "Evidence code": "S",
+          "Rationale": "Electronic Wiener–Hammerstein circuit documented.",
+          "Exact source / file": "audit/sources/wh_data.mat; audit/sources/wh_benchmarks.py; audit/sources/wh_paper.pdf Table 6 p.e40-14; audit/sources/baseline_BLA.m lines 11–56; results/benchmark_graph_execution.json"
+        },
+        {
+          "Profile element": "Domain of definition",
+          "Repository": "Wiener–Hammerstein",
+          "Evidence code": "S",
+          "Rationale": "Single-input/output system and selected time series are defined.",
+          "Exact source / file": "audit/sources/wh_data.mat; audit/sources/wh_benchmarks.py; audit/sources/wh_paper.pdf Table 6 p.e40-14; audit/sources/baseline_BLA.m lines 11–56; results/benchmark_graph_execution.json"
+        },
+        {
+          "Profile element": "Discretization or sampling",
+          "Repository": "Wiener–Hammerstein",
+          "Evidence code": "S",
+          "Rationale": "Official loader slice/split and 19.53125µs sampling interval recomputed.",
+          "Exact source / file": "audit/sources/wh_data.mat; audit/sources/wh_benchmarks.py; audit/sources/wh_paper.pdf Table 6 p.e40-14; audit/sources/baseline_BLA.m lines 11–56; results/benchmark_graph_execution.json"
+        },
+        {
+          "Profile element": "Forcing",
+          "Repository": "Wiener–Hammerstein",
+          "Evidence code": "S",
+          "Rationale": "Filtered Gaussian excitation class supported by official benchmark/publication.",
+          "Exact source / file": "audit/sources/wh_data.mat; audit/sources/wh_benchmarks.py; audit/sources/wh_paper.pdf Table 6 p.e40-14; audit/sources/baseline_BLA.m lines 11–56; results/benchmark_graph_execution.json"
+        },
+        {
+          "Profile element": "Quantities",
+          "Repository": "Wiener–Hammerstein",
+          "Evidence code": "S",
+          "Rationale": "Input/output voltage and free-run RMSE metric are specified.",
+          "Exact source / file": "audit/sources/wh_data.mat; audit/sources/wh_benchmarks.py; audit/sources/wh_paper.pdf Table 6 p.e40-14; audit/sources/baseline_BLA.m lines 11–56; results/benchmark_graph_execution.json"
+        },
+        {
+          "Profile element": "Fidelity and uncertainty",
+          "Repository": "Wiener–Hammerstein",
+          "Evidence code": "P",
+          "Rationale": "High-SNR source description; laboratory measurement uncertainty is not quantified.",
+          "Exact source / file": "audit/sources/wh_data.mat; audit/sources/wh_benchmarks.py; audit/sources/wh_paper.pdf Table 6 p.e40-14; audit/sources/baseline_BLA.m lines 11–56; results/benchmark_graph_execution.json"
+        },
+        {
+          "Profile element": "Regime / validity domain",
+          "Repository": "Wiener–Hammerstein",
+          "Evidence code": "P",
+          "Rationale": "Specified source regime and split; no extrapolation or identical-baseline preprocessing assumed.",
+          "Exact source / file": "audit/sources/wh_data.mat; audit/sources/wh_benchmarks.py; audit/sources/wh_paper.pdf Table 6 p.e40-14; audit/sources/baseline_BLA.m lines 11–56; results/benchmark_graph_execution.json"
+        },
+        {
+          "Profile element": "Volume and format",
+          "Repository": "Wiener–Hammerstein",
+          "Evidence code": "S",
+          "Rationale": "Actual 188000-sample MAT retrieved; checksum and loader-selected 178800 verified.",
+          "Exact source / file": "audit/sources/wh_data.mat; audit/sources/wh_benchmarks.py; audit/sources/wh_paper.pdf Table 6 p.e40-14; audit/sources/baseline_BLA.m lines 11–56; results/benchmark_graph_execution.json"
+        },
+        {
+          "Profile element": "Intended tasks",
+          "Repository": "Wiener–Hammerstein",
+          "Evidence code": "S",
+          "Rationale": "Nonlinear identification and controlled benchmark comparison documented.",
+          "Exact source / file": "audit/sources/wh_data.mat; audit/sources/wh_benchmarks.py; audit/sources/wh_paper.pdf Table 6 p.e40-14; audit/sources/baseline_BLA.m lines 11–56; results/benchmark_graph_execution.json"
+        }
+      ],
+      "scope": "Dataset and open trained-model lineage; exact historical MATLAB run remains reconstructable.",
+      "change_evidence": [
+        "outputs/step01/replay_checks.json",
+        "outputs/step05/canonical_records/"
+      ]
+    },
+    {
+      "repository": "ESM",
+      "case": "lightweight",
+      "data_origin": "field-monitoring",
+      "cells": {
+        "identity": "not-assessed",
+        "version": "not-assessed",
+        "terms_stated": "not-assessed",
+        "training_use": "not-assessed",
+        "redistribution": "not-assessed",
+        "domain_extension": "not-assessed",
+        "relations": "not-assessed",
+        "fixity": "not-assessed",
+        "run_identity": "not-assessed",
+        "reproducibility": "not-assessed"
+      },
+      "macro_coverage": null
+    },
+    {
+      "repository": "Real Vibrations",
+      "case": "lightweight",
+      "data_origin": "field-monitoring",
+      "cells": {
+        "identity": "not-assessed",
+        "version": "not-assessed",
+        "terms_stated": "not-assessed",
+        "training_use": "not-assessed",
+        "redistribution": "not-assessed",
+        "domain_extension": "not-assessed",
+        "relations": "not-assessed",
+        "fixity": "not-assessed",
+        "run_identity": "not-assessed",
+        "reproducibility": "not-assessed"
+      },
+      "macro_coverage": null
+    }
+  ]
+}

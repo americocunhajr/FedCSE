@@ -1,0 +1,515 @@
+
+[closed world] CQ1
+  ✓ match         https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow all clauses true
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:nx >= 2048: 1024 -> non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:nx >= 2048: 1024 -> non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:nx >= 2048: 1024 -> non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:nx >= 2048: 1024 -> non-match
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 eng:assetType='trained-model' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:model:v2 eng:assetType='trained-model' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'dataset': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:dataOrigin='field-monitoring' vs 'simulation': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     https://github.com/ISosnovik/top eng:nx >= 2048: 40 -> non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx overlaps eng:frictionReynoldsNumber [900, 1100]: [5185.897, 5185.897] (uncertain) -> non-match
+  ✕ non-match     urn:fca:realvibrations:rv-000145 eng:dataOrigin='field-monitoring' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:assetType='benchmark-result' vs 'dataset': non-match; eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:assetType='benchmark-result' vs 'dataset': non-match; eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:dataset eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'dataset': non-match; eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'dataset': non-match; eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'dataset': non-match; eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:assetType='trained-model' vs 'dataset': non-match; eng:dataOrigin='experiment' vs 'simulation': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[closed world] CQ2
+  ✓ match         urn:fca:burgers:dataset:solver-output all clauses true
+  ✓ match         urn:fca:burgers:dataset:test all clauses true
+  ✓ match         urn:fca:burgers:dataset:train-a all clauses true
+  ✓ match         urn:fca:burgers:dataset:train-b all clauses true
+  ✓ match         https://github.com/ISosnovik/top all clauses true
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 eng:assetType='trained-model' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:model:v2 eng:assetType='trained-model' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'dataset': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:evidenceKind='field-monitoring' vs 'simulation': non-match; eng:reproducibility='described' vs 'reconstructable': non-match; eng:reproducibility='described' vs 'replayable': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:evidenceKind='experiment' vs 'simulation': non-match; eng:reproducibility='described' vs 'reconstructable': non-match; eng:reproducibility='described' vs 'replayable': non-match
+  ✕ non-match     https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow eng:reproducibility='none' vs 'reconstructable': non-match; eng:reproducibility='none' vs 'replayable': non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx eng:reproducibility='none' vs 'reconstructable': non-match; eng:reproducibility='none' vs 'replayable': non-match
+  ✕ non-match     urn:fca:realvibrations:rv-000145 eng:evidenceKind='field-monitoring' vs 'simulation': non-match; eng:reproducibility='described' vs 'reconstructable': non-match; eng:reproducibility='described' vs 'replayable': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:assetType='benchmark-result' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:assetType='benchmark-result' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:dataset eng:evidenceKind='experiment' vs 'simulation': non-match; eng:reproducibility='described' vs 'reconstructable': non-match; eng:reproducibility='described' vs 'replayable': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:assetType='trained-model' vs 'dataset': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[closed world] CQ3
+  ✓ match         https://doi.org/10.5281/zenodo.15174157 all clauses true
+  ✓ match         https://github.com/ISosnovik/top all clauses true
+  ✓ match         urn:fca:realvibrations:rv-000145 all clauses true
+  ✓ match         urn:fca:wh:dataset all clauses true
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 eng:assetType='trained-model' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:model:v2 eng:assetType='trained-model' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'dataset': non-match; eng:trainingUse='not-applicable' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:assetType='benchmark-result' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:assetType='benchmark-result' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:assetType='trained-model' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[closed world] CQ4
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:pde-surrogate:0.2' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:pde-surrogate:0.2' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:pde-surrogate:0.2' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:pde-surrogate:0.2' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 eng:domainNamespace='urn:dce:domain-extension:pde-surrogate:0.2' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:burgers:model:v2 eng:domainNamespace='urn:dce:domain-extension:pde-surrogate:0.2' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:strong-motion-seismology:0.1' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:energy-harvesting:0.1' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     https://github.com/ISosnovik/top eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:topology-optimization:0.1' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:realvibrations:rv-000145 eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:field-vibration:0.1' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:assetType='benchmark-result' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:assetType='benchmark-result' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:dataset eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:nonlinear-system-identification:0.1' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:domainNamespace='urn:dce:domain-extension:nonlinear-system-identification:0.1' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[closed world] CQ5
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:assetType='dataset' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:assetType='dataset' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:assetType='dataset' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:assetType='dataset' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 eng:assetType='trained-model' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:model:v2 eng:assetType='trained-model' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     https://github.com/ISosnovik/top eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:realvibrations:rv-000145 eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:benchmarkResolution='local' vs 'persistent': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:benchmarkResolution='local' vs 'persistent': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:wh:dataset eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:assetType='trained-model' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[closed world] CQ6
+  ✓ match         urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP all clauses true
+  ✓ match         https://github.com/ISosnovik/top all clauses true
+  ✓ match         https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow all clauses true
+  ✓ match         https://turbulence.pha.jhu.edu/Channel5200.aspx all clauses true
+  ✓ match         urn:fca:wh:dataset all clauses true
+  ? indeterminate urn:fca:realvibrations:rv-000145 eng:integrity='unknown' vs 'institutional-host-no-checksum': indeterminate; eng:integrity='unknown' vs 'third-party-host-no-checksum': indeterminate; eng:integrity='unknown' vs 'mutable-no-checksum': indeterminate; eng:integrity='unknown' vs 'checksum-published-not-recomputed': indeterminate; eng:integrity='unknown' vs 'verification-failed': indeterminate
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:burgers:environment eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:burgers:model:v2 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='direct' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:integrity='not-applicable' vs 'institutional-host-no-checksum': non-match; eng:integrity='not-applicable' vs 'third-party-host-no-checksum': non-match; eng:integrity='not-applicable' vs 'mutable-no-checksum': non-match; eng:integrity='not-applicable' vs 'checksum-published-not-recomputed': non-match; eng:integrity='not-applicable' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:wh:environment eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:integrity='not-applicable' vs 'institutional-host-no-checksum': non-match; eng:integrity='not-applicable' vs 'third-party-host-no-checksum': non-match; eng:integrity='not-applicable' vs 'mutable-no-checksum': non-match; eng:integrity='not-applicable' vs 'checksum-published-not-recomputed': non-match; eng:integrity='not-applicable' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[closed world] CQ7
+  ✓ match         urn:fca:burgers:model:v2 all clauses true
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 envelope_covers eng:envelopeRe [30.0, 45.0]: [10.057617281538382, 24.958876423662893] (envelope-complete) -> non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:strong-motion-seismology:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:energy-harvesting:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://github.com/ISosnovik/top eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:topology-optimization:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:turbulence:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:turbulence:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     urn:fca:realvibrations:rv-000145 eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:field-vibration:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:assetType='benchmark-result' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:assetType='benchmark-result' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:dataset eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:nonlinear-system-identification:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:domainNamespace='urn:dce:domain-extension:nonlinear-system-identification:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[closed world] CQ8
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 envelope_covers eng:envelopeRe [30.0, 45.0]: [10.057617281538382, 24.958876423662893] (envelope-complete) -> non-match; accuracy [30.0, 45.0] (error <= 0.02 for >= 90%): fraction within 0.02: 0.0109 (n = 92) -> non-match
+  ✕ non-match     urn:fca:burgers:model:v2 accuracy [30.0, 45.0] (error <= 0.02 for >= 90%): fraction within 0.02: 0.4565 (n = 92) -> non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:strong-motion-seismology:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:energy-harvesting:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://github.com/ISosnovik/top eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:topology-optimization:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:turbulence:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:turbulence:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     urn:fca:realvibrations:rv-000145 eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:field-vibration:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:assetType='benchmark-result' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:assetType='benchmark-result' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:dataset eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:nonlinear-system-identification:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:domainNamespace='urn:dce:domain-extension:nonlinear-system-identification:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[open world] CQ1
+  ✓ match         https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow all clauses true
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:nx >= 2048: 1024 -> non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:nx >= 2048: 1024 -> non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:nx >= 2048: 1024 -> non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:nx >= 2048: 1024 -> non-match
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 eng:assetType='trained-model' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:model:v2 eng:assetType='trained-model' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'dataset': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:dataOrigin='field-monitoring' vs 'simulation': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     https://github.com/ISosnovik/top eng:nx >= 2048: 40 -> non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx overlaps eng:frictionReynoldsNumber [900, 1100]: [5185.897, 5185.897] (uncertain) -> non-match
+  ✕ non-match     urn:fca:realvibrations:rv-000145 eng:dataOrigin='field-monitoring' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:assetType='benchmark-result' vs 'dataset': non-match; eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:assetType='benchmark-result' vs 'dataset': non-match; eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:dataset eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'dataset': non-match; eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'dataset': non-match; eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'dataset': non-match; eng:dataOrigin='experiment' vs 'simulation': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:assetType='trained-model' vs 'dataset': non-match; eng:dataOrigin='experiment' vs 'simulation': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[open world] CQ2
+  ✓ match         urn:fca:burgers:dataset:solver-output all clauses true
+  ✓ match         urn:fca:burgers:dataset:test all clauses true
+  ✓ match         urn:fca:burgers:dataset:train-a all clauses true
+  ✓ match         urn:fca:burgers:dataset:train-b all clauses true
+  ✓ match         https://github.com/ISosnovik/top all clauses true
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 eng:assetType='trained-model' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:model:v2 eng:assetType='trained-model' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'dataset': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'dataset': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:evidenceKind='field-monitoring' vs 'simulation': non-match; eng:reproducibility='described' vs 'reconstructable': non-match; eng:reproducibility='described' vs 'replayable': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:evidenceKind='experiment' vs 'simulation': non-match; eng:reproducibility='described' vs 'reconstructable': non-match; eng:reproducibility='described' vs 'replayable': non-match
+  ✕ non-match     https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow eng:reproducibility='none' vs 'reconstructable': non-match; eng:reproducibility='none' vs 'replayable': non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx eng:reproducibility='none' vs 'reconstructable': non-match; eng:reproducibility='none' vs 'replayable': non-match
+  ✕ non-match     urn:fca:realvibrations:rv-000145 eng:evidenceKind='field-monitoring' vs 'simulation': non-match; eng:reproducibility='described' vs 'reconstructable': non-match; eng:reproducibility='described' vs 'replayable': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:assetType='benchmark-result' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:assetType='benchmark-result' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:dataset eng:evidenceKind='experiment' vs 'simulation': non-match; eng:reproducibility='described' vs 'reconstructable': non-match; eng:reproducibility='described' vs 'replayable': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:assetType='trained-model' vs 'dataset': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[open world] CQ3
+  ✓ match         https://doi.org/10.5281/zenodo.15174157 all clauses true
+  ✓ match         https://github.com/ISosnovik/top all clauses true
+  ✓ match         urn:fca:realvibrations:rv-000145 all clauses true
+  ✓ match         urn:fca:wh:dataset all clauses true
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 eng:assetType='trained-model' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:model:v2 eng:assetType='trained-model' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'dataset': non-match; eng:trainingUse='not-applicable' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:assetType='benchmark-result' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:assetType='benchmark-result' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'dataset': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:assetType='trained-model' vs 'dataset': non-match; eng:trainingUse='conditional-permission' vs 'undetermined': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[open world] CQ4
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:pde-surrogate:0.2' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:pde-surrogate:0.2' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:pde-surrogate:0.2' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:pde-surrogate:0.2' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 eng:domainNamespace='urn:dce:domain-extension:pde-surrogate:0.2' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:burgers:model:v2 eng:domainNamespace='urn:dce:domain-extension:pde-surrogate:0.2' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:strong-motion-seismology:0.1' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:energy-harvesting:0.1' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     https://github.com/ISosnovik/top eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:topology-optimization:0.1' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:realvibrations:rv-000145 eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:field-vibration:0.1' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:assetType='benchmark-result' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:assetType='benchmark-result' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:dataset eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:nonlinear-system-identification:0.1' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:domainNamespace='urn:dce:domain-extension:nonlinear-system-identification:0.1' vs 'urn:dce:domain-extension:turbulence:0.1': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[open world] CQ5
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:assetType='dataset' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:assetType='dataset' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:assetType='dataset' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:assetType='dataset' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 eng:assetType='trained-model' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:model:v2 eng:assetType='trained-model' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     https://github.com/ISosnovik/top eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:realvibrations:rv-000145 eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:benchmarkResolution='local' vs 'persistent': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:benchmarkResolution='local' vs 'persistent': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  ✕ non-match     urn:fca:wh:dataset eng:assetType='dataset' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'benchmark-result': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:assetType='trained-model' vs 'benchmark-result': non-match; eng:generatingResolution='local' vs 'persistent': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[open world] CQ6
+  ✓ match         urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP all clauses true
+  ✓ match         https://github.com/ISosnovik/top all clauses true
+  ✓ match         https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow all clauses true
+  ✓ match         https://turbulence.pha.jhu.edu/Channel5200.aspx all clauses true
+  ✓ match         urn:fca:wh:dataset all clauses true
+  ? indeterminate urn:fca:realvibrations:rv-000145 eng:integrity='unknown' vs 'institutional-host-no-checksum': indeterminate; eng:integrity='unknown' vs 'third-party-host-no-checksum': indeterminate; eng:integrity='unknown' vs 'mutable-no-checksum': indeterminate; eng:integrity='unknown' vs 'checksum-published-not-recomputed': indeterminate; eng:integrity='unknown' vs 'verification-failed': indeterminate
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:burgers:environment eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:burgers:model:v2 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='direct' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:integrity='not-applicable' vs 'institutional-host-no-checksum': non-match; eng:integrity='not-applicable' vs 'third-party-host-no-checksum': non-match; eng:integrity='not-applicable' vs 'mutable-no-checksum': non-match; eng:integrity='not-applicable' vs 'checksum-published-not-recomputed': non-match; eng:integrity='not-applicable' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:wh:environment eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:integrity='not-applicable' vs 'institutional-host-no-checksum': non-match; eng:integrity='not-applicable' vs 'third-party-host-no-checksum': non-match; eng:integrity='not-applicable' vs 'mutable-no-checksum': non-match; eng:integrity='not-applicable' vs 'checksum-published-not-recomputed': non-match; eng:integrity='not-applicable' vs 'verification-failed': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:lifecycle='versioned-active' vs 'legacy-unversioned': non-match; eng:identityStrength='annotation' vs 'proxy': non-match; eng:integrity='checksum-verified' vs 'institutional-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'third-party-host-no-checksum': non-match; eng:integrity='checksum-verified' vs 'mutable-no-checksum': non-match; eng:integrity='checksum-verified' vs 'checksum-published-not-recomputed': non-match; eng:integrity='checksum-verified' vs 'verification-failed': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[open world] CQ7
+  ✓ match         urn:fca:burgers:model:v2 all clauses true
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 envelope_covers eng:envelopeRe [30.0, 45.0]: [10.057617281538382, 24.958876423662893] (envelope-complete) -> non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:strong-motion-seismology:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:energy-harvesting:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://github.com/ISosnovik/top eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:topology-optimization:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:turbulence:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:turbulence:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     urn:fca:realvibrations:rv-000145 eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:field-vibration:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:assetType='benchmark-result' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:assetType='benchmark-result' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:dataset eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:nonlinear-system-identification:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:domainNamespace='urn:dce:domain-extension:nonlinear-system-identification:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+[open world] CQ8
+  ✕ non-match     urn:fca:burgers:dataset:solver-output eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:dataset:test eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-a eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:dataset:train-b eng:assetType='dataset' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:environment eng:assetType='execution-environment' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:model:v1 envelope_covers eng:envelopeRe [30.0, 45.0]: [10.057617281538382, 24.958876423662893] (envelope-complete) -> non-match; accuracy [30.0, 45.0] (error <= 0.02 for >= 90%): fraction within 0.02: 0.0109 (n = 92) -> non-match
+  ✕ non-match     urn:fca:burgers:model:v2 accuracy [30.0, 45.0] (error <= 0.02 for >= 90%): fraction within 0.02: 0.4565 (n = 92) -> non-match
+  ✕ non-match     urn:fca:burgers:run:simulation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v1 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:training-v2 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v1 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:run:validation-v2 eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v1 eng:assetType='validation-record' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:burgers:validation-record:v2 eng:assetType='validation-record' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:strong-motion-seismology:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://doi.org/10.5281/zenodo.15174157 eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:energy-harvesting:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://github.com/ISosnovik/top eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:topology-optimization:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:turbulence:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     https://turbulence.pha.jhu.edu/Channel5200.aspx eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:turbulence:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     urn:fca:realvibrations:rv-000145 eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:field-vibration:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     urn:fca:wh:benchmark-definition eng:assetType='benchmark-definition' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result eng:assetType='benchmark-result' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:benchmark-result:published eng:assetType='benchmark-result' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:dataset eng:assetType='dataset' vs 'trained-model': non-match; eng:domainNamespace='urn:dce:domain-extension:nonlinear-system-identification:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  ✕ non-match     urn:fca:wh:environment eng:assetType='execution-environment' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:evaluation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:published-evaluation eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:run:training eng:assetType='workflow-run' vs 'trained-model': non-match
+  ✕ non-match     urn:fca:wh:trained-model eng:domainNamespace='urn:dce:domain-extension:nonlinear-system-identification:0.1' vs 'urn:dce:domain-extension:pde-surrogate:0.2': non-match
+  OPTIMADE pair reproduces the three-valued outcomes: True
+
+all OPTIMADE translations verified: True
+wrote outputs/step06/query_report.md

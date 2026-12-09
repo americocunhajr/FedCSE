@@ -1,0 +1,546 @@
+{
+  "@context": {
+    "eng": "https://example.org/dce-engineering-profile#",
+    "schema": "https://schema.org/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@graph": [
+    {
+      "@context": {
+        "eng": "https://example.org/dce-engineering-profile#",
+        "schema": "https://schema.org/",
+        "prov": "http://www.w3.org/ns/prov#",
+        "dct": "http://purl.org/dc/terms/"
+      },
+      "@id": "https://www.nonlinearbenchmark.org/benchmarks/wiener-hammerstein",
+      "@type": [
+        "schema:Dataset",
+        "prov:Entity"
+      ],
+      "dct:conformsTo": "urn:dce:engineering-asset-profile:0.6",
+      "schema:name": "Wiener-Hammerstein measured benchmark",
+      "eng:assetType": "dataset",
+      "eng:dataOrigin": "experiment",
+      "eng:identity": {
+        "eng:mode": "proxy-publication",
+        "eng:assetUri": "https://www.nonlinearbenchmark.org/benchmarks/wiener-hammerstein",
+        "eng:strength": "proxy",
+        "eng:proxyPublication": "https://doi.org/10.1017/dce.2026.10067"
+      },
+      "eng:steward": [
+        {
+          "schema:name": "nonlinearbenchmark.org curators"
+        }
+      ],
+      "eng:accessAndTerms": {
+        "eng:visibility": "public",
+        "eng:termsStatus": "rights-unknown",
+        "eng:trainingUse": "undetermined",
+        "eng:redistribution": "undetermined",
+        "eng:note": "Specific dataset and software license conditions require file-level review."
+      },
+      "eng:versionLifecycle": {
+        "eng:status": "legacy-unversioned",
+        "eng:legacyProxy": "https://doi.org/10.1017/dce.2026.10067"
+      },
+      "eng:executionEvidence": {
+        "eng:status": "protocol-described",
+        "eng:protocolSources": [
+          "https://www.nonlinearbenchmark.org/benchmarks/wiener-hammerstein",
+          "https://doi.org/10.1017/dce.2026.10067"
+        ],
+        "eng:note": "Benchmark test procedure published; hardware acquisition identifier not checked."
+      },
+      "eng:validationStatus": "source-grounded-candidate",
+      "eng:macro": {
+        "eng:dataOrigin": "experiment",
+        "eng:system": "Laboratory electronic Wiener-Hammerstein circuit, two linear blocks around a diode nonlinear element",
+        "eng:domainOfDefinition": "Single-input single-output dynamical system",
+        "eng:discretizationOrSampling": "fs=51200Hz; dt=19.53125μs; loader estimation/test=100000/78800; excludes first 50 test points",
+        "eng:forcing": "Informative measured excitation; benchmark train/test separation",
+        "eng:quantities": "Input and output signals; root mean square test error expressed in mV",
+        "eng:fidelityUncertainty": "high-SNR lab circuit per publication; sensor uncertainty not independently assessed; benchmark RMSE is model error",
+        "eng:validityRegime": "filtered Gaussian excitation in source laboratory regime; held-out split only, no extrapolation claim",
+        "eng:volumeFormat": "188000 raw input/output samples in MATLAB file; 178800 selected by official loader; file SHA256 computed",
+        "eng:intendedTasks": "nonlinear system identification; comparing predictive models"
+      },
+      "eng:domainExtension": {
+        "eng:namespace": "urn:dce:domain-extension:nonlinear-system-identification:0.1",
+        "eng:version": "0.1",
+        "eng:community": "nonlinear-system-identification domain specialists (proposed namespace; no official governance established)",
+        "eng:fields": {
+          "excitationClass": "rich/informative waveform; consult raw benchmark description",
+          "split": {
+            "rawSliceZeroBased": [
+              5200,
+              184000
+            ],
+            "trainSamples": 100000,
+            "testSamples": 78800,
+            "excludedInitialization": 50,
+            "scoredSamples": 78750
+          },
+          "metric": "free-running test RMSE, first 50 samples are initialization window",
+          "samplingPeriod": {
+            "eng:quantityKind": "http://qudt.org/vocab/quantitykind/Time",
+            "eng:valueBasis": "physical-unit",
+            "eng:unit": "http://qudt.org/vocab/unit/SEC",
+            "eng:representations": [
+              {
+                "eng:form": "exact",
+                "eng:value": 1.953125e-05,
+                "eng:source": "https://www.ee.kth.se/~hjalmars/ifac_tc11_benchmarks/2009_wienerhammerstein/WienerHammerBenchMark.mat"
+              }
+            ]
+          },
+          "rawSamples": 188000,
+          "loaderVersion": "1.0.1",
+          "loaderSoftwareDOI": "10.5281/zenodo.20819449 (archived v1.0, distinct from executed v1.0.1)",
+          "baselineVerification": {
+            "datasetSource": "https://www.ee.kth.se/~hjalmars/ifac_tc11_benchmarks/2009_wienerhammerstein/WienerHammerBenchMark.mat",
+            "datasetSHA256": "096e6128687efb664d146d28fc17db4c5a94f247c4b3a2e451319be1efb25ae2",
+            "rawSamples": 188000,
+            "samplingFrequencyHz": 51200.0,
+            "samplePeriodSeconds": 1.953125e-05,
+            "trainSamples": 100000,
+            "testSamples": 78800,
+            "initializationExcluded": 50,
+            "scoredSamples": 78750,
+            "loaderVersion": "1.0.1",
+            "loaderTruncation": [
+              5200,
+              184000
+            ],
+            "publishedLTIStateSpaceRMSE_mV": 43.4,
+            "publishedValueEvidence": "wh_paper.pdf p.e40-14, Table 6 WH / LTI SS; value extracted anew from source text",
+            "publishedBaselineStatus": "publication-supported; not computationally reproduced",
+            "baselineImplementation": "baseline_BLA.m lines 11–56; MATLAB ssest, 6 states, Feedthrough=1, Focus=simulation; training means removed/restored",
+            "implementationDiscrepancy": "MATLAB training indices 1:105200 include 5200 initial samples discarded by official loader; full-sequence lsim before scoring test. No unqualified comparability claim.",
+            "dependencies": {
+              "MATLAB": false,
+              "SystemIdentificationToolbox": "not available or independently checked"
+            },
+            "metricSmokeCheck": {
+              "method": "zero-output predictor only; not the 43.4 mV baseline",
+              "RMSE_mV": 247.20421454468377,
+              "modifiedOnlyInitializationRMSE_V": 0.0
+            },
+            "sourceCodeSHA256": "ffd46f84bb8ca0febcec878eee93f150c6149c330faa84c0b2308e88a17ccf4a"
+          },
+          "preprocessing": "loader truncates initial 5200 and final 4000 samples; LTI code trains on first 105200 raw samples and removes/restores training means"
+        }
+      },
+      "eng:integrity": {
+        "eng:status": "checksum-verified",
+        "eng:reference": "https://www.ee.kth.se/~hjalmars/ifac_tc11_benchmarks/2009_wienerhammerstein/WienerHammerBenchMark.mat",
+        "eng:checksumAlgorithm": "SHA-256",
+        "eng:checksumValue": "096e6128687efb664d146d28fc17db4c5a94f247c4b3a2e451319be1efb25ae2",
+        "eng:localFile": "audit/sources/wh_data.mat",
+        "eng:note": "Digest recomputed from retrieved bytes; applies only to this file, not the entire repository."
+      },
+      "eng:readinessEvidence": {
+        "eng:dataOrigin": {
+          "status": "S",
+          "reason": "Official benchmark is measured laboratory input/output.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "eng:system": {
+          "status": "S",
+          "reason": "Electronic Wiener–Hammerstein circuit documented.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "eng:domainOfDefinition": {
+          "status": "S",
+          "reason": "Single-input/output system and selected time series are defined.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "eng:discretizationOrSampling": {
+          "status": "S",
+          "reason": "Official loader slice/split and 19.53125µs sampling interval recomputed.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "eng:forcing": {
+          "status": "S",
+          "reason": "Filtered Gaussian excitation class supported by official benchmark/publication.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "eng:quantities": {
+          "status": "S",
+          "reason": "Input/output voltage and free-run RMSE metric are specified.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "eng:fidelityUncertainty": {
+          "status": "P",
+          "reason": "High-SNR source description; laboratory uncertainty and 43.4mV computation not reproduced.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "eng:validityRegime": {
+          "status": "P",
+          "reason": "Specified source regime and split; no extrapolation or identical-baseline preprocessing assumed.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "eng:volumeFormat": {
+          "status": "S",
+          "reason": "Actual 188000-sample MAT retrieved; checksum and loader-selected 178800 verified.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "eng:intendedTasks": {
+          "status": "S",
+          "reason": "Nonlinear identification and controlled benchmark comparison documented.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "Identity": {
+          "status": "P",
+          "reason": "Official benchmark URL, not a separately versioned dataset/run PID.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "Version": {
+          "status": "P",
+          "reason": "Executed loader v1.0.1 frozen; source MAT has fixity, not an independent release PID.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "Terms stated": {
+          "status": "A",
+          "reason": "Dataset-specific license unresolved; software license is not a data grant.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "Training permitted": {
+          "status": "A",
+          "reason": "No affirmative dataset-specific training permission identified.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "Redistribution permitted": {
+          "status": "A",
+          "reason": "Dataset-specific redistribution conditions unresolved.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "Domain extension": {
+          "status": "P",
+          "reason": "Loader/metric/split verified; baseline training slice differs and source run cannot be replayed here.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "Relations": {
+          "status": "P",
+          "reason": "Four typed edges locally resolve with publication support; historical evaluation PIDs remain unresolved.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "Fixity": {
+          "status": "S",
+          "reason": "SHA256 recomputed from actual MAT bytes.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        },
+        "Execution evidence": {
+          "status": "P",
+          "reason": "Metric executes on actual data; source MATLAB baseline and acquisition run remain unreproduced.",
+          "sources": [
+            "audit/sources/wh_data.mat",
+            "audit/sources/wh_benchmarks.py",
+            "audit/sources/wh_paper.pdf Table 6 p.e40-14",
+            "audit/sources/baseline_BLA.m lines 11–56",
+            "results/benchmark_graph_execution.json"
+          ]
+        }
+      }
+    },
+    {
+      "@id": "urn:dce:worked-example:wh-definition",
+      "@type": [
+        "prov:Entity"
+      ],
+      "schema:name": "Wiener-Hammerstein benchmark definition",
+      "eng:assetType": "benchmark-definition",
+      "eng:source": "https://www.nonlinearbenchmark.org/benchmarks/wiener-hammerstein",
+      "eng:split": {
+        "estimationTrainingSamples": 100000,
+        "testSamples": 78800,
+        "samplePeriodSeconds": 1.953125e-05,
+        "initializationSamplesExcluded": 50,
+        "rawSliceZeroBased": [
+          5200,
+          184000
+        ],
+        "scoredTestSamples": 78750
+      },
+      "eng:metric": {
+        "name": "free-run RMSE",
+        "quantityKind": "output error",
+        "unit": "mV"
+      },
+      "dct:conformsTo": "urn:dce:engineering-asset-profile:0.6",
+      "eng:identity": {
+        "eng:mode": "local-annotation",
+        "eng:assetUri": "urn:dce:worked-example:wh-definition",
+        "eng:strength": "annotation"
+      },
+      "eng:steward": [
+        {
+          "schema:name": "Manuscript annotation author; source activity not steward-certified"
+        }
+      ],
+      "eng:accessAndTerms": {
+        "eng:visibility": "public",
+        "eng:termsStatus": "rights-unknown",
+        "eng:trainingUse": "undetermined",
+        "eng:redistribution": "undetermined"
+      },
+      "eng:versionLifecycle": {
+        "eng:status": "versioned-active",
+        "eng:version": "v28-annotation"
+      }
+    },
+    {
+      "@id": "urn:dce:worked-example:wh-evaluation-2026",
+      "@type": [
+        "prov:Activity"
+      ],
+      "schema:name": "Published baseline evaluation activity reported in Schoukens et al. (2026)",
+      "eng:assetType": "workflow-run",
+      "eng:identityStrength": "paper-identified-only; no persistent run ID verified",
+      "eng:source": "https://doi.org/10.1017/dce.2026.10067",
+      "dct:conformsTo": "urn:dce:engineering-asset-profile:0.6",
+      "eng:identity": {
+        "eng:mode": "local-annotation",
+        "eng:assetUri": "urn:dce:worked-example:wh-evaluation-2026",
+        "eng:strength": "annotation"
+      },
+      "eng:steward": [
+        {
+          "schema:name": "Manuscript annotation author; source activity not steward-certified"
+        }
+      ],
+      "eng:accessAndTerms": {
+        "eng:visibility": "public",
+        "eng:termsStatus": "rights-unknown",
+        "eng:trainingUse": "undetermined",
+        "eng:redistribution": "undetermined"
+      },
+      "eng:versionLifecycle": {
+        "eng:status": "versioned-active",
+        "eng:version": "v28-annotation"
+      },
+      "eng:relations": [
+        {
+          "eng:role": "https://example.org/dce-engineering-profile#input",
+          "eng:target": "https://www.nonlinearbenchmark.org/benchmarks/wiener-hammerstein",
+          "eng:mappedPredicate": "http://www.w3.org/ns/prov#used",
+          "eng:evidence": [
+            "https://doi.org/10.1017/dce.2026.10067"
+          ],
+          "eng:evidenceLevel": "publication-supported"
+        },
+        {
+          "eng:role": "https://example.org/dce-engineering-profile#evaluation-benchmark",
+          "eng:target": "urn:dce:worked-example:wh-definition",
+          "eng:mappedPredicate": "http://www.w3.org/ns/prov#qualifiedUsage",
+          "eng:evidence": [
+            "https://doi.org/10.1017/dce.2026.10067"
+          ],
+          "eng:evidenceLevel": "publication-supported"
+        }
+      ],
+      "eng:implementationAudit": {
+        "datasetSource": "https://www.ee.kth.se/~hjalmars/ifac_tc11_benchmarks/2009_wienerhammerstein/WienerHammerBenchMark.mat",
+        "datasetSHA256": "096e6128687efb664d146d28fc17db4c5a94f247c4b3a2e451319be1efb25ae2",
+        "rawSamples": 188000,
+        "samplingFrequencyHz": 51200.0,
+        "samplePeriodSeconds": 1.953125e-05,
+        "trainSamples": 100000,
+        "testSamples": 78800,
+        "initializationExcluded": 50,
+        "scoredSamples": 78750,
+        "loaderVersion": "1.0.1",
+        "loaderTruncation": [
+          5200,
+          184000
+        ],
+        "publishedLTIStateSpaceRMSE_mV": 43.4,
+        "publishedValueEvidence": "wh_paper.pdf p.e40-14, Table 6 WH / LTI SS; value extracted anew from source text",
+        "publishedBaselineStatus": "publication-supported; not computationally reproduced",
+        "baselineImplementation": "baseline_BLA.m lines 11–56; MATLAB ssest, 6 states, Feedthrough=1, Focus=simulation; training means removed/restored",
+        "implementationDiscrepancy": "MATLAB training indices 1:105200 include 5200 initial samples discarded by official loader; full-sequence lsim before scoring test. No unqualified comparability claim.",
+        "dependencies": {
+          "MATLAB": false,
+          "SystemIdentificationToolbox": "not available or independently checked"
+        },
+        "metricSmokeCheck": {
+          "method": "zero-output predictor only; not the 43.4 mV baseline",
+          "RMSE_mV": 247.20421454468377,
+          "modifiedOnlyInitializationRMSE_V": 0.0
+        },
+        "sourceCodeSHA256": "ffd46f84bb8ca0febcec878eee93f150c6149c330faa84c0b2308e88a17ccf4a"
+      }
+    },
+    {
+      "@id": "urn:dce:worked-example:wh-baseline-lti-ss",
+      "@type": [
+        "prov:Entity"
+      ],
+      "schema:name": "Linear time-invariant state-space baseline result on WH",
+      "eng:assetType": "benchmark-result",
+      "eng:baselineMethod": "linear time-invariant state-space",
+      "eng:result": {
+        "value": 43.4,
+        "unit": "mV",
+        "metric": "free-run RMSE",
+        "sourceTable": "Table 6, WH column",
+        "scalingNote": "Paper prints 43.4 for WH after 10^3 scaling; equivalent 43.4 mV",
+        "status": "publication-supported-not-reproduced"
+      },
+      "eng:executionEvidence": {
+        "eng:status": "protocol-described",
+        "eng:note": "The named run is a published activity proxy and has no resolvable execution PID."
+      },
+      "eng:relations": [
+        {
+          "eng:role": "https://example.org/dce-engineering-profile#evaluation-benchmark",
+          "eng:target": "urn:dce:worked-example:wh-definition",
+          "eng:mappedPredicate": "http://www.w3.org/ns/prov#qualifiedUsage",
+          "eng:evidence": [
+            "https://doi.org/10.1017/dce.2026.10067"
+          ],
+          "eng:evidenceLevel": "publication-supported"
+        },
+        {
+          "eng:role": "https://example.org/dce-engineering-profile#generated-by",
+          "eng:target": "urn:dce:worked-example:wh-evaluation-2026",
+          "eng:mappedPredicate": "http://www.w3.org/ns/prov#wasGeneratedBy",
+          "eng:evidence": [
+            "https://doi.org/10.1017/dce.2026.10067"
+          ],
+          "eng:evidenceLevel": "publication-supported"
+        }
+      ],
+      "dct:conformsTo": "urn:dce:engineering-asset-profile:0.6",
+      "eng:identity": {
+        "eng:mode": "local-annotation",
+        "eng:assetUri": "urn:dce:worked-example:wh-baseline-lti-ss",
+        "eng:strength": "annotation"
+      },
+      "eng:steward": [
+        {
+          "schema:name": "Manuscript annotation author; source activity not steward-certified"
+        }
+      ],
+      "eng:accessAndTerms": {
+        "eng:visibility": "public",
+        "eng:termsStatus": "rights-unknown",
+        "eng:trainingUse": "undetermined",
+        "eng:redistribution": "undetermined"
+      },
+      "eng:versionLifecycle": {
+        "eng:status": "versioned-active",
+        "eng:version": "v28-annotation"
+      }
+    }
+  ],
+  "eng:graphStatus": "Executable local claim graph: all nodes structurally checked; source-run IDs are local annotation proxies, not external registration or score reproduction."
+}

@@ -1,0 +1,28 @@
+{
+  "repository": "ESM",
+  "record_id": "urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP",
+  "case": "record-audit",
+  "data_origin": "field-monitoring",
+  "cells": {
+    "identity": "partial",
+    "version": "partial",
+    "terms_stated": "supported",
+    "training_use": "partial",
+    "redistribution": "supported",
+    "domain_extension": "supported",
+    "relations": "absent",
+    "fixity": "partial",
+    "run_identity": "partial",
+    "reproducibility": "partial"
+  },
+  "evidence_values": {
+    "run_identity": "asserted",
+    "reproducibility": "described"
+  },
+  "macro_coverage": {
+    "supported": 8,
+    "partial": 2,
+    "assessed": 10,
+    "total": 10
+  }
+}

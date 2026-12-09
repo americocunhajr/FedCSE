@@ -1,0 +1,16 @@
+# Supplement code -- Americo Cunha Jr, December 2026
+# Exact versions used for the reported results: requirements.lock
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+nonlinear_benchmarks==1.0.1   # official W-H loader (step01)
+progressbar2                  # needed by nonlinear_benchmarks
+jsonschema>=4
+optimade==1.5.0
+lark==1.3.1
+pypdf>=5
+pymupdf>=1.24                 # figure font-size check
+email-validator>=2
+mongomock==4.3.0
+rocrate==0.13.0               # Workflow Run RO-Crate export check
+# external tools used by step09: pdftotext and pdfinfo (poppler-utils)

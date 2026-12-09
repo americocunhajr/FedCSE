@@ -1,0 +1,46 @@
+{
+  "rules": "Run identity\n  resolvable  if a persistent identifier of the run resolves\n  asserted    else if a publication or file names the run\n  none        otherwise\nReproducibility (simulation)\n  replayable       if inputs, code, environment and seeds (or determinism) are available\n  reconstructable  else if public code or a sufficient method description exists\n  none             otherwise\nReproducibility (experiment)\n  repeatable  if setup, calibration, excitation and per-trial configuration are documented\n  described   else if setup or excitation is documented\n  none        otherwise",
+  "cases": {
+    "JHTDB channel DNS": {
+      "run_identity": "asserted",
+      "reproducibility": "none",
+      "kind": "simulation",
+      "origin": "simulation",
+      "source": "Source audit: run identity unresolved; no public code/environment"
+    },
+    "TOP generation": {
+      "run_identity": "none",
+      "reproducibility": "reconstructable",
+      "kind": "simulation",
+      "origin": "simulation",
+      "source": "Source audit: generation code public; seeds and dependencies missing"
+    },
+    "BistableX trial": {
+      "run_identity": "asserted",
+      "reproducibility": "described",
+      "kind": "experiment",
+      "origin": "experiment",
+      "source": "Source audit: setup described; trial-specific calibration unresolved"
+    },
+    "W-H published LTI baseline": {
+      "run_identity": "asserted",
+      "reproducibility": "reconstructable",
+      "kind": "simulation",
+      "origin": "experiment",
+      "source": "Source audit: public MATLAB code; toolbox unavailable"
+    },
+    "W-H open LTI run (step01)": {
+      "run_identity": "asserted",
+      "reproducibility": "replayable",
+      "kind": "simulation",
+      "origin": "experiment",
+      "source": "step01: script, environment snapshot and data checksum"
+    }
+  },
+  "incomparable_pairs": [
+    [
+      "JHTDB channel DNS",
+      "TOP generation"
+    ]
+  ]
+}

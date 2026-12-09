@@ -1,0 +1,320 @@
+{
+  "changes": [
+    {
+      "record": "https://turbulence.idies.jhu.edu/datasets/wallBoundedTurbulence/channelFlow",
+      "fields": [
+        "eng:accessAndTerms",
+        "eng:integrity",
+        "eng:readinessEvidence"
+      ]
+    },
+    {
+      "record": "urn:fca:wh:benchmark-definition",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:wh:benchmark-result",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:wh:benchmark-result:published",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity",
+        "eng:integrity"
+      ]
+    },
+    {
+      "record": "urn:fca:wh:dataset",
+      "fields": [
+        "eng:integrity",
+        "eng:readinessEvidence",
+        "eng:evidence"
+      ]
+    },
+    {
+      "record": "urn:fca:wh:environment",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:wh:run:evaluation",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:wh:run:published-evaluation",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity",
+        "eng:integrity"
+      ]
+    },
+    {
+      "record": "urn:fca:wh:run:training",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:wh:trained-model",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity",
+        "eng:integrity",
+        "eng:domainExtension"
+      ]
+    },
+    {
+      "record": "urn:fca:esm:IT-2012-0008:IT.NVL..HNE:ACC:MP",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity",
+        "eng:integrity",
+        "eng:readinessEvidence",
+        "eng:evidence",
+        "eng:domainExtension"
+      ]
+    },
+    {
+      "record": "urn:fca:realvibrations:rv-000145",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity",
+        "eng:integrity",
+        "eng:readinessEvidence",
+        "eng:evidence",
+        "eng:domainExtension"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:dataset:solver-output",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:dataset:test",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:dataset:train-a",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:dataset:train-b",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:environment",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:model:v1",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:model:v2",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:run:simulation",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:run:training-v1",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:run:training-v2",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:run:validation-v1",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:run:validation-v2",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:validation-record:v1",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    },
+    {
+      "record": "urn:fca:burgers:validation-record:v2",
+      "fields": [
+        "eng:steward",
+        "eng:accessAndTerms",
+        "eng:versionLifecycle",
+        "eng:identity"
+      ]
+    }
+  ],
+  "harmonized_readiness": [
+    [
+      "JHTDB",
+      "Training permitted",
+      "A",
+      "P",
+      "ODC-By permits use and adaptation with attribution; training is not addressed"
+    ],
+    [
+      "JHTDB",
+      "Redistribution permitted",
+      "P",
+      "S",
+      "ODC-By requires attribution only (audit source: jhtdb_terms.html)"
+    ],
+    [
+      "Real Vibrations",
+      "Training permitted",
+      "P",
+      "A",
+      "NiPS policy limits use to nonprofit research and requires authorization to modify data"
+    ],
+    [
+      "Wiener-Hammerstein",
+      "Fixity",
+      "S",
+      "P",
+      "SHA-256 computed by the audit from the retrieved MAT file; the source publishes no checksum"
+    ]
+  ],
+  "rules": {
+    "Identity": {
+      "S": "a persistent identifier resolves to the audited unit itself",
+      "P": "proxy publication, repository identifier, or PID of an enclosing archive",
+      "A": "no identifier"
+    },
+    "Version": {
+      "S": "versioned release covering the audited unit",
+      "P": "version of an enclosing database, or an unversioned asset with a dated source",
+      "A": "no version or date"
+    },
+    "Terms stated": {
+      "S": "licence or terms document identified",
+      "A": "no licence or terms found"
+    },
+    "Training permitted": {
+      "S": "terms affirmatively permit model training",
+      "P": "licence permits reuse and adaptation but does not address training",
+      "A": "rights unknown, or terms restrict adaptation, commercial use or derivative sharing"
+    },
+    "Redistribution permitted": {
+      "S": "permitted with attribution only",
+      "P": "permitted under further conditions (e.g. non-commercial or unadapted copies)",
+      "A": "requires permission, or rights unknown"
+    },
+    "Domain extension": {
+      "S": "every extension field filled from the source",
+      "P": "extension present with unknown fields",
+      "A": "no extension"
+    },
+    "Relations": {
+      "S": "a typed relation resolves to a run, model or result",
+      "P": "relations named but unresolved",
+      "A": "no typed relation"
+    },
+    "Fixity": {
+      "S": "checksum matches a value published by the source",
+      "P": "checksum computed by the audit on retrieved bytes, or only part of the asset hashed",
+      "A": "no checksum",
+      "-": "bytes not retrieved"
+    }
+  }
+}

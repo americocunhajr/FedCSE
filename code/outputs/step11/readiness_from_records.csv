@@ -1,0 +1,21 @@
+Row,JHTDB,TOP,BistableX,W–H,ESM,Real Vibrations
+Data origin,S,S,S,S,S,S
+System,S,S,S,S,S,S
+Domain of definition,S,S,P,S,S,P
+Discretization or sampling,S,S,P,S,S,S
+Forcing,S,P,P,S,S,P
+Quantities,S,P,P,S,S,S
+Fidelity and uncertainty,P,P,P,P,P,P
+Regime and parameter domain,S,P,P,P,S,S
+Volume and format,P,S,S,S,S,S
+Intended tasks,S,S,S,S,P,P
+Identity,P,P,P,P,P,P
+Version,P,P,S,P,P,P
+Terms stated,S,A,S,A,S,S
+Training permitted,C,U,U,U,C,U
+Redistribution permitted,C,U,C,U,C,X
+Domain extension,P,P,P,P,S,S
+Relations,A,A,A,S†,A,A
+Fixity,P,A,S,P,P,-
+Run identity,P,A,P,P,P,P
+Reproducibility,A,P,P,S†,P,P

@@ -1,0 +1,7 @@
+{
+ "version": "0.1",
+ "community": "field vibration monitoring",
+ "parameters": {},
+ "namespace": "urn:dce:domain-extension:field-vibration:0.1",
+ "name": "field-vibration"
+}

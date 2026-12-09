@@ -1,0 +1,16 @@
+{
+  "isSyntheticDemo": false,
+  "all_verified": true,
+  "open_edges_checked": 8,
+  "independent_simulator": "scipy.signal.dlsim; saved initial state",
+  "rmse_mV": 43.33478189513394,
+  "scored_samples": 78750,
+  "reported_value_mV": 43.3,
+  "reported_rounding_mV": 0.1,
+  "test_inside_fraction": 0.9999873096446701,
+  "data_sha256": "096e6128687efb664d146d28fc17db4c5a94f247c4b3a2e451319be1efb25ae2",
+  "model_sha256": "cb3918477db7102cfc8418fd7c2930af65b99f4609f9b7972f14c45b2e3b8df6",
+  "script_sha256": "34f60c6909e4f64af4fa73cc9d2fe5b3471b6504dbd6affac0a7671346e7debf",
+  "published_baseline_reproduced": false,
+  "scope": "Open model file, source data, recorded environment, graph, validity and score; no PID registration"
+}

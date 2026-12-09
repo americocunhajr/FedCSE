@@ -1,0 +1,125 @@
+{
+  "mode": "recomputed during standalone validation",
+  "inputs": [
+    {
+      "path": "outputs/step06/frozen_queries.json",
+      "sha256": "4755f657ddadd298d169f0f0995db694277adcf99199e2e638599b45258627c3"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__dataset__solver-output.jsonld",
+      "sha256": "cd57130a67d82e058f62edf99347834a5ac557bd7f6fee1a4f3a984ab7aa7033"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__dataset__test.jsonld",
+      "sha256": "281e7ac6e1bba8b0d3f4d0cb1f0ba95847b0e1cb59f8624831571f08fa4ebc08"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__dataset__train-a.jsonld",
+      "sha256": "7dd4f3a9c7bca15a4b43dd9d5d36fcb3023238acde19bbbbca9e504c0d6dbb7a"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__dataset__train-b.jsonld",
+      "sha256": "baf01ea4e6c9d6e9e3ee68771948c0196cabe9e57df0d8dcffad7102caac9d11"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__environment.jsonld",
+      "sha256": "cc029113ba3a008b73b46937bfb23a802046304489e0e7e99a2e8d7d6206e479"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__model__v1.jsonld",
+      "sha256": "504d301087a764c87ccfd03277535ebdc87b97a5aa464364b606d5cd870cbe3e"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__model__v2.jsonld",
+      "sha256": "84960c64daf759dd964776c1ccba73f8b001dc47fe0e4b220a63f1055d2d3383"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__run__simulation.jsonld",
+      "sha256": "df2e68348f42930a5d031f90033e2096e2df1f7d2a5fefdc686e7b30d1058f43"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__run__training-v1.jsonld",
+      "sha256": "05086c9ca961e3a3c5e46f2f7cab0a51524065377c14183fa5758cb286cd447e"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__run__training-v2.jsonld",
+      "sha256": "c914e51defce7d01cfb9f7b6b00fdd5ca27747ce99107be706aa497ba757d98d"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__run__validation-v1.jsonld",
+      "sha256": "36963f1b680b6fff07a6aae1fc5eb1c5dee6c22ed8cd1ce34dd9e04604b25107"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__run__validation-v2.jsonld",
+      "sha256": "da8ca6dbaedc7d5a90a833476fbeb5ef602b13ff558ac9861564ad4c5231331e"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__validation-record__v1.jsonld",
+      "sha256": "337b34f999404eba725997bba8310aecf1666bdade6a91e6dbf49c9a89976667"
+    },
+    {
+      "path": "outputs/step05/canonical_records/burgers__validation-record__v2.jsonld",
+      "sha256": "c5978467a7fbef9294f8420be15e7834e8b90ff9b8392f05357be0a570de80fd"
+    },
+    {
+      "path": "outputs/step05/canonical_records/esm__IT-2012-0008__IT.NVL..HNE__ACC__MP.jsonld",
+      "sha256": "1dcb0abec4206e762c65930e9ed1ec3afca5b20d0b1eefe577e03389c904adf4"
+    },
+    {
+      "path": "outputs/step05/canonical_records/https______doi.org__10.5281__zenodo.15174157.jsonld",
+      "sha256": "35013f69c51f1047b52626eef9d5d6a81d21a809e80f0a4010be7865418e35c4"
+    },
+    {
+      "path": "outputs/step05/canonical_records/https______github.com__ISosnovik__top.jsonld",
+      "sha256": "5680b2afc4d719f66959d4f386a1db93a127e3586dac388eac5f3b97ba98666c"
+    },
+    {
+      "path": "outputs/step05/canonical_records/https______turbulence.idies.jhu.edu__datasets__wallBoundedTurbulence__channelFlow.jsonld",
+      "sha256": "b59914d9a01d8121aabb59e4ea46dd64de5a859ff05bf1a0b3c418760f26ab8f"
+    },
+    {
+      "path": "outputs/step05/canonical_records/https______turbulence.pha.jhu.edu__Channel5200.aspx.jsonld",
+      "sha256": "42f37e282bbb10ba45ba2fcfae2295d408a5a8663451a9f817e979a4864439e5"
+    },
+    {
+      "path": "outputs/step05/canonical_records/realvibrations__rv-000145.jsonld",
+      "sha256": "9c6b80e88803d25aec87bd528f9d01addfe7b99e8af36a5aef7c3146e47baa22"
+    },
+    {
+      "path": "outputs/step05/canonical_records/wh__benchmark-definition.jsonld",
+      "sha256": "83e9c0f238416f2f95d10c4aefcc3435563d3a51a1766637c43ea7adef539366"
+    },
+    {
+      "path": "outputs/step05/canonical_records/wh__benchmark-result.jsonld",
+      "sha256": "dc9e4ef2ef4ee4cfca734e82134e6b953001b04e0425c633858ae20b7456a75d"
+    },
+    {
+      "path": "outputs/step05/canonical_records/wh__benchmark-result__published.jsonld",
+      "sha256": "8cbdbd28b5168cd8533178ec47418cda8ca7cb5e1a3558b17fe496095508d2aa"
+    },
+    {
+      "path": "outputs/step05/canonical_records/wh__dataset.jsonld",
+      "sha256": "80add65e8fed0ea01b61b55df391ef1fb39d8bfe923e43351970c4b6613ab781"
+    },
+    {
+      "path": "outputs/step05/canonical_records/wh__environment.jsonld",
+      "sha256": "ff8d9dc955db47249cb5918bdde89aa06435c9cd8bc1e0070bbb2df0a0e3ea06"
+    },
+    {
+      "path": "outputs/step05/canonical_records/wh__run__evaluation.jsonld",
+      "sha256": "62cd9b409866e2249ef1e5dff5767febfca24103e48aa50dc9d8996cd4c14ac1"
+    },
+    {
+      "path": "outputs/step05/canonical_records/wh__run__published-evaluation.jsonld",
+      "sha256": "33c55d2ee5fccf982e5ca92cf5311207de9c8e8542965e02c5a3e7790a9e0da1"
+    },
+    {
+      "path": "outputs/step05/canonical_records/wh__run__training.jsonld",
+      "sha256": "f87c9857edd278a620766fd6104c7bdb738b3d78e18f94f1e80dd937d0839393"
+    },
+    {
+      "path": "outputs/step05/canonical_records/wh__trained-model.jsonld",
+      "sha256": "24c10ad0f3d84eb57560323d50a9d243d4d5d08c6fc8f380c5f96e5ada2314f8"
+    }
+  ]
+}

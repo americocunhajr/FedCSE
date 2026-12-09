@@ -1,0 +1,67 @@
+{
+  "title": "Capability matrix of related specifications (Table 1 source)",
+  "inspected": "2026-12-05",
+  "codes": {
+    "N": "natively represented by a defined term of the inspected specification",
+    "E": "representable through the specification's extension mechanism (additional properties, namespaces, linked vocabularies)",
+    "D": "required as human-readable documentation by a process standard; no machine-readable form defined",
+    "-": "not established in the inspected specification text",
+    "R": "required by the proposed application profile (mandatory or conditional element)",
+    "Q": "exercised by an executable competency query of this work"
+  },
+  "note": "A dash records what the inspected text establishes, not a claim that the specification cannot represent the capability.",
+  "standards": [
+    {"key": "prov", "label": "PROV-O", "version": "W3C Recommendation 2013", "cite": "W3C2013",
+     "basis": "Generic Entity-Activity-Agent model: used, wasGeneratedBy, wasDerivedFrom, wasRevisionOf; domain attributes by extension."},
+    {"key": "wrroc", "label": "WRROC", "version": "Process Run Crate 0.5", "cite": "Leo2024",
+     "basis": "RO-Crate CreateAction with object, result, instrument; schema.org properties; exported and checked in this work (export_rocrate.py)."},
+    {"key": "croissant", "label": "Croissant", "version": "1.1 (2026-01-29)", "cite": "Croissant11",
+     "basis": "Dataset metadata; 1.1 adopts PROV-O for dataset provenance, links to domain vocabularies and adds structured usage policies; describes datasets, not trained models."},
+    {"key": "fair4ml", "label": "FAIR4ML", "version": "0.1.0 (2024-10-27)", "cite": "FAIR4ML2024", "inspected": "2026-12-07",
+     "basis": "schema.org extension MLModel; release files of 0.1.0 (the cited version) and 0.0.1 inspected. Both define trainedOn, validatedOn, testedOn, evaluatedOn and fineTunedFrom; 0.1.0 adds MLModelEvaluation (evaluation dataset, metrics, results). No typed physical parameters, fidelity statement or query mechanism."},
+    {"key": "engmeta", "label": "EngMeta", "version": "2020", "cite": "Schembera2020EngMeta",
+     "basis": "Computational-engineering metadata: object of research, variables and parameters, method, processing steps, software and computing environment."},
+    {"key": "moda", "label": "MODA/OSMO", "version": "CWA 17284:2018; OSMO 2021", "cite": "CEN2018MODA",
+     "basis": "Materials-modelling workflow description: user case, model (physics equation, material relations), solver and numerics, processing."},
+    {"key": "nasa", "label": "NASA-STD-7009B", "short": "NASA 7009B", "version": "approved 2024-03-05", "cite": "NASA7009B",
+     "basis": "Process standard for models and simulations: credibility assessment, use statements and limits of operation documented by the producer; companion handbook (2025) addresses AI models."},
+    {"key": "optimade", "label": "OPTIMADE", "version": "v1.2", "cite": "Evans2024",
+     "basis": "Federated REST API with filter grammar (IS KNOWN / IS UNKNOWN), providers list and provider-prefixed properties; materials domain."}
+  ],
+  "capabilities": [
+    {"key": "regime", "label": "Physical regime (typed parameters, units, ranges)",
+     "cells": {"prov": "E", "wrroc": "E", "croissant": "E", "fair4ml": "E", "engmeta": "N", "moda": "N", "nasa": "D", "optimade": "E", "profile": "RQ"},
+     "profile_basis": "Macro aspect 'regime and parameter domain'; typed parameters from versioned domain extensions; CQ1, CQ7."},
+    {"key": "fidelity", "label": "Numerical and experimental fidelity",
+     "cells": {"prov": "E", "wrroc": "E", "croissant": "E", "fair4ml": "-", "engmeta": "N", "moda": "N", "nasa": "D", "optimade": "E", "profile": "RQ"},
+     "profile_basis": "Macro aspect 'fidelity and uncertainty' with fidelity statements; CQ1 (resolution)."},
+    {"key": "training", "label": "Training-data lineage of trained models",
+     "cells": {"prov": "N", "wrroc": "N", "croissant": "-", "fair4ml": "N", "engmeta": "E", "moda": "-", "nasa": "D", "optimade": "-", "profile": "RQ"},
+     "profile_basis": "training-data role on training runs; inherited training envelope (rule E1); CQ7."},
+    {"key": "evaluation", "label": "Evaluation and benchmark lineage",
+     "cells": {"prov": "N", "wrroc": "N", "croissant": "-", "fair4ml": "N", "engmeta": "-", "moda": "-", "nasa": "D", "optimade": "-", "profile": "RQ"},
+     "profile_basis": "evaluation-benchmark and validation-target roles; CQ5, CQ8."},
+    {"key": "applicability", "label": "Regime-specific validation evidence",
+     "cells": {"prov": "-", "wrroc": "E", "croissant": "-", "fair4ml": "E", "engmeta": "-", "moda": "-", "nasa": "D", "optimade": "-", "profile": "RQ"},
+     "profile_basis": "Regime evaluations in validation records; accuracy clause; CQ8."},
+    {"key": "unknowns", "label": "Explicit unknowns in records and answers",
+     "cells": {"prov": "-", "wrroc": "-", "croissant": "-", "fair4ml": "-", "engmeta": "-", "moda": "-", "nasa": "-", "optimade": "N", "profile": "RQ"},
+     "profile_basis": "Explicit unknown values; three-valued answers with reasons; CQ6."},
+    {"key": "discovery", "label": "Task-specific discovery queries",
+     "cells": {"prov": "E", "wrroc": "E", "croissant": "-", "fair4ml": "-", "engmeta": "-", "moda": "-", "nasa": "-", "optimade": "N", "profile": "Q"},
+     "profile_basis": "Frozen competency queries CQ1-CQ8 with expected outcomes."},
+    {"key": "federation", "label": "Cross-provider resolution",
+     "cells": {"prov": "-", "wrroc": "-", "croissant": "-", "fair4ml": "-", "engmeta": "-", "moda": "-", "nasa": "-", "optimade": "N", "profile": "Q"},
+     "profile_basis": "Registry and adapters; local three-provider proof of concept with failure scenarios."}
+  ],
+  "not_inspectable": [
+    {"label": "ASSESS-ESMS", "cite": "NAFEMSASSESS2024", "reason": "Full text is a NAFEMS member download; only the public summary was inspected."},
+    {"label": "ISO/DTS 25270", "cite": "ISO25270_2026", "reason": "Draft Technical Specification; only the public scope statement was inspected."},
+    {"label": "NAFEMS surrogate-data metadata", "cite": "NAFEMSSurrogate2026", "reason": "Focus-team activity; no released specification found."},
+    {"label": "SMRS", "cite": "Semenova2025SMRS", "reason": "Proposed reporting standard (NeurIPS 2025 position paper); a reporting checklist, not a machine-readable specification."}
+  ],
+  "changes": [
+    {"date": "2026-12-07", "change": "FAIR4ML re-checked against the release files of 0.1.0 and 0.0.1. Training-data lineage '-' -> 'N' (fair4ml:trainedOn). Regime-specific validation evidence '-' -> 'E' (0.1.0 MLModelEvaluation bundles dataset, metrics and results; the regime of an evaluation needs an extension, as for WRROC). Other FAIR4ML cells unchanged."},
+    {"date": "2026-12-08", "change": "Reference check: SMRS cited as published in Advances in Neural Information Processing Systems 38 (NeurIPS 2025, Position Paper Track); not_inspectable reason no longer calls it a preprint. No capability cell changed."}
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "@context": {
+    "eng": "urn:fca:terms:",
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/",
+    "qk": "http://qudt.org/vocab/quantitykind/",
+    "unit": "http://qudt.org/vocab/unit/"
+  },
+  "@id": "urn:fca:burgers:model:v1",
+  "@type": "eng:trained-model",
+  "dcterms:conformsTo": "urn:fca:profile:0.8.0",
+  "eng:profileVersion": "0.8.0",
+  "eng:title": "Burgers kernel-ridge surrogate v1",
+  "eng:relations": [
+    {
+      "eng:role": "generated-by",
+      "eng:target": "urn:fca:burgers:run:training-v1",
+      "eng:resolution": "local"
+    }
+  ],
+  "eng:modelClass": "Gaussian-kernel ridge regression",
+  "eng:inputs": [
+    "b",
+    "cos phi",
+    "sin phi",
+    "ln Re"
+  ],
+  "eng:outputs": "u(x, 1) on 64 points",
+  "eng:parameterFile": "outputs/surrogate/models/surrogate_v1.npz",
+  "eng:domainExtension": {
+    "eng:namespace": "urn:dce:domain-extension:pde-surrogate:0.2",
+    "eng:version": "0.2",
+    "eng:community": "PDE surrogate benchmarks",
+    "eng:fields": {
+      "eng:equation": "viscous Burgers, periodic",
+      "eng:reynoldsDefinition": "u_rms L / nu, L = 1",
+      "eng:initialConditionFamily": "sin x + b sin(2x + phi), unit rms",
+      "eng:errorMetric": "relative L2 on 64 points"
+    }
+  },
+  "eng:integrity": "checksum-verified",
+  "eng:assetType": "trained-model",
+  "eng:macro": {
+    "data_origin": {
+      "status": "unknown",
+      "value": null
+    },
+    "system": {
+      "status": "unknown",
+      "value": null
+    },
+    "domain_of_definition": {
+      "status": "unknown",
+      "value": null
+    },
+    "discretization_or_sampling": {
+      "status": "unknown",
+      "value": null
+    },
+    "forcing": {
+      "status": "unknown",
+      "value": null
+    },
+    "quantities": {
+      "status": "unknown",
+      "value": null
+    },
+    "fidelity_and_uncertainty": {
+      "status": "unknown",
+      "value": null
+    },
+    "regime_and_parameter_domain": {
+      "status": "unknown",
+      "value": null
+    },
+    "volume_and_format": {
+      "status": "unknown",
+      "value": null
+    },
+    "intended_tasks": {
+      "status": "unknown",
+      "value": null
+    }
+  },
+  "eng:trainingEnvelope": {
+    "eng:basis": "rule E1: inherited from the training-data records of the generating run",
+    "eng:extension": "urn:dce:domain-extension:pde-surrogate:0.2",
+    "eng:interpretation": "Bounding box of the recorded training parameters. It does not establish joint parameter coverage, continuous sampling coverage, convex-hull membership, interpolation accuracy, scientific validity or satisfaction of an acceptance requirement.",
+    "eng:trainingData": [
+      {
+        "eng:target": "urn:fca:burgers:dataset:train-a",
+        "eng:version": "1.0.0"
+      }
+    ],
+    "eng:unresolved": [],
+    "eng:parameters": {
+      "eng:reynoldsNumber": {
+        "eng:status": "complete",
+        "eng:definition": "urn:dce:domain-extension:pde-surrogate:0.2#reynoldsNumber",
+        "eng:quantityKind": "qk:ReynoldsNumber",
+        "eng:unit": "UNITLESS",
+        "eng:n": 400,
+        "eng:kind": "interval",
+        "eng:min": 10.057617281538382,
+        "eng:max": 24.958876423662893
+      },
+      "eng:modeRatio": {
+        "eng:status": "complete",
+        "eng:definition": "urn:dce:domain-extension:pde-surrogate:0.2#modeRatio",
+        "eng:quantityKind": "qk:DimensionlessRatio",
+        "eng:unit": "UNITLESS",
+        "eng:n": 400,
+        "eng:kind": "interval",
+        "eng:min": 0.0007179736335017894,
+        "eng:max": 0.9976625315357689
+      },
+      "eng:phase": {
+        "eng:status": "complete",
+        "eng:definition": "urn:dce:domain-extension:pde-surrogate:0.2#phase",
+        "eng:quantityKind": "qk:PlaneAngle",
+        "eng:unit": "RAD",
+        "eng:n": 400,
+        "eng:kind": "periodic",
+        "eng:period": 6.283185307179586,
+        "eng:arcStart": 6.252087335226191,
+        "eng:arcLength": 6.170183458535577,
+        "eng:coversFullPeriod": false
+      }
+    },
+    "eng:status": "complete"
+  },
+  "eng:steward": [
+    {
+      "schema:name": "Americo Cunha Jr",
+      "schema:identifier": "https://orcid.org/0000-0002-8342-0363"
+    }
+  ],
+  "eng:versionLifecycle": {
+    "eng:status": "versioned-active",
+    "eng:version": "1.0.0"
+  },
+  "eng:accessAndTerms": {
+    "eng:visibility": "public",
+    "eng:termsStatus": "explicit-license",
+    "eng:license": "https://creativecommons.org/licenses/by/4.0/",
+    "eng:trainingUse": "conditional-permission",
+    "eng:redistribution": "conditional-permission",
+    "eng:note": "Supplementary records, model parameters and results: CC BY 4.0; code: MIT licence.",
+    "eng:sourceTerms": {
+      "eng:termsStatus": "explicit-license",
+      "eng:license": "https://creativecommons.org/licenses/by/4.0/",
+      "eng:source": null,
+      "eng:archivedCopy": null,
+      "eng:statement": "Supplementary records, model parameters and results: CC BY 4.0; code: MIT licence."
+    },
+    "eng:useAssessments": [
+      {
+        "eng:activity": "model-training",
+        "eng:status": "conditional-permission",
+        "eng:conditions": [
+          "attribution (CC BY 4.0)"
+        ],
+        "eng:interpretation": {
+          "eng:status": "source-statement",
+          "eng:reason": "Licence of a record produced in this work.",
+          "eng:evidence": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      },
+      {
+        "eng:activity": "redistribution",
+        "eng:status": "conditional-permission",
+        "eng:conditions": [
+          "attribution (CC BY 4.0)"
+        ],
+        "eng:interpretation": {
+          "eng:status": "source-statement",
+          "eng:reason": "Licence of a record produced in this work.",
+          "eng:evidence": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "eng:disclaimer": "Records evidence and an interpretation; not a legal assessment."
+      }
+    ],
+    "eng:legacyFlags": {
+      "eng:trainingUse": "permitted",
+      "eng:redistribution": "permitted"
+    }
+  },
+  "eng:identity": {
+    "eng:mode": "local-annotation",
+    "eng:assetUri": "urn:fca:burgers:model:v1",
+    "eng:strength": "annotation",
+    "eng:note": "Resolves inside the supplementary package; becomes a direct PID when the package DOI is assigned."
+  },
+  "eng:originSummary": {
+    "eng:class": "single",
+    "eng:origins": [
+      "simulation"
+    ],
+    "eng:basis": "inherited from the lineage graph; the graph is authoritative"
+  },
+  "eng:dataOrigin": "simulation",
+  "eng:termsStatus": "explicit-license",
+  "eng:trainingUse": "conditional-permission",
+  "eng:lifecycle": "versioned-active",
+  "eng:identityStrength": "annotation",
+  "eng:domainNamespace": "urn:dce:domain-extension:pde-surrogate:0.2",
+  "eng:generatingResolution": "local",
+  "eng:envelopeRe": [
+    {
+      "form": "envelope",
+      "status": "complete",
+      "min": 10.057617281538382,
+      "max": 24.958876423662893
+    }
+  ],
+  "eng:envelopeReMeta": {
+    "quantityKind": "qk:ReynoldsNumber",
+    "unit": "UNITLESS"
+  },
+  "eng:regimeEvidence": [
+    {
+      "band": [
+        30.0,
+        45.0
+      ],
+      "metric": "relative L2 error",
+      "n": 92,
+      "sampleErrors": [
+        0.0776592815324878,
+        0.3456352965954006,
+        0.19706356090074612,
+        0.24943859771825044,
+        0.05394902043639529,
+        0.08145814860228184,
+        0.11746656100590831,
+        0.1645579679537519,
+        0.12313916389780542,
+        0.07605090889485938,
+        0.052258176432934,
+        0.1633389662247347,
+        0.15008848448971066,
+        0.30911136954023505,
+        0.10062721273460791,
+        0.2949826951100196,
+        0.4488565090717693,
+        0.20314878809895173,
+        0.10365021499644221,
+        0.03838724563418304,
+        0.026547984352942047,
+        0.10460009097798788,
+        0.09601337661247333,
+        0.11021755060310279,
+        0.09557990077561505,
+        0.2751378882310552,
+        0.4283916260783792,
+        0.13656946097611308,
+        0.10523493407074413,
+        0.10105216476993766,
+        0.14376467486001038,
+        0.07869463718234398,
+        0.13526364506116903,
+        0.0888247026150165,
+        0.0736757361186556,
+        0.17846659995600522,
+        0.11780270576932873,
+        0.13172906644854382,
+        0.10245216403370201,
+        0.1816923271718317,
+        0.17593838087812907,
+        0.353255257296665,
+        0.17166046429313953,
+        0.09714817756731119,
+        0.0486116482218625,
+        0.08182547859765085,
+        0.0808609403089983,
+        0.12676191721308594,
+        0.07572220443793641,
+        0.06471736889200488,
+        0.021199595910130507,
+        0.07377558296907782,
+        0.1549672110307913,
+        0.08648085001572386,
+        0.25762284181058354,
+        0.022549120499315407,
+        0.1268672615241437,
+        0.10224257967775845,
+        0.05888161603747727,
+        0.12329004634715504,
+        0.30246509712071057,
+        0.0915075410736523,
+        0.06725958815038784,
+        0.12220826372024027,
+        0.18272794811478063,
+        0.11715129931354026,
+        0.3719768296869462,
+        0.1294052446812224,
+        0.15434297025500734,
+        0.12403636801321063,
+        0.07516698695679677,
+        0.12781328557972677,
+        0.017759664099524425,
+        0.04175454987588254,
+        0.05900005568562376,
+        0.13837006618378156,
+        0.1862556276337121,
+        0.06661193541277834,
+        0.14342182902627532,
+        0.03661572180778292,
+        0.4271747762801171,
+        0.21454967185011165,
+        0.10934860421524888,
+        0.114460653875303,
+        0.24584384146053065,
+        0.15288144082893343,
+        0.16823738146587203,
+        0.1374272571403029,
+        0.11405148894574965,
+        0.41695427025306725,
+        0.10959037688290585,
+        0.021794241590040793
+      ],
+      "threshold": 0.02,
+      "fractionWithin": 0.010869565217391304,
+      "source": "urn:fca:burgers:validation-record:v1",
+      "sourceVersion": "1.0.0"
+    }
+  ],
+  "eng:acc_re_30_45_rl2_0p02": 0.010869565217391304,
+  "eng:denormalizedFrom": [
+    {
+      "eng:property": "eng:acc_re_30_45_rl2_0p02",
+      "eng:source": "urn:fca:burgers:validation-record:v1",
+      "eng:sourceVersion": "1.0.0",
+      "eng:derivation": "empirical fraction of test samples with 30 <= Re <= 45 and relative L2 error <= 0.02, from the sample errors of the validation record"
+    }
+  ]
+}
