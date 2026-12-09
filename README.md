@@ -46,12 +46,19 @@ This repository is the executable side of that argument.
 ### Main Ideas
 
 ```text
-dataset ──► simulation or training run ──► trained model ──► validation run ──► validation record
-   │                    │                        │                                    │
-   └── physical context ┴── computational lineage ┴──────── regime-specific evidence ──┘
-                                        │
-                                        ▼
-                 federated query: match / non-match / indeterminate
+Simulation, experiment or field data
+        ↓
+Training run
+        ↓
+Trained model ──── training envelope: where training data exist
+        ↓
+Validation run
+        ↓
+Validation record ── regime-specific evidence: how accurate, and where
+        ↓
+Federated query across independently governed repositories
+        ↓
+match / non-match / indeterminate, each with its reason
 ```
 
 - **One record per asset, with its evidence.** Ten macro aspects (data origin, system, domain, discretization or sampling, forcing, quantities, fidelity and uncertainty, regime, volume and format, intended tasks) describe what an asset means scientifically. Every element may hold an explicit unknown.
