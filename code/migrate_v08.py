@@ -24,12 +24,14 @@ MIGRATION_RULES and logged per record in outputs/step04/migration_v08.json.
   M6  readiness judgments get eng:evidenceOrigin (source-reported,
       curator-extracted, curator-computed, newly-generated, none)
   M7  audited records get eng:auditedUnit
-  M8  rule-E1 training envelopes are recomputed after governance (versions
+  M8  rule-TE1 training envelopes are recomputed after governance (versions
       of the training records are then known)
   M9  a checksum-verified integrity state names its verification evidence
   M10 corrections of statements that the archived source does not support
       (logged per record with the old and new text): the JHTDB terms page
-      names ODC-By without a version, so "ODC-By 1.0" becomes "ODC-By"
+      names ODC-By without a version, so "ODC-By 1.0" becomes "ODC-By"; the
+      curator's illustrative +/-50 discovery width on the JHTDB Re_tau is
+      removed, because an approximate tolerance states a bound on the value
 
 Programmer : Americo Cunha Jr
 Affiliation: LNCC / UERJ, Brazil
@@ -47,7 +49,7 @@ MIGRATION_RULES = {
     "M5": "origin summary from lineage; compact origin only when complete",
     "M6": "evidence origin of every readiness judgment",
     "M7": "audited unit of each audited record",
-    "M8": "rule-E1 training envelopes recomputed after governance",
+    "M8": "rule-TE1 training envelopes recomputed after governance",
     "M9": "checksum-verified integrity states name their verification evidence",
     "M10": "corrections of statements that the archived source does not support (logged)",
 }
@@ -300,7 +302,44 @@ CORRECTIONS = [  # (record ids, old substring, new substring, evidence)
     ((JHTDB, JHTDB5200), "ODC-By 1.0", "ODC-By",
      "manuscript/audit/sources/jhtdb_terms.html names the Open Data Commons Attribution License (ODC-By) "
      "and links http://opendatacommons.org/licenses/by/ without a version"),
+    ((JHTDB, JHTDB5200), "https://opendatacommons.org/licenses/by/1-0/", "http://opendatacommons.org/licenses/by/",
+     "manuscript/audit/sources/jhtdb_terms.html links http://opendatacommons.org/licenses/by/ without a version "
+     "(manuscript v40: the licence IRI now matches the archived terms page)"),
 ]
+
+
+# Structural corrections (M10, manuscript v40).  The JHTDB v0.6 record carried
+# "Re_tau = 1000 +/- 50" as an approximate value whose tolerance was an
+# illustrative discovery width chosen by the curator.  In interface 0.6 an
+# approximate tolerance states that the value lies within it (an uncertainty
+# interval; docs/INTERFACE_SEMANTICS.md), so the record asserted a bound that
+# the source does not give.  The representation is removed; the nominal regime
+# stays in the regime text, and the observed range of the 800 published samples
+# decides band queries.
+REMOVED_REPRESENTATIONS = [
+    ((JHTDB,), {"form": "approximate", "value": 1000.0, "tolerance": 50.0},
+     "the sources state Re_tau of about 1000 without a bound; the +/-50 was a discovery width chosen by "
+     "the curator, and an approximate tolerance states a bound on the value (docs/INTERFACE_SEMANTICS.md)"),
+]
+
+
+def _matches(d, pattern):
+    return all(d.get(k, d.get("eng:" + k)) == v for k, v in pattern.items())
+
+
+def _drop(node, pattern):
+    """Remove every dict matching `pattern` from the lists of a JSON tree; return the count."""
+    count = 0
+    if isinstance(node, dict):
+        for v in node.values():
+            count += _drop(v, pattern)
+    elif isinstance(node, list):
+        keep = [x for x in node if not (isinstance(x, dict) and _matches(x, pattern))]
+        count += len(node) - len(keep)
+        node[:] = keep
+        for x in node:
+            count += _drop(x, pattern)
+    return count
 
 
 def _replace_strings(node, old, new):
@@ -330,6 +369,12 @@ def apply_corrections(rec):
             n = _replace_strings(rec, old, new)
             if n:
                 done.append({"old": old, "new": new, "occurrences": n, "evidence": evidence})
+    for ids, pattern, evidence in REMOVED_REPRESENTATIONS:
+        if rec["@id"] in ids:
+            n = _drop(rec, pattern)
+            if n:
+                done.append({"old": "representation " + ", ".join(f"{k}={v}" for k, v in pattern.items()),
+                             "new": "(removed)", "occurrences": n, "evidence": evidence})
     return done
 
 
@@ -359,6 +404,6 @@ def migrate(recs, registry=None):
     index = {r["@id"]: r for r in recs}
     for rec in recs:
         env = rec.get("eng:trainingEnvelope")
-        if env and str(env.get("eng:basis", "")).startswith("rule E1"):
+        if env and str(env.get("eng:basis", "")).startswith(("rule TE1", "rule E1")):
             rec["eng:trainingEnvelope"] = E.inherit(rec, index, registry)
     return recs, {"rules": MIGRATION_RULES, "records": log}

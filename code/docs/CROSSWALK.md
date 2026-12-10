@@ -17,7 +17,7 @@ the element through extension. The capability comparison used in the paper is
 | Relations | IsDerivedFrom; IsNewVersionOf | isBasedOn; model-card training datasets; FAIR4ML trainedOn, validatedOn, testedOn | used; wasGeneratedBy; wasDerivedFrom; CreateAction object/result/instrument | Controlled training-data, evaluation-benchmark and validation-target roles stored on activities |
 | Execution evidence | - | - | Activity; wasAssociatedWith | Run identity and reproducibility as two axes |
 | Integrity | - | Croissant FileObject sha256 | - | Verification state that separates published from computed checksums |
-| Training envelope | - | model-card intended use (free text) | - | Rule E1 envelope from training records, with status |
+| Training envelope | - | model-card intended use (free text) | - | Rule TE1 envelope from training records, with status |
 | Validation evidence | - | FAIR4ML evaluatedOn (dataset link); FAIR4ML 0.1.0 MLModelEvaluation (dataset, metrics, results) | - | Regime evaluations with statistics, requirement and limitations |
 | Query outcome | - | - | - | Match, non-match or indeterminate with reasons, as OPTIMADE filter pairs |
 

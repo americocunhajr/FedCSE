@@ -75,7 +75,7 @@ def candidate_records():
 
     recs = [
         run_jhtdb,
-        channel("jhtdb:nominal", "JHTDB channel, nominal value with search width",
+        channel("jhtdb:nominal", "JHTDB channel, value stated to lie within 1000 +/- 50 (hypothetical bound)",
                 [{"form": "approximate", "value": 1000.0, "tolerance": 50.0}]),
         channel("jhtdb:pointer-only", "JHTDB channel, external Re_tau series only",
                 [{"form": "time-series-reference", "reference": "retau.txt"}], with_run=False),

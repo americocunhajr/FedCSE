@@ -55,11 +55,11 @@ def capabilities():
         rows.append(f"{tex(cap['label'])} & {cells} & {sym[cap['cells']['profile']]}\\\\")
     cites = ", ".join(rf"{tex(c['label'])} \citep{{{c['cite']}}}" for c in cols)
     body = (r"\begin{table}[!t]" "\n"
-            r"\TBL{\caption{Capabilities of related specifications as established by the inspected texts. "
-            r"N, native term; E, representable through the extension mechanism; D, required as documentation by a "
-            r"process standard; R, required by the proposed profile; Q, exercised by an executable competency query; "
-            r"a dash records that the inspected text does not establish the capability, not that it cannot be "
-            r"represented. Sources: " + cites + r"}\label{tab:capabilities}}{%" "\n"
+            r"\TBL{\caption{What related specifications provide, as established by the inspected texts. "
+            r"N, native term; E, representable through the specification's extension mechanism; D, required as "
+            r"documentation by a process standard; R, required by the specification proposed here; Q, exercised by an "
+            r"executable search request; a dash means that the inspected text does not establish the capability, not "
+            r"that it cannot be represented, for instance by combining specifications. Sources: " + cites + r"}\label{tab:capabilities}}{%" "\n"
             r"\scriptsize\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.08}" "\n"
             r"\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X" + "c" * (len(cols) + 1) + "@{}}\\toprule\n"
             r"\TCH{Capability} & " + head + r"\\\midrule" "\n" + "\n".join(rows) + "\n"
@@ -69,14 +69,14 @@ def capabilities():
 
 # ----------------------------------------------------------------------
 SHORT = {
-    "CQ1": ("Resolved channel-flow simulation data", r"dataset; simulation; $Re_\tau$ overlaps [900, 1100]; $n_x\ge2048$"),
+    "CQ1": (r"Channel-flow simulations near $Re_\tau=1000$", r"dataset; simulation; $Re_\tau$ overlaps [900, 1100]; $n_x\ge2048$"),
     "CQ2": ("Reconstructable generated data", "dataset; simulation evidence; reconstructable or replayable"),
     "CQ3": ("Undetermined training permission", "dataset; training use undetermined"),
     "CQ4": ("Turbulence models trained near a regime", r"trained model; turbulence extension; envelope covers $Re_\tau=1000$"),
     "CQ5": ("Persistent benchmark evidence", "benchmark result; persistent run and benchmark links"),
     "CQ6": ("Legacy proxies without verified bytes", "legacy record; proxy identity; checksum missing, not recomputed or failed"),
-    "CQ7": ("Surrogates trained on a regime", r"trained model; PDE-surrogate extension; envelope covers $30\le Re\le45$"),
-    "CQ8": ("Surrogates validated on a regime", r"CQ7 and $\ge90\%$ of band test errors $\le2\%$ (illustrative)"),
+    "CQ7": ("Surrogates trained on a regime (coverage only)", r"trained model; PDE-surrogate extension; envelope covers $30\le Re\le45$"),
+    "CQ8": ("Surrogates trained on a regime and accurate there (combined request)", r"CQ7 and $\ge90\%$ of band test errors $\le2\%$ (illustrative)"),
 }
 
 
@@ -89,9 +89,11 @@ def queries():
         rows.append(f"{k} & {q} & {clauses} & {c['match']} & {c['indeterminate']}\\\\")
     n = sum(load(ROOT / "outputs/step06/query_results.json")["results"][0]["counts"].values())
     return (r"\begin{table}[!t]" "\n"
-            r"\TBL{\caption{Competency queries of query set cq-v0.6 and their open-world outcomes over the " + str(n) +
-            r" canonical records. CQ1--CQ6 descend from queries frozen before the audited records were evaluated; "
-            r"CQ7--CQ8 were added with the Burgers lineage}\label{tab:queries}}{%" "\n"
+            r"\TBL{\caption{Representative search requests (competency queries, set cq-v0.6) and their outcomes over the " + str(n) +
+            r" reference records. Match: the recorded information establishes every condition; Indet.: it is "
+            r"insufficient to decide; all other records are non-matches. CQ1--CQ6 descend from requests frozen before "
+            r"the audited records were evaluated; CQ7 and CQ8 were added with the Burgers example. CQ8 combines the "
+            r"coverage condition of CQ7 with an accuracy condition}\label{tab:queries}}{%" "\n"
             r"\scriptsize\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{.05\textwidth}"
             r">{\raggedright\arraybackslash}p{.27\textwidth}>{\raggedright\arraybackslash}X rr@{}}\toprule" "\n"
             r"\TCH{ID} & \TCH{Request} & \TCH{Clauses} & \TCH{Match} & \TCH{Indet.}\\\midrule" "\n"
@@ -115,9 +117,9 @@ def reuse():
                     f"& {tex(ev['eng:runIdentity'])}; {tex(ev['eng:reproducibility'])} "
                     f"& {USE[use['model-training']]}; {USE[use['redistribution']]}\\\\[3pt]")
     return (r"\begin{table}[!t]" "\n"
-            r"\TBL{\caption{Task-specific reuse assessments of the six audited cases. Scientific suitability is a curator "
-            r"judgment with four outcomes; run identity and reproducibility, and the training and redistribution "
-            r"status, are read from the canonical records and do not decide suitability}\label{tab:reuse}}{%" "\n"
+            r"\TBL{\caption{One reuse task per audited case. Scientific suitability is the author's judgment, with four "
+            r"outcomes; run identity and reproducibility, and the training and redistribution status, are read from the "
+            r"reference records and do not decide suitability}\label{tab:reuse}}{%" "\n"
             r"\scriptsize\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{.10\textwidth}"
             r">{\raggedright\arraybackslash}p{.22\textwidth}>{\raggedright\arraybackslash}X"
             r">{\raggedright\arraybackslash}p{.17\textwidth}>{\raggedright\arraybackslash}p{.15\textwidth}@{}}\toprule" "\n"
@@ -140,9 +142,10 @@ def pilot_table():
     return (r"\begin{table}[!t]" "\n"
             r"\TBL{\caption{Primary agreement endpoints of the draft pilot protocol (version " + p["version"] +
             r", not registered). At least " + {3: "three", 4: "four", 5: "five"}[d["annotatorsPerAsset"]] +
-            r" independent annotators per asset; census of frames below " + str(d["censusBelow"]) +
-            r" assets, otherwise stratified random samples of at least " + str(d["stratifiedMinimum"]) +
-            r"; bootstrap of complete assets}\label{tab:pilot}}{%" "\n"
+            r" independent annotators per asset; every asset annotated when a domain exposes fewer than " + str(d["censusBelow"]) +
+            r" assets, otherwise random samples of at least " + str(d["stratifiedMinimum"]) +
+            r" within strata of repository maturity and data origin; confidence intervals from a bootstrap of "
+            r"complete assets}\label{tab:pilot}}{%" "\n"
             r"\scriptsize\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{.04\textwidth}"
             r">{\raggedright\arraybackslash}p{.20\textwidth}>{\raggedright\arraybackslash}p{.27\textwidth}"
             r">{\raggedright\arraybackslash}X@{}}\toprule" "\n"

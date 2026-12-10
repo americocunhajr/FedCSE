@@ -10,7 +10,7 @@
   "source": "outputs/step01/metrics.json#published_rmse_mV (value reported by the source)"
  },
  "wh.matlab_prefix": {
-  "text": "used by that baseline gives 43.4~mV",
+  "text": "used by that baseline, the model of this work gives 43.4~mV",
   "value": 43.37,
   "source": "outputs/step01/metrics.json#variants"
  },
@@ -332,7 +332,7 @@
   "source": "outputs/surrogate/results.json#control.summary.median_re_10_25"
  },
  "burgers.records": {
-  "text": "Fourteen records describe the lineage",
+  "text": null,
   "value": 14,
   "source": "outputs/surrogate/results.json#records"
  },
@@ -342,12 +342,12 @@
   "source": "outputs/surrogate/figure5_data.json#example"
  },
  "records.conformance": {
-  "text": "all 29 canonical records pass them",
+  "text": "all 29 reference records pass them",
   "value": 29,
   "source": "outputs/step06/query_results.json#record_count"
  },
  "records.das": {
-  "text": "the 29 canonical records",
+  "text": "the 29 reference records",
   "value": 29,
   "source": "outputs/step06/query_results.json#record_count"
  },
@@ -362,12 +362,12 @@
   "source": "outputs/federation/lineage_federation.json#scenarios"
  },
  "conformance.adversarial": {
-  "text": "Twenty adversarial tests",
+  "text": "Twenty tests with deliberately invalid records",
   "value": 20,
   "source": "tests/test_adversarial.py"
  },
  "rocrate.extensions": {
-  "text": "Six terms were carried as profile extensions",
+  "text": "six terms were carried as profile extensions",
   "value": 6,
   "source": "outputs/rocrate/check.json#extensions"
  },
@@ -390,12 +390,12 @@
   "source": "manuscript/pilot_statistics_plan.json#design"
  },
  "pilot.census": {
-  "text": "fewer than 100 assets is annotated in full",
+  "text": null,
   "value": 100,
   "source": "manuscript/pilot_statistics_plan.json#design.censusBelow"
  },
  "pilot.minimum": {
-  "text": "with at least 100 assets",
+  "text": null,
   "value": 100,
   "source": "manuscript/pilot_statistics_plan.json#design.stratifiedMinimum"
  },

@@ -7,7 +7,7 @@
     "M5": "origin summary from lineage; compact origin only when complete",
     "M6": "evidence origin of every readiness judgment",
     "M7": "audited unit of each audited record",
-    "M8": "rule-E1 training envelopes recomputed after governance",
+    "M8": "rule-TE1 training envelopes recomputed after governance",
     "M9": "checksum-verified integrity states name their verification evidence",
     "M10": "corrections of statements that the archived source does not support (logged)"
   },
@@ -31,6 +31,18 @@
           "new": "ODC-By",
           "occurrences": 1,
           "evidence": "manuscript/audit/sources/jhtdb_terms.html names the Open Data Commons Attribution License (ODC-By) and links http://opendatacommons.org/licenses/by/ without a version"
+        },
+        {
+          "old": "https://opendatacommons.org/licenses/by/1-0/",
+          "new": "http://opendatacommons.org/licenses/by/",
+          "occurrences": 2,
+          "evidence": "manuscript/audit/sources/jhtdb_terms.html links http://opendatacommons.org/licenses/by/ without a version (manuscript v40: the licence IRI now matches the archived terms page)"
+        },
+        {
+          "old": "representation form=approximate, value=1000.0, tolerance=50.0",
+          "new": "(removed)",
+          "occurrences": 2,
+          "evidence": "the sources state Re_tau of about 1000 without a bound; the +/-50 was a discovery width chosen by the curator, and an approximate tolerance states a bound on the value (docs/INTERFACE_SEMANTICS.md)"
         }
       ]
     },
@@ -44,9 +56,17 @@
         "M6",
         "M7",
         "M8",
-        "M9"
+        "M9",
+        "M10"
       ],
-      "corrections": []
+      "corrections": [
+        {
+          "old": "https://opendatacommons.org/licenses/by/1-0/",
+          "new": "http://opendatacommons.org/licenses/by/",
+          "occurrences": 2,
+          "evidence": "manuscript/audit/sources/jhtdb_terms.html links http://opendatacommons.org/licenses/by/ without a version (manuscript v40: the licence IRI now matches the archived terms page)"
+        }
+      ]
     },
     {
       "record": "https://github.com/ISosnovik/top",

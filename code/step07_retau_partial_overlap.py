@@ -15,8 +15,10 @@ Purpose
                                                                    OVERLAPS: match
       Q3 1001 <= Re_tau <= 1100   band misses the range           -> non-match
 
-    A nominal value 1000 +/- 50 is uncertain, and remains indeterminate
-    for Q2 and Q3. An observed sample range is not an uncertainty interval.
+    A stated bound, "the value lies within 1000 +/- 50" (an uncertainty
+    interval), remains indeterminate for Q2 and Q3.  An observed sample range
+    is not an uncertainty interval, and a search tolerance is part of the
+    request (its band), not evidence about the value.
 
     It also reports the summary statistics with 4 significant figures
     (3-4 significant figures) and draws the new
@@ -138,7 +140,7 @@ def plot(t, re, summary, table, out_stem, synthetic):
     ax_tab.set_ylim(0, 1)
     sym = {"match": TV.TRUE.symbol, "indeterminate": TV.UNKNOWN.symbol,
            "non-match": TV.FALSE.symbol}
-    cols = ["Pointer only", "Summary (all)", "Summary (some)", "Nominal 1000 ± 50 (all)"]
+    cols = ["Pointer only", "Summary (all)", "Summary (some)", "Stated bound 1000 ± 50 (all)"]
     keys = ["pointer_only", "summary_within", "summary_overlaps", "nominal_within"]
     for j, c in enumerate(cols):
         ax_tab.text(0.27 + 0.21 * j, 0.92, c, ha="center", va="center", fontsize=6.5)

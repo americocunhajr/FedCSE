@@ -4,27 +4,27 @@
   "all": "match",
   "some": "match",
   "declared": "match",
-  "nominal": "match"
+  "bound": "match"
  },
  "Q2": {
   "pointer": "indeterminate",
   "all": "non-match",
   "some": "match",
   "declared": "match",
-  "nominal": "indeterminate"
+  "bound": "indeterminate"
  },
  "Q3": {
   "pointer": "indeterminate",
   "all": "non-match",
   "some": "non-match",
   "declared": "non-match",
-  "nominal": "indeterminate"
+  "bound": "indeterminate"
  },
  "Q4": {
   "pointer": "indeterminate",
   "all": "non-match",
   "some": "indeterminate",
   "declared": "match",
-  "nominal": "indeterminate"
+  "bound": "indeterminate"
  }
 }

@@ -3,7 +3,7 @@ fcaprofile/envelope.py
 ======================
 
 Typed parameters from versioned domain extensions, and the training-envelope
-inheritance rule (rule E1 of profile v0.8).
+inheritance rule (rule TE1 of profile v0.8).
 
 Definitions
 -----------
@@ -154,7 +154,7 @@ def dataset_parameter(namespace, key, pdef, values, unit=None):
 
 
 # ----------------------------------------------------------------------
-# Rule E1: inheritance
+# Rule TE1: inheritance
 # ----------------------------------------------------------------------
 def _rel(rec, roles):
     return [r for r in rec.get("eng:relations", []) if r.get("eng:role") in roles]
@@ -178,7 +178,7 @@ def inherit(model, index, registry):
     """Return the training envelope of `model` as a dict (see module docstring)."""
     gen = [r["eng:target"] for r in _rel(model, ("generated-by",))]
     ns = _namespace(model)
-    out = {"eng:basis": "rule E1: inherited from the training-data records of the generating run",
+    out = {"eng:basis": "rule TE1: inherited from the training-data records of the generating run",
            "eng:extension": ns, "eng:interpretation": INTERPRETATION,
            "eng:trainingData": [], "eng:unresolved": [], "eng:parameters": {}}
     if not gen:
@@ -310,15 +310,15 @@ def covers(param, band):
 
 
 def envelope_issues(records, registry):
-    """A stored training envelope must equal the one rule E1 recomputes."""
+    """A stored training envelope must equal the one rule TE1 recomputes."""
     index = {r["@id"]: r for r in records}
     issues = []
     for rec in records:
         env = rec.get("eng:trainingEnvelope")
-        if not env or "eng:basis" not in env or not env["eng:basis"].startswith("rule E1"):
+        if not env or "eng:basis" not in env or not env["eng:basis"].startswith(("rule TE1", "rule E1")):
             continue
         again = inherit(rec, index, registry)
         if json.dumps(again, sort_keys=True) != json.dumps(env, sort_keys=True):
             issues.append(("semantic", "envelope-inconsistent", rec["@id"],
-                           "stored training envelope differs from rule E1"))
+                           "stored training envelope differs from rule TE1"))
     return issues

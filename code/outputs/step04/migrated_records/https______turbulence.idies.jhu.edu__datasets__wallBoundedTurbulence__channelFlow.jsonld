@@ -41,14 +41,14 @@
   "eng:accessAndTerms": {
     "eng:visibility": "public",
     "eng:termsStatus": "explicit-license",
-    "eng:license": "https://opendatacommons.org/licenses/by/1-0/",
+    "eng:license": "http://opendatacommons.org/licenses/by/",
     "eng:source": "https://turbulence.pha.jhu.edu/citing.aspx",
     "eng:note": "JHTDB states that its data are made available under the Open Data Commons Attribution License (ODC-By). Attribution and license conditions apply; specific ML-output obligations are not adjudicated.",
     "eng:trainingUse": "conditional-permission",
     "eng:redistribution": "conditional-permission",
     "eng:sourceTerms": {
       "eng:termsStatus": "explicit-license",
-      "eng:license": "https://opendatacommons.org/licenses/by/1-0/",
+      "eng:license": "http://opendatacommons.org/licenses/by/",
       "eng:source": "https://turbulence.pha.jhu.edu/citing.aspx",
       "eng:archivedCopy": "manuscript/audit/sources/jhtdb_terms.html",
       "eng:statement": "JHTDB states that its data are made available under the Open Data Commons Attribution License (ODC-By). Attribution and license conditions apply; specific ML-output obligations are not adjudicated."
@@ -200,13 +200,6 @@
         "eng:valueBasis": "physical-unit",
         "eng:unit": "http://qudt.org/vocab/unit/UNITLESS",
         "eng:representations": [
-          {
-            "eng:form": "approximate",
-            "eng:value": 1000.0,
-            "eng:tolerance": 50.0,
-            "eng:source": "https://doi.org/10.1080/14685248.2015.1088656",
-            "eng:note": "1000 is the conventional nominal regime; ±50 is an illustrative discovery tolerance, not physical uncertainty."
-          },
           {
             "eng:form": "time-series-reference",
             "eng:reference": "https://turbulence.pha.jhu.edu/docs/channel/re-tau.txt",
@@ -569,14 +562,6 @@
   "eng:system": "channel-flow",
   "eng:fidelity": "DNS",
   "eng:frictionReynoldsNumber": [
-    {
-      "form": "approximate",
-      "value": 1000.0,
-      "tolerance": 50.0,
-      "source": "https://doi.org/10.1080/14685248.2015.1088656",
-      "note": "1000 is the conventional nominal regime; ±50 is an illustrative discovery tolerance, not physical uncertainty.",
-      "kind": "uncertain"
-    },
     {
       "form": "time-series-reference",
       "reference": "https://turbulence.pha.jhu.edu/docs/channel/re-tau.txt",

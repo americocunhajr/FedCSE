@@ -10,6 +10,7 @@ the author has not made.
 | Artifact | Previous | Current | Reason for the increment |
 |---|---|---|---|
 | Manuscript | v36 | v37 | Corrections (FAIR4ML capabilities, periodic-coordinate envelope rule, scope of the filter-translation check, W-H initialization, pilot interoperability); profile, interface and query set versions unchanged |
+| Manuscript | v39 | v40 | Editorial and semantic corrections, no change of profile, interface or query-set version: the training-envelope rule is renamed TE1 (formerly E1) so that it no longer shares an identifier with pilot endpoint E1; the curator's illustrative ±50 discovery tolerance is removed from the JHTDB record (migration rule M10), because an `approximate` tolerance states a bound on the value; CQ8 is documented as a combined coverage-and-validation request |
 | Engineering profile | 0.7.0 | 0.8.0 | Breaking changes to field names and to the semantics of model envelopes and rights |
 | Level 1 interface | 0.5.0 | 0.6.0 | New representation kinds and clauses; changed query behaviour |
 | Competency queries | CQ1-CQ7 without a set identifier, mapped to profile 0.7 | cq-v0.6 (CQ1-CQ8) | CQ1-CQ4 and CQ6 revised; CQ8 added; the set now carries an identifier |
@@ -30,7 +31,7 @@ The profile stays below 1.0 because no independent annotation has tested it.
 
 ### Revised semantics (breaking)
 
-- **Training envelope (rule E1 replaces rule V1).** The envelope is the per-parameter
+- **Training envelope (rule E1 replaces rule V1; renamed TE1 in manuscript v40, identifier only).** The envelope is the per-parameter
   bounding box of the parameter values recorded in the training-data records reached
   through the generating run. It is stored with a status: `complete`, `partial`
   (some training relations unresolved), `unknown`, `incompatible` (units or definitions

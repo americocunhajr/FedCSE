@@ -65,7 +65,6 @@ def main():
     j = strip(recs[JHTDB])
     retau = [x for x in j["frictionReynoldsNumber"]]
     summary = next(x for x in retau if x.get("form") == "summary")
-    approx = next(x for x in retau if x.get("form") == "approximate")
     fid = j["fidelityStatements"][0]
     jhtdb = {
         "@id": JHTDB, "assetType": j["assetType"], "dataOrigin": j["dataOrigin"],
@@ -76,7 +75,6 @@ def main():
                            "trainingUse": j["accessAndTerms"]["trainingUse"],
                            "redistribution": j["accessAndTerms"]["redistribution"]},
         "frictionReynoldsNumber": [
-            {"form": "approximate", "value": approx["value"], "tolerance": approx.get("tolerance")},
             {"form": "time-series-reference",
              "reference": next(x for x in retau if x.get("form") == "time-series-reference")["reference"]},
             {"form": "summary", "min": rnd(summary["min"], 2), "max": rnd(summary["max"], 2),
@@ -105,7 +103,7 @@ def main():
         "model": P + "model:v2",
         "revision-of": rel(m, "revision-of")[0],
         "generated-by": {"run": rel(m, "generated-by")[0], "training-data": rel(run, "training-data")},
-        "trainingEnvelope": {"rule": "E1", "status": env["status"],
+        "trainingEnvelope": {"rule": "TE1", "status": env["status"],
                              "Re": [rnd(env["parameters"]["reynoldsNumber"]["min"], 2),
                                     rnd(env["parameters"]["reynoldsNumber"]["max"], 2)]},
         "validation": {"run": P + "run:validation-v2",

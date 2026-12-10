@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite the paper and this repository."
 title: "FedCSE: supplement to Federated computational assets as basic infrastructure for data-driven science and engineering"
-version: 1.2.0
+version: 1.3.0
 license: MIT
 repository-code: "https://github.com/americocunhajr/FedCSE"
 authors:
@@ -15,4 +15,4 @@ keywords:
   - provenance
   - surrogate models
   - scientific machine learning
-# doi: add the Zenodo DOI here and in the manuscript (\SupplementDOI) once it is reserved.
+# doi: no archived copy with a DOI exists yet; add it here and in the manuscript once the repository is archived.

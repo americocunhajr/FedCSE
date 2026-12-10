@@ -99,8 +99,8 @@
       "name": "Python environment of the Burgers simulation and surrogate runs",
       "identifier": "urn:fca:burgers:environment",
       "eng:scriptSha256": "227cd1a48d5abf8a655a959b92a5dae15925692161b7f7c00e2ea8d60965a429",
-      "eng:platform": "Linux-6.18.44-fc-v1401-x86_64-with-glibc2.39",
-      "eng:capturedAt": "2026-12-09T02:31:37+00:00"
+      "eng:platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+      "eng:capturedAt": "2026-12-10T03:37:47+00:00"
     },
     {
       "@id": "urn:fca:burgers:dataset:solver-output",

@@ -18,10 +18,19 @@ provider registration.
 | Kind | Meaning | Source in the record |
 |---|---|---|
 | `range` | Extrema of a finite set of observed samples | summary with `kind: range` |
-| `uncertain` | One value known only to lie in an interval | approximate value with tolerance |
+| `uncertain` | One value known only to lie in an interval | approximate value with a tolerance stated by the source, or an interval with `kind: uncertain` |
 | `declared` | A continuous set of conditions declared by a steward | interval with `kind: declared` |
-| `envelope-complete` | Training envelope from all training records (rule E1) | `eng:trainingEnvelope`, status complete |
+| `envelope-complete` | Training envelope from all training records (rule TE1) | `eng:trainingEnvelope`, status complete |
 | `envelope-partial` | Training envelope from the resolved training records only | status partial |
+
+A tolerance on an `approximate` value is a bound: the record asserts that the value lies in
+`[value - tolerance, value + tolerance]`. It must come from the source (for example a stated
+uncertainty) and is never a search tolerance. A search tolerance belongs to the request: a user
+who looks for "about 1000, give or take 50" submits the band [950, 1050]. An `approximate` value
+without a tolerance is read as the reported value. A nominal or target value that the source
+states without a bound (for example "Re_tau of about 1000") is kept in the regime text and does
+not enter numeric matching. Guaranteed bounds of a continuous set of conditions use
+`kind: declared`.
 
 ## Clauses (three-valued, strong Kleene logic)
 

@@ -12,7 +12,7 @@ physical validity or legal permission.
   2 semantic     internal consistency: steward, identity mode and strength,
                  PID syntax, uncertainty declarations, integrity declarations,
                  relation roles and types, one generating run, versioned
-                 extension namespaces, rule-E1 envelopes, applicability
+                 extension namespaces, rule-TE1 envelopes, applicability
                  claims linked to evidence
   3 referential  resolution of referenced records and versions, conflicting
                  copies of one identifier, stale denormalized properties
@@ -184,11 +184,11 @@ def semantic(rec, types=None, index=None, registry=None):
     out += applicability_issues(rec, index)
     if index is not None and registry is not None:
         env = rec.get("eng:trainingEnvelope")
-        if env and str(env.get("eng:basis", "")).startswith("rule E1"):
+        if env and str(env.get("eng:basis", "")).startswith(("rule TE1", "rule E1")):
             again = E.inherit(rec, index, registry)
             if json.dumps(again, sort_keys=True) != json.dumps(env, sort_keys=True):
                 out.append(finding("semantic", "fail", "envelope-inconsistent", rid,
-                                   "stored training envelope differs from rule E1"))
+                                   "stored training envelope differs from rule TE1"))
             if again.get("eng:status") != "complete":
                 out.append(finding("semantic", "incomplete", "envelope-" + again.get("eng:status", "unknown"), rid,
                                    f"training envelope {again.get('eng:status')}: {again.get('eng:unresolved') or again.get('eng:reason', '')}"))

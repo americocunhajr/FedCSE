@@ -50,7 +50,7 @@ Simulation, experiment or field data
         ↓
 Training run
         ↓
-Trained model ──── training envelope: where training data exist
+Trained model ──── training envelope: ranges of the training parameters
         ↓
 Validation run
         ↓
@@ -63,7 +63,7 @@ match / non-match / indeterminate, each with its reason
 
 - **One record per asset, with its evidence.** Ten macro aspects (data origin, system, domain, discretization or sampling, forcing, quantities, fidelity and uncertainty, regime, volume and format, intended tasks) describe what an asset means scientifically. Every element may hold an explicit unknown.
 - **Controlled relations between assets.** Datasets, runs, trained models, benchmarks, execution environments and validation records are linked by PROV-O-aligned roles such as `training-data`, `validation-target` and `revision-of`.
-- **Training coverage is not validated suitability.** The training envelope (rule E1) records where training data exist; only validation records tell how accurate a model is in a requested regime.
+- **Training coverage is not validated suitability.** The training envelope (rule TE1) summarizes the ranges of parameters represented in the training data, without implying that every combination within them was sampled. Validation records, or justified error estimates, tell how accurate a model is in a requested regime.
 - **Three-valued answers.** A query returns `match`, `non-match` or `indeterminate` for each record, always with a reason. Indeterminate keeps missing evidence visible.
 - **Federation without centralization.** Each provider keeps its data and runs an adapter; a registry routes queries and combines answers.
 
@@ -102,7 +102,7 @@ All six records state data origin and system; the recurring gaps concern quantif
 <img src="manuscript/figure3_metadata_readiness.png" width="85%" alt="Physical systems of the six audited cases and readiness grades stored in their records">
 </p>
 
-#### A measured-data lineage (Wiener–Hammerstein)
+#### Connecting experimental data to an identified model (Wiener–Hammerstein)
 
 A sixth-order linear state-space model identified by PO-MOESP with output-error refinement reaches a free-run test RMSE of 43.3 mV, against the published baseline of 43.4 mV. The serialized lineage connects the measured data, the model file and the execution script through checksums, and its training-input envelope is stored with the model.
 
@@ -110,9 +110,9 @@ A sixth-order linear state-space model identified by PO-MOESP with output-error 
 <img src="manuscript/figure2_cross_asset_contract.png" width="80%" alt="Open Wiener-Hammerstein lineage from measured data to a replayable benchmark result">
 </p>
 
-#### A simulation-to-surrogate lineage (viscous Burgers equation)
+#### Why training coverage does not guarantee predictive accuracy (viscous Burgers equation)
 
-A Fourier pseudo-spectral solver generates 1,190 parameter samples; two kernel-ridge surrogates are trained on different Reynolds-number ranges (v1 on 10 ≤ Re ≤ 25, v2 on 10 ≤ Re ≤ 50). A coverage query (CQ7) for 30 ≤ Re ≤ 45 retrieves v2, whose training data span the band. An evidence query (CQ8) then reads the validation records of v2 for that band and checks them against an illustrative accuracy requirement (relative error at most 2% for at least 90% of predictions). The two queries answer different questions, and the profile keeps them apart.
+A Fourier pseudo-spectral solver generates 1,190 parameter samples; two kernel-ridge surrogates are trained on different Reynolds-number ranges (v1 on 10 ≤ Re ≤ 25, v2 on 10 ≤ Re ≤ 50). A coverage request (CQ7) for 30 ≤ Re ≤ 45 retrieves v2, whose training data span the band. CQ8 combines that coverage condition with an illustrative accuracy requirement read from the validation records (relative error at most 2% for at least 90% of the test predictions in the band), which v2 does not meet on the available test samples. Requiring both properties belongs to this illustrative request, not to the profile: a validation-only request could retrieve a model validated outside its training envelope.
 
 <p align="center">
 <img src="manuscript/figure5_surrogate_lineage.png" width="85%" alt="Training coverage and validated suitability are separate questions">
@@ -120,7 +120,7 @@ A Fourier pseudo-spectral solver generates 1,190 parameter samples; two kernel-r
 
 #### Numeric values carry their representation
 
-The same interval means different things as observed extrema, an uncertainty interval, a declared domain or a training envelope. The JHTDB Re_τ series shows how each representation decides a numeric clause.
+The same interval means different things as observed extrema, a declared domain, an uncertainty interval stated by the source or a training envelope. A search tolerance belongs to the request, and a nominal value without a bound does not enter numeric matching. The JHTDB Re_τ series shows how each representation decides a search condition.
 
 <p align="center">
 <img src="manuscript/figure4_three_valued_query.png" width="80%" alt="Observed extrema, uncertainty intervals and declared domains decide numeric clauses differently">
@@ -186,7 +186,7 @@ The paper's LaTeX source is not part of this repository. `check_manuscript.py` t
 |---|---|
 | Profile 0.8 JSON Schema; controlled vocabularies | `code/engineering_asset_profile_v0.8.schema.json`, `code/fcaprofile/vocabulary.py` |
 | Versioned domain extensions (typed parameters) | `code/domain_extensions/` |
-| Training envelope (rule E1) and its states | `code/fcaprofile/envelope.py` |
+| Training envelope (rule TE1, formerly E1) and its states | `code/fcaprofile/envelope.py` |
 | Five conformance levels; adversarial tests, including the periodic-coordinate envelope test | `code/fcaprofile/conformance.py`, `code/tests/test_adversarial.py`, `code/outputs/conformance_report.json` |
 | Migration 0.7 to 0.8 (rules M1–M10) and its log | `code/migrate_v08.py`, `code/outputs/step04/migration_v08.json` |
 | The 29 canonical records (JSON-LD) | `code/outputs/step05/canonical_records/` |
@@ -317,7 +317,7 @@ If you use **FedCSE** in your research, please cite the paper and this repositor
 }
 ```
 
-Machine-readable citation metadata are in `CITATION.cff`.
+Machine-readable citation metadata are in `CITATION.cff`. The paper's Data Availability Statement names the commit of this repository that it used.
 
 ---
 

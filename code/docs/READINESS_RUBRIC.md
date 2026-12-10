@@ -26,8 +26,8 @@ A dash means not assessed.
 
 These rows show the stored use status of the activity, not an evidence grade:
 filled, explicit permission; half, conditional permission; `?`, undetermined; cross,
-prohibition; dash, not applicable. A missing permission is undetermined, never
-prohibition. Status, conditions, interpretation status and evidence are stored in
+prohibition; dash, not applicable. Prohibition is not inferred from silence
+alone, and missing information does not establish permission: both are undetermined. Status, conditions, interpretation status and evidence are stored in
 `eng:accessAndTerms.eng:useAssessments`; the source terms and an archived copy in
 `eng:accessAndTerms.eng:sourceTerms`.
 

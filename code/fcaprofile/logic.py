@@ -86,15 +86,19 @@ def support_from_representation(rep):
     if form=='exact': return Interval(rep['value'],rep['value']), 'range'
     if form=='summary': return Interval(rep['min'],rep['max']), 'range'
     if form=='approximate':
+        # A tolerance is a bound stated by the source: the value lies in
+        # [value - t, value + t].  A search tolerance belongs to the request
+        # (its band) and must not be stored here; without a tolerance the
+        # reported value is read as the value itself.
         t=rep.get('tolerance',0.)
-        if t<0: raise ValueError('negative discovery width')
+        if t<0: raise ValueError('negative tolerance')
         return Interval(rep['value']-t,rep['value']+t),'uncertain'
     if form=='interval':
         kind=rep.get('kind','uncertain')
         if kind not in ('range','uncertain','declared'): raise ValueError('invalid support kind')
         return Interval(rep['lower'],rep['upper']),kind
     if form=='envelope':
-        # Training envelope (rule E1): a bounding box of recorded training values.
+        # Training envelope (rule TE1): a bounding box of recorded training values.
         st=rep.get('status')
         if st=='complete': return Interval(rep['min'],rep['max']),'envelope-complete'
         if st=='partial': return Interval(rep['min'],rep['max']),'envelope-partial'
@@ -123,7 +127,7 @@ def best_support(representations):
 #   range             finite-sample extrema of observed values
 #   uncertain         bounds of one imprecisely known value
 #   declared          a declared continuous domain: every value in it is claimed
-#   envelope-complete bounding box of recorded training values (rule E1),
+#   envelope-complete bounding box of recorded training values (rule TE1),
 #   envelope-partial  computed from resolved training records only
 # Intervals are closed: touching boundaries intersect and contain.
 ENVELOPES=('envelope-complete','envelope-partial')

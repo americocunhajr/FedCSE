@@ -37,7 +37,7 @@
      "profile_basis": "Macro aspect 'fidelity and uncertainty' with fidelity statements; CQ1 (resolution)."},
     {"key": "training", "label": "Training-data lineage of trained models",
      "cells": {"prov": "N", "wrroc": "N", "croissant": "-", "fair4ml": "N", "engmeta": "E", "moda": "-", "nasa": "D", "optimade": "-", "profile": "RQ"},
-     "profile_basis": "training-data role on training runs; inherited training envelope (rule E1); CQ7."},
+     "profile_basis": "training-data role on training runs; inherited training envelope (rule TE1); CQ7."},
     {"key": "evaluation", "label": "Evaluation and benchmark lineage",
      "cells": {"prov": "N", "wrroc": "N", "croissant": "-", "fair4ml": "N", "engmeta": "-", "moda": "-", "nasa": "D", "optimade": "-", "profile": "RQ"},
      "profile_basis": "evaluation-benchmark and validation-target roles; CQ5, CQ8."},

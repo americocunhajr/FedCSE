@@ -27,7 +27,7 @@ Adapter contract (every provider, profile v0.8, interface v0.6):
   eng:sampleErrors or (eng:threshold, eng:fractionWithin).
 
 Client steps for CQ7/CQ8: provider discovery, dispatch, model resolution,
-remote training-data traversal, training-envelope assessment (rule E1),
+remote training-data traversal, training-envelope assessment (rule TE1),
 remote validation-record resolution, the accuracy requirement, and the
 consolidation of answers with reasons and diagnostics.  The distributed
 answer is compared with the central evaluation.

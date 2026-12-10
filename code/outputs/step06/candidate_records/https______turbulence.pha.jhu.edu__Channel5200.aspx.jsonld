@@ -30,14 +30,14 @@
   "eng:accessAndTerms": {
     "eng:visibility": "public",
     "eng:termsStatus": "explicit-license",
-    "eng:license": "https://opendatacommons.org/licenses/by/1-0/",
+    "eng:license": "http://opendatacommons.org/licenses/by/",
     "eng:source": "https://turbulence.pha.jhu.edu/citing.aspx",
     "eng:note": "JHTDB states that its data are made available under the Open Data Commons Attribution License (ODC-By). Attribution and license conditions apply; specific ML-output obligations are not adjudicated.",
     "eng:trainingUse": "conditional-permission",
     "eng:redistribution": "conditional-permission",
     "eng:sourceTerms": {
       "eng:termsStatus": "explicit-license",
-      "eng:license": "https://opendatacommons.org/licenses/by/1-0/",
+      "eng:license": "http://opendatacommons.org/licenses/by/",
       "eng:source": "https://turbulence.pha.jhu.edu/citing.aspx",
       "eng:archivedCopy": "manuscript/audit/sources/jhtdb_terms.html",
       "eng:statement": "JHTDB states that its data are made available under the Open Data Commons Attribution License (ODC-By). Attribution and license conditions apply; specific ML-output obligations are not adjudicated."

@@ -6,7 +6,7 @@ International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
 Attribution: Americo Cunha Jr, *Federated computational assets as basic
 infrastructure for data-driven science and engineering*, FedCSE repository
-(https://github.com/americocunhajr/FedCSE) and its Zenodo archive.
+(https://github.com/americocunhajr/FedCSE).
 
 Code is released under the MIT licence (`LICENSE`). Third-party material keeps
 its own terms (`THIRD_PARTY.md`).

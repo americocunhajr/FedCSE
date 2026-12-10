@@ -15,7 +15,7 @@ outputs.
 4. Check the qualitative findings (e.g. "two state no reuse terms") against
    the records.
 
-Submission gates that only the author can close (supplement DOI) are
+Submission gates that only the author can close (supplement commit or DOI) are
 reported separately and fail the run only with --submission.
 
 Programmer : Americo Cunha Jr
@@ -65,7 +65,7 @@ def build_registry():
     add("wh.open_rmse", f"is {graph['rmse_mV']:.1f}~mV", graph["rmse_mV"], "outputs/step01/graph_checks.json#rmse_mV")
     add("wh.published", f"reports {met['published_rmse_mV']:.1f}~mV", met["published_rmse_mV"],
         "outputs/step01/metrics.json#published_rmse_mV (value reported by the source)")
-    add("wh.matlab_prefix", f"used by that baseline gives {variants[('matlab_prefix', 'output_error')]:.1f}~mV",
+    add("wh.matlab_prefix", f"used by that baseline, the model of this work gives {variants[('matlab_prefix', 'output_error')]:.1f}~mV",
         variants[("matlab_prefix", "output_error")], "outputs/step01/metrics.json#variants")
     add("wh.dlsim", f"confirms {graph['rmse_mV']:.1f}~mV", graph["rmse_mV"], "outputs/step01/graph_checks.json")
     n_init = 78800 - met["scored_test_samples"]
@@ -194,8 +194,8 @@ def build_registry():
 
     q = load("outputs/step06/query_results.json")
     n_rec = q["record_count"]
-    add("records.conformance", f"all {n_rec} canonical records pass them", n_rec, "outputs/step06/query_results.json#record_count")
-    add("records.das", f"the {n_rec} canonical records", n_rec, "outputs/step06/query_results.json#record_count")
+    add("records.conformance", f"all {n_rec} reference records pass them", n_rec, "outputs/step06/query_results.json#record_count")
+    add("records.das", f"the {n_rec} reference records", n_rec, "outputs/step06/query_results.json#record_count")
     fed = load("outputs/step06/federation_check.json")
     add("federation.two", f"a two-provider run ({fed['outcome_comparisons']} record--query comparisons agree)",
         fed["outcome_comparisons"], "outputs/step06/federation_check.json")
@@ -205,9 +205,9 @@ def build_registry():
     if not (lf["allScenariosPassed"] and lf["agreesWithCentral"]):
         reg["federation.three"]["text"] = "MISMATCH: federation scenarios"
     adv = len(re.findall(r"def test_\d\d_", (ROOT / "tests/test_adversarial.py").read_text()))
-    add("conformance.adversarial", f"{WORDS[adv]} adversarial tests", adv, "tests/test_adversarial.py")
+    add("conformance.adversarial", f"{WORDS[adv]} tests with deliberately invalid records", adv, "tests/test_adversarial.py")
     rc = load("outputs/rocrate/check.json")
-    add("rocrate.extensions", f"{WORDS[len(rc['extensions'])].capitalize()} terms were carried as profile extensions",
+    add("rocrate.extensions", f"{WORDS[len(rc['extensions'])].lower()} terms were carried as profile extensions",
         len(rc["extensions"]), "outputs/rocrate/check.json#extensions")
     if not rc["passed"]:
         reg["rocrate.extensions"]["text"] = "MISMATCH: RO-Crate check failed"
@@ -233,7 +233,8 @@ def build_registry():
     add("pilot.rare", f"fields activated in fewer than {nrare} pairs", nrare, "manuscript/pilot_statistics_plan.json#E2")
     # v39: values still recomputed and recorded, but no longer printed in the
     # text (number-free abstract and the shortened main text).
-    for k in ("wh.dlsim", "burgers.time", "cq8.life", "abstract.cq8", "control.v2band", "control.low", "pilot.rare"):
+    for k in ("wh.dlsim", "burgers.time", "cq8.life", "abstract.cq8", "control.v2band", "control.low", "pilot.rare",
+              "burgers.records", "pilot.census", "pilot.minimum"):   # v40: last three moved to Fig. 5 / Table 8
         reg[k]["text"] = None
     # Recorded but not printed in the prose (tables are generated from the same outputs)
     val = load("outputs/validation.json")
@@ -261,6 +262,7 @@ ALLOWED = {
     "100,000",  # W-H estimation length stated by the official loader (source fact)
     "78,800", "19.53125",  # W-H loader facts, checked against outputs/step01/metrics.json
     "1024", "2", "3", "10", "64", "256", "1000", "50", "75", "25", "45", "30", "90", "800", "120",
+    "950", "1050",  # v40: the illustrative request 1000 +/- 50 written as a range
 }
 
 
@@ -350,18 +352,15 @@ def main():
     finding("no resolving PID", "No record has a persistent identifier that resolves to the audited unit",
             "S" not in cells("Identity").values())
     n_none = sum(v == "A" for v in cells("Terms stated").values())
-    finding("terms", f"and {WORDS[n_none]} state no reuse terms", True)
+    finding("terms", f", {WORDS[n_none].lower()} state no reuse terms", True)
     tr = list(use("Training permitted").values())
-    finding("training", f"Training is conditionally permitted for {WORDS[tr.count('conditional-permission')]} records, "
-                        f"both on a curator's reading of a general licence, and undetermined for "
-                        f"{WORDS[tr.count('undetermined')]}",
+    finding("training", f"permission to train models is undetermined for {WORDS[tr.count('undetermined')].lower()}",
             all(v["use"]["Training permitted"]["interpretation"] == "curator-interpretation"
                 for v in rows.values() if v["use"]["Training permitted"]["status"] == "conditional-permission"))
     rd = list(use("Redistribution permitted").values())
-    finding("redistribution", f"Redistribution is conditionally permitted for {WORDS[rd.count('conditional-permission')]}, "
-                              f"undetermined for {WORDS[rd.count('undetermined')]} and prohibited without written "
-                              f"authorization for one", rd.count("prohibition") == 1)
-    finding("relations", "The only typed relations that resolve were generated by the open W--H lineage",
+    # v40: the redistribution counts are shown in Figure 3b and no longer printed in the text
+    finding("redistribution (Figure 3b): one prohibition", "", rd.count("prohibition") == 1)
+    finding("relations", "The only standardized links that resolve were generated by the open W--H workflow",
             all(v == "A" for k, v in cells("Relations").items() if k != "W–H") and rows["W–H"]["cells"]["Relations"] == "S"
             and "Relations" in rows["W–H"]["this_work"])
     q = load("outputs/step06/query_results.json")
@@ -372,7 +371,7 @@ def main():
     lf = load("outputs/federation/lineage_federation.json")
     down = next(s for s in lf["scenarios"] if s["scenario"] == "validation-provider-down")
     finding("central agreement (all providers available)",
-            "With all providers available, the distributed answers equal those of a central evaluation",
+            "With all repositories available, the distributed answers equal those of a central evaluation",
             lf["agreesWithCentral"] and lf["scenarios"][0]["scenario"] == "all-available")
     finding("scenarios match fixed expectations", "the answers and diagnostics equal those fixed in advance",
             all(s_["passed"] for s_ in lf["scenarios"]))
@@ -384,20 +383,20 @@ def main():
             "return the evaluator's outcome for every record and query",
             obc["all_verified"] and obc["records"] == 29 and obc["outcome_comparisons"] == 464)
     finding("periodic partial envelope test",
-            "an adversarial test reproduces this case",
+            "as a deliberately difficult test case confirms",
             "def test_periodic_partial_envelope_is_indeterminate" in (ROOT / "tests/test_adversarial.py").read_text())
     pplan = json.loads((ROOT.parent / "manuscript/pilot_statistics_plan.json").read_text())
     finding("pilot includes interoperability (not conducted)",
             "Interoperability is tested with the same frozen query set",
             pplan["interoperability"]["status"].startswith("proposed") and "interoperability" in pplan["questions"])
-    finding("conformance", "The first four are automated, and all",
+    finding("conformance", "These four checks are automated, and all",
             all(val["conformance"][k]["passed"] for k in ("structural", "semantic", "referential", "integrity")))
     fig4 = load("outputs/step07/figure4_outcomes.json")
     finding("Q4 extrema indeterminate", "so it stays indeterminate", fig4["Q4"]["some"] == "indeterminate")
     finding("Q4 declared match", "The same interval declared as a continuous domain makes Q4 a match",
             fig4["Q4"]["declared"] == "match")
-    finding("nominal", "leaves Q2--Q4 indeterminate",
-            all(fig4[k]["nominal"] == "indeterminate" for k in ("Q2", "Q3", "Q4")))
+    finding("stated bound", "makes Q1 a match and leaves Q2--Q4 indeterminate",
+            all(fig4[k]["bound"] == "indeterminate" for k in ("Q2", "Q3", "Q4")) and fig4["Q1"]["bound"] == "match")
     finding("table files", r"\input{tables/tab_queries}",
             all((TEX.parent / f"tables/{n}.tex").exists() for n in ("tab_capabilities", "tab_queries", "tab_reuse", "tab_pilot")))
     for word in ("rather than", "instead of"):
@@ -407,11 +406,13 @@ def main():
     for desc, text, ok in checks:
         print(f"  {'ok ' if ok else 'FAIL'}  {desc}: {text[:110]}")
     gates = []
-    if "RESERVED-ZENODO-DOI" in tex:
-        gates.append("Supplement DOI placeholder: reserve a Zenodo DOI and set \\SupplementDOI")
+    if "RESERVED-ZENODO-DOI" in tex or "COMMIT-PENDING" in tex:
+        gates.append("Supplement availability placeholder: set \\SupplementCommit (and a DOI once archived)")
     for g in gates:
         print("  OPEN SUBMISSION GATE:", g)
-    report = {"checks": [{"check": d, "text": t, "ok": o} for d, t, o in checks], "open_submission_gates": gates,
+    # v40: submission gates are printed only; the archived report must not depend on
+    # whether the manuscript already names the archived version of this repository.
+    report = {"checks": [{"check": d, "text": t, "ok": o} for d, t, o in checks],
               "registry": "outputs/manuscript_numbers.json"}
     (ROOT / "outputs/manuscript_number_check.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
     if failed:

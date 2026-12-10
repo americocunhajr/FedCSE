@@ -80,7 +80,7 @@ def _resolution(rec, index, role_chain):
 # Provider A: flat rows
 # ----------------------------------------------------------------------
 def _derived(rec):
-    """Provider-side derived values: training envelope (rule E1) and the
+    """Provider-side derived values: training envelope (rule TE1) and the
     materialized CQ8 accuracy fraction, read from the projected record."""
     cand = CANDIDATES.get(rec["@id"], {})
     env = (cand.get("eng:envelopeRe") or [None])[0]

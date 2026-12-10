@@ -19,7 +19,7 @@ Profile-specific extensions (namespace eng: = urn:fca:terms:):
   eng:trainingData         role of the objects that trained the model
   eng:validationTarget     the model a validation action assessed
   eng:executionEnvironment link to the recorded environment record
-  eng:trainingEnvelope     rule-E1 envelope of the model
+  eng:trainingEnvelope     rule-TE1 envelope of the model
   eng:regimeEvaluation     CQ8 statistics of the validation record
   eng:sha256               file digest, as recorded in the canonical records
 

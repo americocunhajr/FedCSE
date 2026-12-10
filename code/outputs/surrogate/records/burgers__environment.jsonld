@@ -16,12 +16,12 @@
   "eng:software": {
     "python": "3.13.18",
     "implementation": "CPython",
-    "platform": "Linux-6.18.44-fc-v1401-x86_64-with-glibc2.39",
+    "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
     "machine": "x86_64",
     "packages": {
       "numpy": "2.5.5"
     },
-    "captured_at": "2026-12-09T02:31:37+00:00"
+    "captured_at": "2026-12-10T03:37:47+00:00"
   },
   "eng:scriptSha256": "227cd1a48d5abf8a655a959b92a5dae15925692161b7f7c00e2ea8d60965a429",
   "eng:assetType": "execution-environment",

@@ -94,7 +94,7 @@
     }
   },
   "eng:trainingEnvelope": {
-    "eng:basis": "rule E1: inherited from the training-data records of the generating run",
+    "eng:basis": "rule TE1: inherited from the training-data records of the generating run",
     "eng:extension": "urn:dce:domain-extension:pde-surrogate:0.2",
     "eng:interpretation": "Bounding box of the recorded training parameters. It does not establish joint parameter coverage, continuous sampling coverage, convex-hull membership, interpolation accuracy, scientific validity or satisfaction of an acceptance requirement.",
     "eng:trainingData": [
